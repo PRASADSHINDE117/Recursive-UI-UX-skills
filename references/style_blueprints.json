@@ -1,0 +1,1560 @@
+{
+  "version": "4.0.0",
+  "purpose": "Zero-image, AI-digestible visual style blueprints visually encoded from 169 curated reference images (21 style archetypes + 1 anti-pattern caution archetype). Zero image binaries or local filesystem paths live in this repository.",
+  "total_reference_images_encoded": 169,
+  "style_count": 21,
+  "caution_count": 1,
+  "blueprints": [
+    {
+      "id": "bento-grid",
+      "name": "Modular Bento Grid Showcase",
+      "images_analyzed": 6,
+      "feel": [
+        "modular",
+        "structured",
+        "curated",
+        "tactile",
+        "scannable",
+        "balanced"
+      ],
+      "signature_composition": "Strictly disciplined rectangular mosaic arranged on a multi-column grid with consistent, tight uniform gutters (8–16px) and intentionally varied card spans (1×1, 2×1, 1×2, hero 2×2, and occasional interlocking stepped/L-span blocks). Every tile claims a single self-contained focal job—big KPI figure, 3D product render, mini chart, portrait cutout, gift card, avatar stack, or industrial gauge readout—creating high information density that reads cleanly at a single glance.",
+      "must_have_features": [
+        "Consistent uniform gap cadence across every row and column with mathematically locked outer edges forming a crisp bounding rectangle",
+        "Intentional span hierarchy mixing one or two anchor feature tiles (hero imagery, bold metric chart, or interlocking cluster) with smaller supporting square/pill/vertical tiles",
+        "Strict one-idea-per-tile content scoping: single KPI + delta badge, single product hero + short title/copy, single chart/gauge, single tag cloud, or single media showcase",
+        "Persistent compact circular corner action affordances (↗ arrow badges) and crisp rounded pill tags/badges indicating interactivity, category, or percentage deltas (+10%, +23%)",
+        "Cohesive visual thread unifying disparate tiles via shared accent color recurrence (e.g., identical orange accents across all 3D product props, shared violet gradients, or unified matte industrial tones)",
+        "Edge-breaking focal media inside selected tiles (3D sneakers, headphones, backpacks, mobile mockups, ribbed glass art, or silhouetted figures cropping slightly or extending confidently toward card edges)"
+      ],
+      "look_landmarks": [
+        "Pronounced, uniform rounded corners on every tile (16–24px radius; slightly tighter ~12–16px on dense card matrices) with zero mixed sharp/rounded clashes inside the same grid",
+        "Flat, borderless high-contrast color separation between tiles and background canvas (relying on clean surface value shifts rather than heavy drop shadows or thick borders)",
+        "Rich tactile visual variety balanced inside strict geometry: clean matte clay/3D renders, smooth blurred mesh gradients, ribbed glass refractions, flat vector charts/gauges, and crisp circular avatar/portrait masks",
+        "Oversized bold numerals ($50, $300, 78K, +150k, 4.9, 25, $230,545) acting as graphic architecture rather than mere text",
+        "Clean circular ↗ arrow icons, pill-shaped delta chips, and neat horizontal navigation pills along the top edge on web-deck layouts",
+        "Subtle internal card padding (16–28px) that keeps copy tight to bottom/top anchors while giving focal imagery generous breathing room"
+      ],
+      "palette_architecture": "Supports three crisp, deliberate color systems, all keeping ~10–15% uniform gutter/backdrop contrast: (1) Light Neutral Showcase — warm/cool light-gray canvas (#E6E6E4–#EFEFF1) holding pure-white (#FFFFFF) cards unified by a single bold accent family (vivid safety orange #FF6A1A or electric cobalt gradient #2546F5); (2) Dark High-Contrast Accent — deep pitch-black or deep plum-indigo canvas (#060606–#170E2E) pairing alternating soft lavender (#EBE6FA) or crisp white tiles with vivid electric-violet (#5B2EFF), vibrant pink-blue-orange mesh gradients, or stark black cards; (3) Industrial Matte Retro — pitch-black canvas (#0A0A0A) holding balanced muted matte fills: terracotta red (#9E3E3B), amber-ochre (#E0A15E), sage-olive (#6D9470), and warm gray (#9C9E9E) with pure black ink.",
+      "typography_rules": "Clean, punchy geometric or neo-grotesque sans-serif families dominate across light and gradient SaaS/agency bento grids (tight tracking on bold headlines, crisp regular weight for 1–2 line body captions, tabular bold numerals for KPIs). The industrial-retro bento variant swaps to extended brutalist sans, boxy stenciled numerals, and tight monospace instrumentation labels (ADSR, UA 570-B, CE, ©2023). Hierarchy relies on huge numeric/headline scale jumps (36–72px+ numerals/titles vs 11–14px labels/body) with concise, scannable line counts.",
+      "surface_and_lighting": "Ultra-clean, crisp tile planes with flat matte or smooth multi-stop mesh gradient surfaces and zero fuzzy outer drop shadows. Tactile depth is delivered purely by the assets embedded inside tiles: soft studio-lit matte 3D objects, glossy 3D icons, ribbed refractive glass overlays, atmospheric blurred neon/pastel gradients, or fine weathered texture on dark industrial photography.",
+      "motion_signature": "Crisp, tactile, spring-settled choreography: staggered scale-and-fade tile entrance (40–60ms stagger per tile, soft damped spring or smooth cubic-out 260–380ms), subtle magnetic hover scale/lift (1.015–1.03x) strictly within tile bounds, smooth internal media parallax or micro-rotation on 3D objects, and crisp ↗ icon diagonal nudge on hover.",
+      "anti_patterns": [
+        "Inconsistent gutter widths, ragged bottom alignment, or arbitrary card sizes that break the crisp unified outer bounding rectangle",
+        "Stuffing dense multi-paragraph essays, long scrolling tables, and competing buttons inside a single bento tile instead of honoring one focal idea per tile",
+        "Mixing heavy dark drop shadows, thick glowing borders, and random mismatched border-radii across adjacent tiles",
+        "Using unrelated stock photos with clashing color temperatures and styles instead of unifying all tiles through a shared palette/material language",
+        "Making every tile an identical 1×1 square with identical content layout, losing the visual rhythm of varied spans and hero anchors"
+      ],
+      "sub_variants": [
+        "Light Neutral Product & Agency Bento: cool/warm light-gray ground with crisp pure-white rounded cards, unified matte 3D renders or ribbed glass visuals, cobalt/orange accent hits, clean KPIs, and circular ↗ links",
+        "Vibrant Gradient / Dark-Indigo SaaS Bento: deep black or plum-indigo canvas framing bold purple/lavender or neon-mesh gradient tiles, oversized masked numerals, clean area/donut charts, device mockups, and avatar clusters",
+        "Industrial Matte-Retro Bento: tight asymmetric mosaic on pure black using flat terracotta, amber-ochre, sage-olive, and slate tiles housing weathered mecha renders, analog ADSR bar meters, stenciled numbers, and compliance micro-specs"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 6,
+        "dominant_tone": "light-canvas",
+        "tone_split": {
+          "light-canvas": 2,
+          "dark-canvas": 2,
+          "mixed-contrast": 2
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.498,
+        "lum_range": [
+          0.237,
+          0.873
+        ],
+        "avg_negative_space_ratio": 0.656,
+        "avg_edge_density": 0.19,
+        "top_accent_hexes": [
+          "#484f8b",
+          "#cc4572",
+          "#f386d0",
+          "#7c85d2",
+          "#dfa365",
+          "#a75d49"
+        ]
+      }
+    },
+    {
+      "id": "braun-industrial",
+      "name": "Dieter-Era Industrial Hardware & Telemetry",
+      "images_analyzed": 5,
+      "feel": [
+        "machined",
+        "calibrated",
+        "tactile",
+        "utilitarian",
+        "crisp",
+        "instrument-grade"
+      ],
+      "signature_composition": "Either a strict uniform matrix of isolated square/squircle hardware modules floating on generous matte neutral ground, or a hero isometric/front-elevation device anchored centrally against clean specification margins with oversized tabular numerals, coordinate metadata, and bottom macro detail strips. Dark telemetry screens subdivide into sharp 0px rectilinear phase bands and ribbed corrugated chassis bays.",
+      "must_have_features": [
+        "Recessed tactile actuators including knurled rotary dials, vertical hex-socket sliders, horizontal orange tick-scale faders, and flush rectangular transport keys",
+        "Embedded mini-display windows styled as monochrome 7-segment LCDs, dark phosphor green-on-black CRT readouts, or live OLED timers paired directly with hardware controls",
+        "Perforated acoustic speaker grids rendered from strict uniform dot or rounded-slot matrices integrated cleanly inside chassis boundaries",
+        "Structured specification furniture: indexed vertical step counters (01–09), short solid black datum bars, publication/longitude coordinate blocks, and hairline connector lines linking diagrams to callouts",
+        "Strict functional signal-orange color gating reserved exclusively for primary power/record/active states, phase indicators, and translucent overprint accent bands",
+        "Macro inspection strips and timeline phase bars with diagonal hatched active blocks, dotted vertical drop-lines, and tabular numeric KPI counters"
+      ],
+      "look_landmarks": [
+        "Consistent generous squircle corner radii (~18–26% of module width) on light putty-plastic hardware tiles contrasted with razor-sharp 0px rectangular frames on dark control dashboards and print posters",
+        "Machined aluminum bezels, concentric circular dial recesses with hairline quadrant crosshairs, and knurled cylindrical edge-wheels",
+        "Translucent fluorescent orange acrylic housings and multiply-blended rectangular orange light bands casting over brushed silver metal",
+        "Fine micro-etched engraved labels, barcode/serial spec stickers, miniature hardware icons, and molded recessed ports (IN/OUT coaxial sockets)",
+        "Corrugated vertical ribbed sage-green metallic backplanes and horizontal louvered dashboard housings secured by flush fasteners"
+      ],
+      "palette_architecture": "Light hardware mode: ~75–85% warm off-white/putty studio backdrop (#EFECE9–#E5E5E3) and matte light-gray/brushed-silver enclosures (#DCDAD5–#B8BDC0), ~10–15% charcoal/graphite controls, bezels, and ink (#1E2022–#3A3E42), and ~5–8% high-chroma signal orange (#FF5500–#F26522, translucent coral #FF5A36) strictly for functional affordances. Dark telemetry mode: ~65% matte carbon-graphite (#1E2020–#262827), ~20% pale industrial sage-mint (#C7DDD0–#B6CBBF), ~15% signal vermilion-orange (#F16535) for active phases and numeric headers.",
+      "typography_rules": "Clean neo-grotesque sans-serif paired with technical monospace/7-segment display numerals. Oversized tight-tracked bold index numerals (e.g., 19/26, 01, 34, 95, 79) jump 6–10× over crisp micro-meta specs (7–10px uppercase tracked out +0.06em to +0.12em). Sub-labels pair lowercase descriptor text with sharp numeric dates, coordinates, and dotted thousands separators (5.302, 07.12.2035). Vertical rotated margin letters appear sparsely as structural spines. Occasional translucent-poster editions contrast neo-grotesque specs against vertical flared/stencil serif masthead lettering.",
+      "surface_and_lighting": "Soft diffused studio overhead lighting producing tight ambient-occlusion contact shadows directly beneath plastic/metal bezels and long crisp directional ground shadows under floating translucent objects. Matte bead-blasted polymer grain and subtle brushed-aluminum anisotropy prevent flat digital vector sterility; acrylic editions show internal refracted mechanics and specular edge rims.",
+      "motion_signature": "Mechanical detent and damped stepper physics—snappy cubic-bezier(0.2, 0.9, 0.25, 1) over 140–220ms for push-keys and phase switches, stepped discrete rotational snapping on dials, and zero bouncy overshoot.",
+      "anti_patterns": [
+        "Using glowing neon gradients, soft glassmorphism blurs, or rainbow accents instead of matte polymer, brushed metal, and disciplined single-accent orange",
+        "Sprinkling orange decoratively across headings, backgrounds, and passive chrome until its functional active/power meaning collapses",
+        "Mixing inconsistent corner radii inside a single hardware grid (e.g., pill buttons floating on random rounded cards without shared outer bezel geometry)",
+        "Dropping crisp micro-spec alignment—floating unindexed labels without datum lines, grid anchors, or tabular numeric alignment",
+        "Heavy wide diffuse drop shadows that detach hardware elements instead of seated recessed wells and tight contact shadows"
+      ],
+      "sub_variants": [
+        "Soft matte putty-gray modular appliance grid: playful squircle enclosures, perforated speaker matrices, physical sliders, and tiny orange pill/dot actuators",
+        "Swiss-spec machined aluminum & translucent acrylic poster: cool brushed silver hardware centered with a translucent orange multiply band, oversized numeral pairs, and coordinate metadata",
+        "Dark industrial mission-control telemetry: carbon-graphite dashboard slabs with corrugated sage-green panels, 0px signal-orange phase blocks with diagonal hatch patterns, and dotted vertical drop-lines"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 5,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 2,
+          "light-canvas": 2,
+          "dark-canvas": 1
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.662,
+        "lum_range": [
+          0.321,
+          0.844
+        ],
+        "avg_negative_space_ratio": 0.687,
+        "avg_edge_density": 0.141,
+        "top_accent_hexes": [
+          "#ac806a",
+          "#845d4e",
+          "#ae5043"
+        ]
+      }
+    },
+    {
+      "id": "brutalism",
+      "name": "Structural Brutalism & Raw Print Grid",
+      "images_analyzed": 8,
+      "feel": [
+        "unapologetic architectural mass",
+        "exposed structural honesty",
+        "raw print-press friction and grain",
+        "high-contrast confrontational clarity",
+        "utilitarian anti-polish confidence"
+      ],
+      "signature_composition": "An exposed, rigid modular grid sliced by razor-thin 1px solid hairline borders and anchored with 0px sharp corners. Monumental ultra-condensed or ultra-wide display typography dominates full horizontal spans—frequently broken mid-word across stacked lines or overlapping raw grayscale concrete photography—while vertical rotated ticker rails, technical diagram cells, registration crosshairs, and corner crop brackets frame dense micro-metadata. Layouts balance austere gallery/newsprint void against sudden flat slabs of solid color or dense schematic clusters, never relying on rounded cards or floating elevation.",
+      "must_have_features": [
+        "Strictly 0px border-radius on every frame, container, image crop, swatch, and button",
+        "Visible 1px structural divider grid or outer hairline frame partitioning asymmetric content modules",
+        "Registration crosshairs (+), L-shaped corner crop brackets, or ruled ticker borders marking grid intersections",
+        "Extreme typographic scale ratio: edge-to-edge monumental display headline paired with crisp micro uppercase/monospace specs (e.g., index numbers, scale labels, coordinates, motion hints)",
+        "Raw monochrome photography (concrete monoliths, brutalist cantilevers, stark silhouettes) rendered either crisp grayscale or heavily thresholded/stipple-dithered",
+        "At most one stark, unshaded industrial signal accent (signal red, deep crimson, brick rust/terracotta, or flat coral) applied as flat ink, edge rules, or geometric cutouts",
+        "Zero drop shadows, zero Gaussian blurs, zero soft gradients, zero glassmorphism"
+      ],
+      "look_landmarks": [
+        "Vertical rotated edge rail carrying repeating slashed technical directives (e.g., scroll/grid system labels) between diamond or dot dividers",
+        "Tiny vermilion or red crosshair target reticle centered inside an otherwise empty white grid cell",
+        "Flat solid red triangular/square overlays and hairline stripes tracing the exact perspective seams of monochrome concrete architecture",
+        "Mid-word hyphenless line breaks on oversized display type (splitting a single word abruptly across stacked rows)",
+        "Hollow stroked/outlined giant background display letters colliding directly with solid heavy black foreground display type",
+        "Compact technical schematic cells pairing overlapping wireframe circles, line-plot graphs with axes, vertical dot-matrix step bars, and barcode/file-meta stamps",
+        "Coarse stochastic mezzotint stipple portraits inset inside crisp 1px off-white frames against distressed matte charcoal",
+        "Heavy horizontal solid block bars replacing conventional bullet points beside stacked uppercase descriptor lists",
+        "Empty outlined square tracker boxes arranged in rows along banner edges connected by dashed hairline guide rules"
+      ],
+      "palette_architecture": "Monochrome mineral foundation built on raw newsprint/off-white (#EFECE8–#F4F3F0), cool draft-paper gray (#D4D6D6), weathered concrete mid-grays (#6E6E6E–#8C8C8C), distressed matte charcoal (#1A1A1A–#232323), and pure carbon ink (#000000). Color is strictly rationed to a single ungradiented industrial accent per composition: high-voltage signal red (#F0140A), deep Soviet crimson ground (#9B2621), flat coral-pink data card (#E55A64), or muted terracotta-rust display ink (#C4563B). Value separation is stark and flat—zero pastel tints, zero ambient colored glows.",
+      "typography_rules": "Three disciplined voices driven by maximum size contrast: (1) Monumental display sans—either ultra-condensed industrial grotesque, squared geometric block, or hyper-extended wide sans—set tight, uppercase, with crisp or lightly ink-distressed texture, occasionally broken mid-word, stacked at mismatched line widths, or rendered hollow-outlined at huge bleed scale; (2) Functional grotesk/sans subheads and compact uppercase lists with generous line rules or thick bar bullets; (3) Crisp micro monospace or technical sans metadata (8–11px) for specs, timestamps, coordinates, indices, and axis ticks, using double-slash separators (//), brackets, and vertical 90-degree rotations along structural margins.",
+      "surface_and_lighting": "Completely flat, non-illuminated orthographic print plane with zero virtual drop shadows or Z-axis depth illusion. Tactility comes exclusively from ink-and-paper surface grain: subtle paper fiber speckle, distressed charcoal poster noise, rough concrete macro swatches, coarse black-and-white stochastic stipple/dither screening, and unretouched overcast daylight in architectural photography.",
+      "motion_signature": "Mechanical, zero-bounce editorial snap: abrupt linear or hard cubic-bezier reveals (0ms–180ms), text splitting vertically along grid axes on scroll, crisp cell expansion shifting adjacent 1px hairlines without easing overshoot, crosshair reticles snapping precisely to grid intersections, and continuous steady ticker marquee travel along rotated side rails. No floating parallax drift, rubbery springs, or soft fade blurs.",
+      "anti_patterns": [
+        "Rounded card corners (>0px) or pill buttons softening the structural grid",
+        "Soft ambient drop shadows, colored neon glow halos, or frosted translucent glass panels",
+        "Smooth saturated multi-stop gradients, rainbow accents, or glossy 3D product renders",
+        "Polished warm lifestyle stock photography or heavily airbrushed imagery",
+        "Balanced polite SaaS 3-column feature cards with matching centered icons and generous soft whitespace",
+        "Decorative badges or micro-labels floating freely without snapping to a visible grid line or crosshair"
+      ],
+      "sub_variants": [
+        "Architectural Grid Lab: Off-white paper canvas, visible 1px cellular grid, vermilion crosshair & crop-bracket markers, rotated vertical left ticker rail, monochrome concrete photo cells, crosshair explore target",
+        "Constructivist Signal-Red Poster: Full crimson ground or light-grain paper hosting towering raw concrete architecture, mismatched-width stacked display titles, and razor-flat signal-red geometric cutouts/edge rules locked to building seams",
+        "Technical Zine Schematic: Cool gray paper divided by rigid black compartments containing wireframe diagrams, axis-labeled flat coral chart block, thresholded halftone photography, rotated vertical dotted trackers, and barcode meta stamps",
+        "Dithered Dark Zine & Kinetic Collage: Distressed charcoal canvas with coarse mezzotint stipple portraits, wide terracotta headline, and reticle glyph clusters—or stark black/white collage mixing giant outlined letters, solid condensed banners, perspective wireframe grids, and angled concrete prisms"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 8,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 7,
+          "light-canvas": 1
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.53,
+        "lum_range": [
+          0.346,
+          0.702
+        ],
+        "avg_negative_space_ratio": 0.519,
+        "avg_edge_density": 0.249,
+        "top_accent_hexes": [
+          "#a52f2f",
+          "#875857",
+          "#e13122",
+          "#a88378"
+        ]
+      }
+    },
+    {
+      "id": "claymorphism",
+      "name": "Claymorphism & Sculpted Tactile UI",
+      "images_analyzed": 10,
+      "feel": [
+        "plump-tactile",
+        "matte-sculpted",
+        "playful-approachable",
+        "pillow-soft",
+        "crafted-physical",
+        "cushioned"
+      ],
+      "signature_composition": "Rounded, physically extruded cards, modular icon grids, and layered organic hill/wave slabs arranged with generous breathing room on flat pastel or warm neutral grounds. Dashboards split into balanced inset/raised modules (clock/calendar rail, status list, hero tactile stack), while editorial pieces stack chunky hand-molded or inflated 3D forms edge-to-edge or directly overlapping crisp flat grid typography.",
+      "must_have_features": [
+        "Paired raised (extruded button/knob/card) and recessed (inset toggle track, search bar, dial well) surfaces sharing the same ambient ground tone to telegraph pressability",
+        "Chunky, puffy 3D iconography and organic blob forms with rounded bevels and zero razor-sharp 90° edges",
+        "Subtle tactile active states such as a soft lavender-blue perimeter halo glow around active pill toggles, circular fingerprint pads, or LED dot steppers",
+        "Layered terrain-like data visualizations (sculpted wave/area ridges, thick extruded pie wedges, domed circular dials) rendered like physical matte cardstock or clay models",
+        "Minimal flat micro-labels, thin wireframe margin hairlines, or crisp monospace metadata grounding playful 3D hero forms so layouts stay legible and structured",
+        "Consistent single-direction soft ambient lighting unifying icons, knobs, raised tiles, and recessed wells into one believable tabletop scene"
+      ],
+      "look_landmarks": [
+        "Generous puffed corner radii (20px–32px on cards/dashboards, full spherical/capsule rounding on sliders, knobs, toggles, and hand-molded icons)",
+        "Dual-sided shading: soft warm-white top-left highlight + broad diffused bottom-right shadow cast against matte clay/paper grounds (zero hard black hairline outlines)",
+        "Organic micro-surface texture: subtle matte polymer grain, light fingerprint/tool impressions on handmade icons, or soft fuzzy velvet texture on puffy 3D lettering",
+        "Slight seam/pinch dimples and tucked contact shadows where interlocking inflated forms press against each other",
+        "Color-coded tiny circular status beads, recessed pill tracks, and floating pastel pin markers anchoring functional dashboard UI",
+        "Occasional flat Swiss/monospace framing lines (1px black rules, crisp dates, stacked metadata) contrasting directly against bulbous 3D elements"
+      ],
+      "palette_architecture": "Splits cleanly across calm neutral-pastel UI systems and saturated toybox editorial palettes. UI slabs rely on 65–75% soft off-white, putty, or pale sage-gray surfaces (#e6e6e6, #efeae2, #ced7d3) accented by 20–30% muted matte clay hues—dusty lilac (#b5a8d4), sage green (#7a9c8e), terracotta peach (#dba278), blush pink (#e5b9c0), sky blue (#98bdd9), and pale butter cream (#f0e4cc)—plus tiny cool lavender-periwinkle glows (#9aa2ff) on active states. Expressive/editorial clay uses flat neutral backdrops (#eae5e1, #f7dc4f, #09090a) paired with high-chroma sculpted pigments: signal red (#e53b44), electric cobalt (#3c52a8), emerald green (#1fa34a), hot bubble pink (#f26db6), golden amber (#f2b938), and vivid cyan (#29a3e8).",
+      "typography_rules": "Keeps type simple, sturdy, and secondary to the tactile forms: clean rounded or geometric neo-grotesks in medium/bold weight for UI headers, lowercase playful display headlines overlapping clay blobs, ultra-bold italic/slanted grotesks for festival-style inflated posters, and tight monospace metadata (dates, versions, bracketed notes) hugging thin hairline rules. Numerals sit clean and generously spaced (e.g., slash dates like 06/11 or 22/10–13/11).",
+      "surface_and_lighting": "Primarily soft matte diffuse shading (wide directional key light from upper-left with gentle ambient occlusion crevices and creamy shadow falloff, zero mirror-chrome glare) creating chalky ceramic, polymer-clay, or felt-like weight. One energetic sub-variant introduces smooth satin/vinyl-inflated sheen with tiny tight specular hotspots on interlocking rounded tubes. Shadows are tinted softly toward warm gray, sage, or background hue rather than stark black.",
+      "motion_signature": "Plush, damped, squishy spring physics—gentle press-in compression (scale 0.96, shadow tightens and inner shadow deepens) followed by a soft cushioned rebound (cubic-bezier(0.34, 1.35, 0.64, 1) or soft spring with damping ~18–22, stiffness ~220–260) at 280–420ms. Feels like depressing real putty or a matte silicone keycap.",
+      "anti_patterns": [
+        "Sharp 0–4px square corners or hard 1px solid borders around clay panels—instantly breaks the molded plump illusion",
+        "Harsh dark charcoal drop shadows (opacity > 0.35) or glass-like transparent blur strips mixed onto opaque clay slabs",
+        "Sterile plastic CG gloss across every card when matte polymer diffuse shading with subtle grain sells the warmth",
+        "Low-contrast white text placed directly over pale pastel peach/butter clay surfaces without darkening the ink to slate/espresso",
+        "Overly dense tiny tables or complex multi-column charts crammed inside thick-padded clay cards (starves the cushions of space)"
+      ],
+      "sub_variants": [
+        "Soft Extruded UI / Clay-Neumorphic Dashboards — monochromatic pale gray, cream, and sage-stone cards with paired raised/recessed controls, glowing lavender active toggles, and sculpted matte terrain charts",
+        "Handmade Polymer Clay Icons & Objects — chunky matte 3D UI icons and playful organic blobs with authentic thumbprint/grain texture cast softly over flat pastel or warm off-white grounds",
+        "Inflated & Puffy Editorial Clay Posters — saturated interlocking glossy-satin vinyl forms or fuzzy puffed 3D lettering layered starkly against Swiss grid copy, bold red/yellow frames, or monochrome halftone portraits"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 10,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 6,
+          "light-canvas": 4
+        },
+        "dominant_density": "spacious-restrained",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.662,
+        "lum_range": [
+          0.369,
+          0.828
+        ],
+        "avg_negative_space_ratio": 0.637,
+        "avg_edge_density": 0.114,
+        "top_accent_hexes": [
+          "#ccb336",
+          "#968544",
+          "#d7c470",
+          "#15b0a4",
+          "#d48452",
+          "#42b567"
+        ]
+      }
+    },
+    {
+      "id": "conceptual-sketch",
+      "name": "Technical Blueprint, Exploded Line-Art & Hand-Sketch Wireframe",
+      "images_analyzed": 7,
+      "feel": [
+        "analytical",
+        "drafted",
+        "dissected",
+        "hand-crafted",
+        "schematic",
+        "exploratory"
+      ],
+      "signature_composition": "Central hero diagrams disassembled vertically along dashed axonometric/isometric axes or plotted inside interlocking isometric cutaway cubes, framed by generous margins carrying structured leader-line callouts, numbered balloon indices, elevation mini-views, and clean component legends. Lo-fi UI variants place hand-drawn browser shells and tilted paper perspective mockups with radiating vanishing lines.",
+      "must_have_features": [
+        "Numbered circular callout balloons or horizontal tick indices linked cleanly to exact sub-parts via crisp hairline/orthogonal leader lines",
+        "Vertical dashed explosion/alignment axes showing structural relationships and assembly order across stacked layers",
+        "Dedicated bottom or side legend tables enumerating every numbered component, note, or material specification",
+        "Mini orthographic section/elevation thumbnails (e.g., front + side cross-section boxes, scale bars like 200 m / 18–50 m) anchoring spatial scale",
+        "Hatching, stippling, or parallel diagonal line fills replacing flat solid CSS colors to express wireframe media slots, cutaways, volume shading, and texture",
+        "Visible construction scaffolding including faint perspective vanishing-point rays, drafting border frames, and layered architectural cut-planes"
+      ],
+      "look_landmarks": [
+        "Ultra-fine variable-weight drafting strokes (0.5–1px technical hairline outlines with slightly heavier 1.5–2px outer silhouettes)",
+        "Cross-hatched cutaway edges and parallel diagonal/wavy line shading inside UI media placeholders and tab bars",
+        "Slightly wobbly organic hand-drawn ink paths on lo-fi wireframe kits paired with subtle flat gray offset drop shadows",
+        "Rich monochrome stippled sponge/risograph shading inside dark ultramarine isometric cubes",
+        "Extreme white-on-black curved directional contour hatching sculpting organic 3D surface topology out of pure pitch black"
+      ],
+      "palette_architecture": "Four distinct monochrome/duotone drafting palettes: (1) archival off-white/cream paper (#F5F4EE–#ECE9DF) with fine dark graphite/ink linework (#1D1E1F–#3A3A3A) and soft cool gray fills; (2) cyanotype blueprint ground (~85% textured Prussian cobalt blue #214B93–#2C5AA6) with crisp white vector/chalk linework (#F3F7FD); (3) crisp cream ground framed in deep ultramarine ink (#12279B) with layered translucent cobalt washes; (4) pitch-black ground (#020202) with directional white contour strokes (#E8E8E8). Marker UI sketch adds muted sage-green/cool-gray alcohol marker washes.",
+      "typography_rules": "Compact engineering/drafting sans-serif and condensed technical uppercase for annotations, legends, and extruded axonometric titles (aligned along isometric planes in blueprint posters). Hand-drawn UI wireframes use loose humanist/handwritten sans labels and tiny numeric indices inside circular bubbles (1–52). Keep callout copy terse, factual, and strictly aligned along left/right datum columns.",
+      "surface_and_lighting": "Paper-first drafted flatness: subtle fibrous archival paper speckle, dusty blueprint wash texture, or stippled blue grain. Alcohol-marker studies show soft layered stroke overlap and translucent ink buildup; scratchboard renders simulate dramatic directional rim lighting exclusively through dense white contour line spacing on pitch black.",
+      "motion_signature": "Pen-plot and assembly-draft physics—SVG stroke-dashoffset line-drawing reveals (600–900ms, cubic-bezier(0.25, 0.8, 0.25, 1)), smooth vertical exploded-layer expansion on hover/scroll along isometric Z-axes, and crisp sequential callout balloon pops (40ms stagger).",
+      "anti_patterns": [
+        "Replacing crisp linework, hatching, and stipple with smooth CSS gradients or glossy 3D photorealistic meshes",
+        "Floating labels randomly without aligned vertical/horizontal leader lines connected directly to numbered target points",
+        "Inconsistent stroke weights between outer silhouettes, internal mechanical edges, and faint construction/explosion guides",
+        "Multi-color UI dashboards breaking the strict monochrome/duotone discipline of technical drafting and cyanotype prints",
+        "Sterile vector boxes devoid of drafting framing, legend hierarchy, scale ticks, or subtle paper/blueprint texture"
+      ],
+      "sub_variants": [
+        "Archival & modern exploded technical diagram: fine black/graphite isometric hardware line-art with vertical dashed axes, 1–52 leader-line balloons, cross-hatching, and structured parts legend",
+        "Cyanotype blueprint & ultramarine axonometric cutaway: deep blue paper with white cross-section linework OR white paper with crisp blue-bordered isometric cutaway cubes and stippled blue depth washes",
+        "Hand-drawn UI wireframe & contour scratchboard: wobbly ink browser/component kits with diagonal/wavy hatched media slots, marker-rendered perspective sketches, and white-on-black directional graphite surface studies"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "light-canvas",
+        "tone_split": {
+          "light-canvas": 5,
+          "mixed-contrast": 1,
+          "dark-canvas": 1
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.697,
+        "lum_range": [
+          0.32,
+          0.923
+        ],
+        "avg_negative_space_ratio": 0.578,
+        "avg_edge_density": 0.229,
+        "top_accent_hexes": [
+          "#5a72a5",
+          "#3c48b7",
+          "#8e97d3"
+        ]
+      }
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Tactical Sci-Fi HUD, Phosphor Terminal & Neo-Cyber Lab",
+      "images_analyzed": 15,
+      "feel": [
+        "synthetic",
+        "surveillance-grade",
+        "engineered",
+        "dystopian",
+        "high-tech",
+        "modular"
+      ],
+      "signature_composition": "Strictly engineered modular frames built around either a central biometric/robotic/editorial subject (close-up dithered eye, mechanical bust, cyber-armored figure, chrome hand with bloom, orbital station, weathered glass hardware) or a pure schematic PCB canvas. Borders use chamfered 45° corner cuts, notched die-cut plates, or uniform hairline grid overlays, flanked by structured perimeter HUD bars, concentric radar reticles, side rails of rotated telemetry, and asymmetric dossier tables.",
+      "must_have_features": [
+        "Chamfered 45° clipped panels, stepped notched white/dark die-cut plates, or sharp hairline-ruled dossier grids containing structured subject profiles and technical metadata",
+        "Biometric and surveillance modules: corner-bracketed fingerprint/eye scans, waveform sine-plot boxes, threat/index star ratings, LED progress pills, and // SCAN MODE frosted overlays",
+        "Dense sci-fi graphic hardware: concentric radar/orbital rings with degree ticks (30°, 60°), diagonal chevron progress tracks, PCB circuit traces with chip pins, hatch stripes, and barcode/QR rating blocks",
+        "Bilingual technical micro-typography combining English uppercase telemetry with optional CJK/katakana system stamps, serial codes (A-34, 07/AI, 404), and graphic-content/security warning tags",
+        "Stark contrast treatments on photography/renders: either heavy ordered Bayer/LED dot-matrix dithering and scanlines on dark grounds, or razor-clean chrome/ceramic cutouts breaking across light laboratory grids",
+        "Clear focal interactive triggers framed as outlined chamfered action buttons, high-contrast solid pill CTAs, or > command-prompt directive blocks"
+      ],
+      "look_landmarks": [
+        "45° chamfered corners and asymmetric stepped notches on frames, plates, and CTA buttons (far more defining than generic rounded rectangles)",
+        "1px glowing phosphor hairlines with soft horizontal scanlines and subtle pixel bloom strictly inside CRT/terminal variants, versus ultra-crisp matte 1px white/dark technical rules in lab/HUD variants",
+        "Distinctive material treatments: warm copper PCB trace vectors, iridescent glass/liquid-chrome masks, frosted translucent overlay cards with blue corner brackets, and textured printed paper/archival noise",
+        "Futuristic wide/extended sci-fi display glyphs, slanted geometric letterforms, sliced stencil typography, and crisp pixel/monospace data fonts",
+        "Precision geometric icons: chevrons, crosshairs, diamond hazard warning emblems, concentric rings, registered-mark stamps, 4-point sparkles, and segmented meter blocks",
+        "Dedicated metadata rails anchoring outer canvas edges with vertical rotated strings, timestamps, version numbers, and palette/color-synthesis swatch bars"
+      ],
+      "palette_architecture": "Never generic pink-purple neon gradients; spans four disciplined high-contrast palettes: (1) CRT/Surveillance darks — noisy navy-black (#05080D) or olive-black (#0C1206) with phosphor cyan-blue (#66B8FF), phosphor lime (#B8FF4D), or electric indigo dot-matrix (#4A55FF + #7AFFC2) glow; (2) Dark Tactical/Poster — matte charcoal/black (#08090B–#141414) paired with sharp crimson red (#E01A22), acid chartreuse (#C8FF00), violet-indigo (#5B52FF), warm copper PCB orange (#D99B72 on #150D09), or stark luminous white (#FFFFFF); (3) Clean Cyber Lab — cool off-white/slate (#E4E9ED–#F2F4F6, ~70% area) with royal cobalt (#2563EB), electric yellow-lime (#EAFF3D), and jet black; (4) Archival/Hardware Editorial — weathered charcoal, cream, pale rose, and slate-teal grid overlays.",
+      "typography_rules": "Multi-tier technical hierarchy led by wide, angular, horizontally stretched sci-fi display fonts (or bold fragmented stencils / clean neo-grotesque headlines in light lab modes), paired with crisp condensed or wide-tracked uppercase sub-headers, monospace terminal strings (>, //, 01–25, VERSION: 3.4), and dense micro-spec tables (7–10px). High contrast between towering centered/split titles and ultra-fine vertical edge captions, bilingual index tags, and zero-padded serial codes.",
+      "surface_and_lighting": "Splits cleanly across sub-modes: CRT/dossier variants feature authentic raster scanlines, heavy horizontal/LED halftone dithering, analog phosphor bloom, and subtle film grain/noise; Dark tactical/editorial variants pair glossy chrome, specular glass refraction, and hard studio rim lights on 3D/photo subjects against flat matte panels and subtle paper grain; Light lab variants use soft studio diffused lighting, ultra-clean frosted glass cards with blurred refraction, and razor-sharp flat white/gray surfaces.",
+      "motion_signature": "Disciplined, machine-instrumented choreography: quick crisp stepped reveals (100–180ms) for chamfered frame locks, radar ring slow continuous sweeps, subtle scanline flicker or phosphor luminance breathing (never strobing), smooth precision slide-ins along hairline grid tracks, and crisp diagonal wipe/glitch-slice transitions on state switches.",
+      "anti_patterns": [
+        "Defaulting to cliché hot-magenta/cyan synthwave sunsets, wet neon rain street skylines, or glowing purple cyberpunk tropes completely absent from these references",
+        "Using sloppy generic bevels, muddy heavy drop shadows, or unreadable glowing rainbow text across every element",
+        "Building soft puffy rounded cards and playful bubbly emoji UI with zero chamfered geometry, technical hairlines, or telemetry framing",
+        "Leaving large decorative empty dark spaces without PCB traces, hairline grids, radar ticks, corner brackets, or metadata anchors",
+        "Mixing random unaligned decorative glyphs with no underlying structured dossier, spec-card, or modular grid logic"
+      ],
+      "sub_variants": [
+        "Phosphor CRT Terminal & Biometric Dossier: dark noisy canvas with heavy scanlines, Bayer/LED dot-matrix portraits, copper PCB line-art schematics, sine waveforms, and > monospace surveillance readouts",
+        "Dark Tactical HUD & Neo-Sci-Fi Poster: deep matte charcoal/black with chamfered white/accent bracket frames, wide glowing display type, radar rings, crimson/acid-lime/violet-indigo accents, and bold orbital/armored/dithered hero subjects",
+        "Light Clinical Cyber Lab & Techwear Grid: crisp cool off-white or slate-gray grid canvas with notched die-cut panels, frosted // SCAN MODE overlays, chrome robotics or tactical lookbook cutouts, cobalt/electric-yellow pill CTAs, and warning micro-labels"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 15,
+        "dominant_tone": "dark-canvas",
+        "tone_split": {
+          "mixed-contrast": 5,
+          "dark-canvas": 8,
+          "light-canvas": 2
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.387,
+        "lum_range": [
+          0.162,
+          0.873
+        ],
+        "avg_negative_space_ratio": 0.483,
+        "avg_edge_density": 0.283,
+        "top_accent_hexes": [
+          "#a4b717",
+          "#88654f",
+          "#435976",
+          "#6b8ea8",
+          "#5a6a97",
+          "#bb3033"
+        ]
+      }
+    },
+    {
+      "id": "dark-mode-ui",
+      "name": "Monochrome Technical Telemetry & Terminal Dark UI",
+      "images_analyzed": 7,
+      "feel": [
+        "clinical",
+        "nocturnal",
+        "razor-sharp",
+        "austere",
+        "instrumental",
+        "archival"
+      ],
+      "signature_composition": "Edge-to-edge pure-black viewport carved into dense hairline-ruled cells, asymmetric multi-column instrument decks, or stacked horizontal spec bands with zero decorative padding waste. A single high-density graphic focal anchor (point-cloud terrain peak, dithered cutout portrait, wireframe globe, Sankey chord matrix, or towering uppercase statement) anchors the composition while tabular metadata, bracketed controls, and ruler ticks lock tightly to the surrounding borders.",
+      "must_have_features": [
+        "Inline bracketed interactive controls and list states such as [ START ], [ CONFIGURE ], and [ value ] field slots with inverted solid-white fill for the active or focused item",
+        "Monospace key-value telemetry tables pairing double-slash or padded keys against right-aligned numeric/status readouts and binary checkboxes ([■] / [ ])",
+        "Calibrated linear tick-mark rulers, stepped LED-style vertical bar equalizers, chord/Sankey connection graphs, and histogram waveforms rendered purely in 1px strokes and solid blocks",
+        "Technical framing furniture including corner L-brackets, + registration crosshairs, vertical rotated unit tags (e.g., °C, hPa, m/s, %), and top/bottom status index bars",
+        "Procedural monochrome data graphics such as Bayer/halftone dithered imagery, dotted point-cloud topographies, or concentric wireframe meshes replacing photographic thumbnails",
+        "Strict binary state clarity where selected rows, highlighted cells, and primary status badges flip cleanly from white-on-black to black-on-white with zero hue change"
+      ],
+      "look_landmarks": [
+        "0px sharp rectangular corners on structural frames, panels, and buttons (only occasional subtle 4–8px radius on outer poster containers)",
+        "Crisp 1px solid hairline borders and box-drawing dividers in pure bone/off-white (#D8D8D8–#FFFFFF) or muted graphite (#262626–#4A4A4A)",
+        "Zero drop shadows and zero blurred glow halos on UI chrome; rare micro-bloom reserved strictly for lit CRT-style instrumentation numerals",
+        "High-contrast monochrome glyph language: solid/outline geometric stars and hearts, warning triangles with exclamation marks, corner crop ticks, and dot-matrix separators",
+        "Hairline background coordinate grids, subtle concentric orbital arcs, or faint dark-gray vignette textures preventing flat voids on sparser screens",
+        "Uniform solid-white inverted chips and boxed unit indicators (e.g., rectangular white outline around °C or mm/day) for instant optical anchoring"
+      ],
+      "palette_architecture": "Strictly achromatic 99–100% dark-to-light scale with zero chromatic accents. Deep OLED/matte-black base canvas (#000000 to #0B0B0B, ~75–85% area), dark-graphite secondary wells and gridlines (#121212 to #2B2B2B, ~8–12%), mid-gray muted captions and secondary chart vectors (#5E5E5E to #8A8A8A, ~3–5%), and crisp off-white/bone primary text, hairlines, active fills, and dithers (#E5E5E5 to #FFFFFF, ~5–10%). One variant uses a stark pure-white outer print mat framing a pitch-black data screen.",
+      "typography_rules": "Monospace and tight technical neo-grotesque/pixel-display pairings throughout. Display titles use uppercase wide or condensed geometric sans, chunky pixel-bitmap wordmarks, or bold monospaced headers; body, tables, and chrome lock into crisp tabular monospace at 9–13px with generous uppercase tracking on section headers and index labels. Extreme size jumps (e.g., 48–72px uppercase hero or numeric readouts next to 9–10px micro-telemetry). All numerals use tabular lining figures with explicit leading zeros (00, 01, 42.5, -25, 2,930,512).",
+      "surface_and_lighting": "Ultra-flat emissive-ink-on-void surface treatment with no physical drop shadows, gradients, or glass frosting. Depth is simulated exclusively through luminance hierarchy (bright white foreground vs dim gray background grids), dense halftone/stipple/point-cloud dot spacing, crisp inverted white blocks, and faint optical micro-vignetting or subtle paper/screen grain on dense archival layouts.",
+      "motion_signature": "Mechanical, zero-overshoot, snapped precision: fast cubic-out or stepped ease transitions (80–160ms) with discrete quantized ticks for gauges, bracketed button fill inversions (instant or 60ms snap), horizontal scanline/typewriter text reveals for telemetry tables, and subtle micro-parallax or slow continuous rotation only for wireframe/point-cloud data plots. Avoid bouncy springs or syrupy blurs.",
+      "anti_patterns": [
+        "Introducing purple, blue, cyan, or teal SaaS accent buttons, glowing neon shadows, or gradient mesh blobs",
+        "Using soft 16–24px rounded SaaS cards, frosted glass blurs, or layered gray-on-gray elevation shadows",
+        "Replacing dense monospace tabular readouts and tick rulers with airy marketing paragraphs and generic rounded pill badges",
+        "Using proportional humanist body fonts with mixed-case casual button copy instead of uppercase/bracketed tabular labels",
+        "Leaving huge empty rounded card gutters with drop shadows instead of tightly ruled 1px structural grids"
+      ],
+      "sub_variants": [
+        "Minimal Editorial Dark Mobile: single-column pure-black screen with monumental uppercase sans hero, subtle concentric background grid, stacked right-aligned nav, and underlined minimalist CTA",
+        "Tactical Telemetry HUD: dense 3-column instrument deck combining bracketed menu lists, inverted active bars, stepped LED visualizers, wireframe meshes, and elevation graphs",
+        "Archival ASCII/Dither Spec Sheet: full-bleed boxed monochrome layouts using double-line terminal borders, stipple/Bayer dithered cutouts, point-cloud topographies, and retro bitmap release headers"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "dark-canvas",
+        "tone_split": {
+          "dark-canvas": 7
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "horizontal-bands-dominant",
+        "avg_mean_luminance": 0.169,
+        "lum_range": [
+          0.049,
+          0.368
+        ],
+        "avg_negative_space_ratio": 0.629,
+        "avg_edge_density": 0.235,
+        "top_accent_hexes": []
+      }
+    },
+    {
+      "id": "editorial-design",
+      "name": "Avant-Garde Magazine, Monograph & Zine Editorial",
+      "images_analyzed": 10,
+      "feel": [
+        "curated",
+        "dramatic",
+        "literary",
+        "high-contrast",
+        "layered",
+        "expressive"
+      ],
+      "signature_composition": "Dramatic full-bleed photographic or poster spreads governed by visible structural grid lines, alternating between ultra-clean magazine/monograph asymmetry (human or architectural B&W plates slicing through oversized wordmarks or white window-pane cuts) and dense experimental zine layering where type, halftone photography, and annotations intentionally collide and overprint.",
+      "must_have_features": [
+        "Figure-ground depth interleaving where photography subjects cross directly in front of and behind oversized masthead display type or white pane-grid dividers",
+        "Visible scaffolding elements: faint exposed full-height column/row hairlines, corner bracket crop marks, vertical/horizontal datum bars, registration crosses (+), and scissor/cut dotted lines",
+        "Editorial publication metadata including issue/volume numbers, coordinates, date stamps, vertical rotated credits, barcodes, and numbered architectural/essay captions",
+        "Curated contrast pairings inside one layout—monochrome photography beside small brutal crimson/red ink plates, distressed display stamps, or horizontal noise-bar graphics",
+        "Directional micro-navigation signs (crisp corner arrows [↗], bold red/black directional block arrows, prev/next arrows, and inverted rectangular button tags)",
+        "Editorial text rhythm mixing indented narrative lead paragraphs, numbered index lists, pull-quote manifestos, and narrow multi-column micro-glossaries"
+      ],
+      "look_landmarks": [
+        "Razor-sharp 0px image crops, bordered cards, and rectangular text highlight strips (reversed black-on-white or acid-yellow highlighter bands)",
+        "Exposed white rectangular gutter splits carving a single monochrome action photograph into a dynamic 3×3 window grid",
+        "Distressed ink grunge textures, coarse newsprint halftone dot screens, and faint cyan/magenta/yellow offset misregistration traces behind clean architectural plates",
+        "Pixel-jagged cutout mask outlines and high-chroma electric blue vector paths overlapping raw monospace essay text in experimental zine mode",
+        "High-contrast full-height vertical/condensed wordmarks with translucent grey overlap knockouts where crossing dark limbs/garments"
+      ],
+      "palette_architecture": "Primary light editorial mode: ~70% crisp gallery white or warm alabaster/stone paper (#FFFFFF, #F7F5F0, #E8E7E3), ~25% stark photographic black and charcoal grays (#0A0A0A–#333333), and ~5% surgical crimson/signal red (#D6181A–#E21B17) for punctuation squares, arrows, distressed overlays, and vertical keywords. Dark exhibition mode: ~80% deep obsidian charcoal (#121210–#191916), ~15% warm bone-ivory type/CTAs (#E9E4D8), and ~5% misty monochrome plates. Zine/music variant introduces acid yellow highlighter (#E6F24B), cobalt grain (#3D57C4), or cobalt outline stroke (#0033FF).",
+      "typography_rules": "Extreme typographic choreography pairing contrasting genres: high-contrast Didone/editorial italic serifs for refined mastheads and exhibition titles; ultra-tight neo-grotesque heavy or ultra-condensed sans for manifesto impact lines (Buy less. Feel more., GRACE IN EVERY MOTION); typewriter/monospace for raw list indexes, technical film notes, dates, and captions. Aggressive scale jumps (12–16×), deliberate vertical rotated spines (90°/-90°), crossed strikethrough accents, mixed inline highlight strips, and tabular dates (12.06–17.08 2026).",
+      "surface_and_lighting": "Flat tactile print aesthetic spanning silky matte magazine stock, gritty xerox halftone dots, heavily grained color film washes, and subtle crumpled flyer paper creases. Dark web exhibition mode relies on atmospheric low-key glow, misty particle clouds, and eclipse silhouettes rather than hard specular lighting.",
+      "motion_signature": "Editorial curtain and shutter pacing—smooth deliberate cubic-bezier(0.22, 1, 0.36, 1) over 450–700ms with staggered text/plate unmasking along grid hairlines, subtle parallax depth separation between foreground subjects and monumental background mastheads, and zero playful bounce.",
+      "anti_patterns": [
+        "Treating display mastheads and photography as strictly isolated stacked rows with zero overlap, bleed, or typographic interplay",
+        "Using generic rounded pill cards, soft shadows, or uniform SaaS spacing that erases magazine pacing and tension",
+        "Applying consistent mid-weight typography everywhere—flattens the dramatic jump between towering serif/condensed titles and whisper-small metadata",
+        "Forgetting editorial framing details (issue stamps, hairline grids, coordinates, barcodes, captions, or section indices) that create print authority",
+        "Over-decorating every image with heavy grunge when alternating pristine plates with one raw accent creates stronger rhythm"
+      ],
+      "sub_variants": [
+        "High-fashion / architectural monograph spread: stark white or warm stone canvas, exposed thin grids, crisp B&W figures/buildings breaking over tall Didone or vertical sans wordmarks, sparse crimson accents",
+        "Dark atmospheric exhibition web editorial: deep charcoal #141413 ground, warm ivory italic serif display, misty cosmic/particle photography, sharp 0px framed program cards, quiet corner arrows",
+        "Deconstructive zine & underground flyer: acid-yellow highlighter strips over monospace lists with jagged blue vector overlays, heavy halftone photocopied portraits with knockout strips, or textured indigo/amber crop-bracketed posters"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 10,
+        "dominant_tone": "light-canvas",
+        "tone_split": {
+          "light-canvas": 7,
+          "dark-canvas": 1,
+          "mixed-contrast": 2
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.642,
+        "lum_range": [
+          0.18,
+          0.879
+        ],
+        "avg_negative_space_ratio": 0.545,
+        "avg_edge_density": 0.214,
+        "top_accent_hexes": [
+          "#dbe94f",
+          "#bec670"
+        ]
+      }
+    },
+    {
+      "id": "glassmorphism",
+      "name": "Glassmorphism & Optical Refraction",
+      "images_analyzed": 12,
+      "feel": [
+        "refractive",
+        "airy-luminous",
+        "tactile-crisp",
+        "translucent",
+        "cool-editorial",
+        "weightless"
+      ],
+      "signature_composition": "Floating rounded translucent panels, arch overlays, or bent clear optical prisms suspended over high-contrast blurred photography, rolling gradients, or stark typography. Common layouts include centered single hero widgets, paired collapsed-rail plus expanded-drawer navigation sheets, 1-over-2x2 bento telemetry grids, and poster frames where sharp glass planes bisect oversized serif or sans letterforms.",
+      "must_have_features": [
+        "High-blur backdrop translucency (`backdrop-filter: blur(16px–32px)`) letting underlying photo hues, glowing mesh orbs, or motion-blurred silhouettes bleed softly into card fills",
+        "Ultra-thin 1px directional specular edge borders fading brighter on lit top-left corners and dissolving toward darker opposite edges",
+        "Active state indicators rendered as frosted inner pills, solid high-contrast white capsules (e.g., active day selector), or crisp vertical left white accent bars inside navigation rows",
+        "Minimal embedded data controls such as micro tick-ruler gauges with tiny yellow/lime triangular pointer markers, tabular calendar grids with thin colored event underlines, and dual temperature direction pills",
+        "Clear layered depth pairing foreground razor-sharp typography/icons above a blurred glass plane above vivid unblurred or motion-blurred background imagery",
+        "Optional paired collapsed icon-rail and expanded drawer panels with subtle horizontal divider hairlines and rounded footer profile rows"
+      ],
+      "look_landmarks": [
+        "Generous squircle and rounded-rectangle radii (20px–36px on widgets/cards, 999px full capsules on active pills, status clocks, and arch sheets)",
+        "1px semi-transparent white-to-clear hairline perimeter strokes simulating polished bevel edges",
+        "Optical chromatic dispersion fringes (subtle red/yellow/cyan/violet RGB edge splitting) on thick glass cubes, beveled blocks, fluted ribs, and liquid-glass card edges",
+        "Dot-matrix LED numerals for futuristic telemetry metrics alongside ultra-thin geometric sans numerals for weather/time readouts",
+        "Very soft, diffused dark ambient drop shadows or none at all—separation relies on luminance shift, blur contrast, and rim highlight rather than heavy shadows",
+        "Simple 1.5px outline monochrome icons paired with occasional glowing blurred accents (sun/cloud glow, pastel mesh orbs) peeking from behind the pane"
+      ],
+      "palette_architecture": "Transparent neutral tint fills (rgba(255,255,255,0.08–0.22) for light frosted cards; rgba(12,15,18,0.28–0.45) for dark smoked panes) carry 0–15% opaque mass while letting saturated backdrop colors supply 60–75% of visual chroma: forest/botanical greens (#1b3b24, #4c7c48), sky-to-meadow gradients (#6da3c8, #3d6b38), rose-crimson silk (#c86c6d, #1a0d10), pastel lavender-peach-cyan mesh orbs (#c8a8f0, #f6c2a8, #9cd0ff), or moody teal-amber motion blurs (#254752, #b88b58). Text stays crisp off-white/pure white (#f8fafc) on dark/saturated glass or charcoal (#111214) on light editorial glass, with razor-sharp accents like pale lime-yellow (#e8f08a), coral red (#e0433e), or royal blue (#2248ff) reserved for markers and dates.",
+      "typography_rules": "Pairs two distinct registers depending on mode: UI widgets use ultra-clean geometric or neo-grotesk sans in light/regular weights for large tabular numerals (28°C, 34°C, 09:16), medium/semibold for concise section headers, and LED dot-matrix numerals for quantitative telemetry; editorial glass posters contrast massive high-contrast Didone/modern serifs or tight-tracked grotesks distorted behind prisms against micro uppercase metadata with crisp tracking. Dates, metrics, and calendar cells enforce tabular alignment; active words/units drop cleanly one weight step lighter or shrink beside hero numbers.",
+      "surface_and_lighting": "Combines frosted matte diffusion (gaussian backdrop blur + subtle inner surface sheen from top-left to transparent bottom-right) with sharp optical refraction cues: rim-lit 1px edges, beveled edge distortion squeezing background lines inward at card borders, fluted ribbed dispersion ridges, and subtle RGB chromatic aberration along thick crystal angles. Highlights stay cool-white and specular without metallic grain or noisy drop shadows.",
+      "motion_signature": "Silky, low-friction, buoyant deceleration—cubic-bezier(0.22, 1, 0.36, 1) at 320–480ms for panels and drawer glides, with gentle parallax drift of background mesh orbs/photos underneath fixed frosted panes and subtle refractive highlight sweep across the 1px rim on hover/focus. No bouncy overshoot or snappy linear cuts.",
+      "anti_patterns": [
+        "Thick muddy gray/white solid borders (2px+ opaque white) or heavy black drop shadows that make panes read as stickers instead of translucent glass",
+        "Flat high-opacity milky rectangles lacking backdrop color variance or underlying edge distortion behind them",
+        "Low-contrast gray text placed directly over bright spots peeking through a frosted pane without an adaptive inner dark/light scrim gradient",
+        "Mixing aggressive neon outer glow boxes with delicate optical rim highlights—breaks the refined refractive illusion",
+        "Overcrowding blurred cards with dense nested borders, badges, or saturated gradients that compete with the single hero focal layer"
+      ],
+      "sub_variants": [
+        "Frosted OS Widgets & Dark Bento Dashboards — clean squircle weather, calendar, navigation rail/drawer, and fitness cards with 1px specular rims over botanical, landscape, or motion-blurred photography",
+        "Optical Prism & Fluted Refraction — crystal-clear 3D cubes, bent acetate folds, and ribbed glass slices distorting high-contrast serif/sans typography with RGB chromatic aberration on stark white grounds",
+        "Editorial Frosted Sheet Overlays — tall arch/pill frosted sheets and rectangular blur strips masking saturated pastel/neon mesh orbs, sculptures, or dramatic character photography"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 12,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "light-canvas": 4,
+          "mixed-contrast": 6,
+          "dark-canvas": 2
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.587,
+        "lum_range": [
+          0.207,
+          0.87
+        ],
+        "avg_negative_space_ratio": 0.657,
+        "avg_edge_density": 0.134,
+        "top_accent_hexes": [
+          "#61884d",
+          "#77ada8",
+          "#3d5f36",
+          "#8955c0",
+          "#de97a1",
+          "#b5676d"
+        ]
+      }
+    },
+    {
+      "id": "gothic",
+      "name": "Neo-Gothic Sigil & Dark Zine",
+      "images_analyzed": 7,
+      "feel": [
+        "sharp-edged",
+        "occult-editorial",
+        "distressed",
+        "visceral",
+        "monolithic",
+        "subversive"
+      ],
+      "signature_composition": "High-density vertical poster or rigid wireframe terminal compositions driven by one commanding central silhouette (armored knight with spiked rose crown, shrouded statue, skeletal/clawed hands, or dark apparel cutouts) hemmed in by jagged blackletter headers above and structured rectangular sub-panels, boxed specs, or warning-label footers below. Symmetry anchors monumental icons while asymmetric diagonal accents (piercing slashes, tilted halos, claw grips) cut across the plane.",
+      "must_have_features": [
+        "Rigid 1px rectangular compartment framing (product card grids, sidebar thumbnail stacks, topbar status strips with bracketed clock timestamps and portal/cart counters)",
+        "Heavy display masthead combining custom thorned blackletter, razor-serif ligatures, or crescent-moon glyph substitutions directly over primary subject imagery",
+        "Layered micro-chrome footers mimicking physical artifacts: barcode strips, explicit/restricted rating boxes, copyright stamps, edition numerals, and inline playback/progress ticks",
+        "Multi-panel inset storyboards combining miniature monochromatic architectural/statue thumbnails alongside condensed serif or monospace prose blocks",
+        "Stark high-contrast ornamental iconography placed as structural spacers: dagger crosses, spiked halos, orbital sparkle ellipses, wireframe globes, barbed wire, and jagged starbursts",
+        "Stacked glyph-noise or illegible sigil overlay titles paired directly with clean, readable monospace subtitle tags so usability survives expressive typography"
+      ],
+      "look_landmarks": [
+        "0px sharp square corners on structural grid cells, card borders, and buttons (bone-paper editorial sub-variants may softly round a single inset portrait frame)",
+        "Heavy film grain, distressed xerox stipple, coarse halftone dither, or crumpled paper crease overlays flattening photography into print-like ink",
+        "Razor-spiked terminals, forked serifs, crescent cuts, and extended needle-like swashes on headline glyphs",
+        "Distressed textured outer frame borders or diagonal caution-chevron border strips separating the viewport edge from dark interior content",
+        "Stark single-pixel horizontal rules dividing item names from category metadata inside stacked rectangular slots",
+        "Piercing thin white star-glint streak cutting horizontally across eyes/visors or dark metallic recesses"
+      ],
+      "palette_architecture": "Predominantly near-black/void grounds (~65%–75% #000000–#141118) or crumpled ash-bone parchment (~70% #DCDAD4–#E1DDD4) with dense carbon-black ink (~25% #0E0E0E). Chromatic color operates strictly as a single high-impact duotone or spot-ink channel (~10%–25%): deep oxblood crimson & rose red (#6E2126, #B41D25), electric lilac/violet (#9C73F2), or aggressive acid magenta/crimson-pink (#E64285). Zero soft multi-hue palettes or pastel warmth.",
+      "typography_rules": "Extreme hierarchical split between aggressive ornamental display faces (thorned/spiked blackletter, sharp-terminal curved high-contrast serifs with built-in cross bars, sigil/runic glyph overlays) and disciplined utilitarian micro-text (crisp uppercase/tabular monospace inside bracketed headers and product slots, tightly tracked italic serif lore blocks, or bold condensed sans sub-headers). Numeric timestamps and catalog codes frequently sit inside square brackets `[12] [08] [2026]` or tabular mono strips.",
+      "surface_and_lighting": "Heavily weathered analog print finishes: coarse stipple/dither noise, micro-scratched dark plate metal, torn photocopy edge texture, and flat crumpled-paper folds eliminate smooth digital gradients. Subjects emerge from stark hard-edge rim lighting, stark duotone ink separation, or isolated white pinpoint lens glints against matte soot blacks.",
+      "motion_signature": "Taut, stark, and ritualistic: crisp hard cuts or sharp stepped flickers (120–240ms) for utilitarian UI toggles/hover inversions, alternating with slow atmospheric fades and subtle vertical drift (700–1000ms, cubic-bezier(0.16, 1, 0.3, 1)) on primary imagery and display glints. Avoid soft elastic springs, bubbly morphs, or silky pastel fades.",
+      "anti_patterns": [
+        "Generic dark-mode purple gradients with soft glowing neon glass cards and friendly rounded sans-serif typography",
+        "Using unreadable blackletter for body copy, product metadata, or navigation labels without clean monospace/grotesk fallbacks",
+        "Smooth un-textured digital vector gradients or glossy drop shadows that erase the distressed print/ink materiality",
+        "Cluttered multi-color palettes mixing greens, oranges, and bright blues instead of a disciplined void-plus-single-spot-ink scheme",
+        "Soft pill buttons or large rounded card radii that immediately dilute the razor-sharp architectural edge"
+      ],
+      "sub_variants": [
+        "Cyber-Gothic Monochrome Terminal: Pure black e-commerce/archive grid framed in distressed textured chrome, 1px white cell outlines, bracketed live clock metadata, and sigil-overlaid monospace product labels.",
+        "Sacred Editorial Crimson/Bone Gothic: Deep oxblood canvas or creased bone paper featuring knights, spiked-halo statues, and inked claws paired with sweeping high-contrast serifs, rose accents, and delicate orbital glints.",
+        "Duotone Zine / Metal-Poster Gothic: Heavily stippled black ink paired with electric violet or acid-pink duotone spot ink, thorned/barbed display blackletter, boxed multi-panel insets, and explicit-rating/barcode footers."
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "dark-canvas",
+        "tone_split": {
+          "dark-canvas": 5,
+          "light-canvas": 1,
+          "mixed-contrast": 1
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.32,
+        "lum_range": [
+          0.084,
+          0.683
+        ],
+        "avg_negative_space_ratio": 0.43,
+        "avg_edge_density": 0.294,
+        "top_accent_hexes": [
+          "#af8cee",
+          "#7b61ac",
+          "#938bd9",
+          "#6f6aa0",
+          "#8c3956"
+        ]
+      }
+    },
+    {
+      "id": "graphic-realism",
+      "name": "Acid Graphic Realism & Hyper-Collage",
+      "images_analyzed": 8,
+      "feel": [
+        "electrifying",
+        "acidic",
+        "tactile",
+        "hyper-real",
+        "confrontational",
+        "editorial"
+      ],
+      "signature_composition": "Tension-filled collision between a razor-sharp photorealistic, translucent-3D, or halftone-dithered hero subject (glass skull, refractive bionic hands, wireframe whale, spacecraft launch, glossy black sculptural forms, armored runner) and aggressive flat graphic poster systems. Asymmetric diagonal or split-axis framing breaks boundaries across edge-to-edge planes, letting massive display lettering weave behind and in front of 3D objects while edge rails, barcodes, spec stickers, and oversized star/crosshair vectors pin the corners.",
+      "must_have_features": [
+        "High-contrast focal hero combining hyper-real refractive/translucent 3D renders, metallic/matte sculptures, or dense mesh/halftone photographic cutouts that actively overlap typography",
+        "Industrial compliance stickers and packaging furniture: scannable-style barcodes, QR blocks, mini CE/caution certification badges, serial codes (01, 02, 178), and coordinate timestamps",
+        "Deliberate pixel-glitch or stepped block-geometry interruptions cutting straight through headlines, portraits, or background fields",
+        "Precision graphic overlays including + registration crosshair matrices, thin diagonal/orbital guide lines, oversized 4-point starbursts, dashed ASCII arrows, and hazard/checker strip bars",
+        "Edge-anchored micro-credits, vertical/rotated marginalia labels, and circular icon sequences framing the viewport perimeter",
+        "Layered z-depth sandwich where background color slabs, midground 3D/photo subjects, and foreground sharp vector/pixel text intersect cleanly"
+      ],
+      "look_landmarks": [
+        "Sharp 0px rectangular poster slabs, crisp pixel-staircase cut angles, and unfeathered hard-edged cutout silhouettes",
+        "No soft UI card shadows; cast shadows and specular caustics exist strictly inside the rendered 3D/photorealistic subjects themselves, contrasting sharply against flat 0%-elevation vector planes",
+        "Dual-mode material clash: wet/refractive tinted glass, subsurface acrylic, matte gritty foam, and mirror-black liquid 3D materials sitting flush on 100% flat matte spot-color ink fields",
+        "Hybrid typography treatments mixing chunky pixel-bitmap glyphs with condensed brutalist grotesques, outlined inline display letters, and ASCII bracketed labels ([ERROR 404])",
+        "Dense vertical halftone/dither dot columns, glowing pixel noise bursts, and bright spot-color rectangular highlight bars slicing across monochrome imagery",
+        "Clinical vector micro-iconography: smiley/globe/warning/recycling mini-marks, hollow geometric stars, concentric circle chains, and solid circular dot sequences"
+      ],
+      "palette_architecture": "High-voltage spot-color dominance anchored by pure jet black (#050505–#121212). Primary signature ratio is ~50–65% acid chartreuse/volt-lime (#C8FF00, #DDFF00, #B8FF00, #9EFF00) or deep black canvas contrasted against electric lime/neon green (#4DFF00) accents (~15–30%) and stark white/ice-gray (#E4E9EC–#FFFFFF, ~10–20%). Two distinct sub-palettes pivot to saturated electric cobalt/ultramarine (#0022EE, #3B28FF) paired with stark white/black or multi-block neon yellow, safety orange (#FF5500), acid violet (#7B2BFF), and crimson red (#EE2222).",
+      "typography_rules": "Aggressive typographic tension pairing ultra-condensed heavy grotesques or extended blocky display type (tight tracking, massive 60–140px+ poster scale) with pixelated/stepped bitmap substitutions on individual letters, hollow outlined strokes, or terminal ASCII brackets. Secondary copy stays razor-sharp in clean monospace or tight neo-grotesque (9–13px, uppercase headers and tabular numeric serials/dates like 01.10.2025, 00674, // CONNECT // IDEAS // SYSTEMS). Vertical rotated edge copy and tight left-aligned micro-blocks create authentic print-spec density.",
+      "surface_and_lighting": "Dramatic optical polarity between studio-lit physical realism and dead-flat silkscreen/digital color fields. 3D objects feature crisp specular rim lights, green/amber glass refraction, caustics, metallic sheen, and subtle noise/halftone grain; background ink slabs and geometric vectors stay totally flat, hard-edged, and matte with optional faint screen-print speckle or pixel-dither transitions at collision edges.",
+      "motion_signature": "Snappy, high-tension kinetic editorial energy: fast exponential ease-out cuts (140–240ms) for text/vector reveals and pixel-stepped glitch swaps, paired with weighted, smooth, slow-drifting inertia on translucent 3D hero subjects (subtle mouse-driven tilt, caustic/refraction shifts, or gentle rotational float). Use crisp hard-cut frame jumps or clipped mask wipes rather than mushy fades.",
+      "anti_patterns": [
+        "Softening the silhouette with safe pastel gradients, diffused SaaS drop shadows, or bubbly 24px rounded bento cards",
+        "Keeping 3D renders neatly boxed inside rectangular image cards instead of colliding over flat vector slabs and behind headline type",
+        "Over-blending everything with uniform glow/bloom so the stark matte-vector vs glossy-3D contrast disappears",
+        "Using polite, airy corporate typography with uniform weight and generous blank margins, stripping out micro-specs, barcodes, and registration tension",
+        "Adding muddy mid-gray neutral tints that dilute pure jet black and high-voltage acid/cobalt spot color purity"
+      ],
+      "sub_variants": [
+        "Acid-Volt Glass & Brutalist Print: flat chartreuse/volt-lime fields collided with refractive green/amber 3D glass anatomy, crisp pixel-staircase vectors, barcodes, and industrial compliance stickers",
+        "Dark Halftone & Wireframe Tech Poster: matte black/charcoal base punctured by dense 3D mesh/halftone subjects (whale, shuttle), vertical acid-green pixel bars, starburst vectors, and glowing CRT-free data readouts",
+        "Glitch-Grid Editorial & Cobalt Collage: icy light-gray or stark white grids layered with realistic character/hand cutouts, jagged cobalt/violet pixel-glitch disruption strips, and neon accent bottom bars"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 8,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "dark-canvas": 3,
+          "mixed-contrast": 4,
+          "light-canvas": 1
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.457,
+        "lum_range": [
+          0.211,
+          0.625
+        ],
+        "avg_negative_space_ratio": 0.459,
+        "avg_edge_density": 0.27,
+        "top_accent_hexes": [
+          "#94c54b",
+          "#a4c86f",
+          "#718b51",
+          "#a1cb74",
+          "#a6c666",
+          "#7b9c49"
+        ]
+      }
+    },
+    {
+      "id": "kinetic-webgl-avant-garde",
+      "name": "Kinetic WebGL Avant-Garde",
+      "images_analyzed": 7,
+      "feel": [
+        "sculptural gallery-grade minimalism",
+        "kinetic spatial depth and optical drama",
+        "bold abrupt tonal polarity shifts",
+        "hyper-glossy chrome meets delicate print serif",
+        "immersive art-direction discipline"
+      ],
+      "signature_composition": "A full-bleed spatial canvas with zero traditional boxed layout chrome that shifts dynamically across extreme chapter polarities (austere white gallery void, monochrome atmospheric terrain, electric acid-magenta poster maximalism, and deep abyssal void). Signature frames lock a razor-thin solid-black horizontal axis strip across dead center—anchoring active date left, centered rectangular preview or orbiting 3D thumbnail ring center, and active title right—while scrolled inner chapters pin compact inverted solid-black corner badges (mark left, arrowed index toggle right) and the opening hero stays calm with a centered wordmark. Negative space exceeds 70–80% on gallery chapters, then collides abruptly with monumental full-bleed 3D WebGL sculptures and edge-to-edge display typography.",
+      "must_have_features": [
+        "Minimal chapter-aware HUD: initial gallery hero centers a quiet plain wordmark with open top margins; inner/scrolled chapters switch to compact 0px solid-black inverted corner badges (brand mark top-left, arrowed Index toggle top-right)",
+        "Dramatic full-viewport polarity chapters seamlessly morphing between pure #FFFFFF gallery space, low-key monochrome texture, hyper-saturated flat accent maximalism, and deep #02060A dark void",
+        "Signature center-axis horizontal black strip or tilted 3D circular orbiting carousel ring anchoring project focus in spatial depth",
+        "Photorealistic dark-chrome / obsidian WebGL 3D geometry (intertwined curved torus ribbons, glossy reflective spheres, wireframe polyhedra, tangled orbital line tubes) rendered with studio specular highlights and subtle RGB motion dispersion",
+        "Tri-voice typography pairing: whisper-thin editorial serif for hero manifestos and parenthetical micro-actions, monumental tight geometric sans for background watermarks and bold nav, and compact staggered sans index lists",
+        "Asymmetric diagonally staggered side index rails (dates cascading left, project titles cascading right) flanked by delicate low-contrast scroll cues",
+        "0px sharp edges on all structural chrome, bars, badges, and wireframe placeholders"
+      ],
+      "look_landmarks": [
+        "Ultra-thin light-gray orbital wireframe ribbon tubes curving delicately behind a centered wispy editorial serif statement on pure white",
+        "Swirling motion-blurred dark-chrome curved ribbons with faint prismatic edge aberration converging around a crisp centered horizontal black bar holding an inset project preview card",
+        "Floating 3D torus ring of 25+ colorful project thumbnails tilted in perspective around a centered black label pill, backed by faint vertical pinstripe texture, whisper-gray wireframe blueprint boxes, circular arrow buttons, and giant hollow outlined index numerals",
+        "Low-key aerial monochrome planetary/volcanic terrain backdrop overlaid by a giant dark translucent edge-to-edge sans wordmark and four vertical 1px hairline-divided full-height strips with bold top-left titles and tiny bottom-edge service lists",
+        "Intertwined photorealistic dark-chrome 3D torus tubes and reflective spheres exploding over flat blistering electric hot-magenta typography cut with razor-sharp sawtooth/sunburst serrated letter edges",
+        "Micro white editorial copy mapped seamlessly along the curved UV surfaces of dark-chrome 3D tubular sculptures",
+        "Colossal glossy translucent obsidian 3D sphere expanding across 90% of the viewport as a refractive optical transition portal—reflecting bright accent artwork around its rim while revealing faint ghosted dark-mode nav and drifting stardust inside",
+        "Deep obsidian-navy void footer crowned by a luminous liquid caustic surface casting pale-blue volumetric underwater god-rays over suspended micro-particles, centered stacked bold-sans/fine-serif navigation, and a minimal two-code language toggle"
+      ],
+      "palette_architecture": "Anchored by stark achromatic extremes—pure gallery white (#FFFFFF), faint pinstripe cool paper (#F5F5F5), whisper wireframe gray (#BDBDBD–#D0D0D0), solid ink black (#0A0A0A), atmospheric slate-charcoal terrain (#2E2D2B–#4B4945), and deep abyssal void (#02060A). Saturated chroma is withheld until deliberate high-impact kinetic climaxes: a blistering flat electric hot-magenta (#E8007F) backdrop slicing through pure white and specular liquid dark-chrome (#121212–#D8D8D8), subtle pale-blue underwater ray light (#9FB8CC) in the dark footer, and full-spectrum pops confined strictly inside orbiting archive thumbnail previews and tiny peeking card strips.",
+      "typography_rules": "Deliberate high-contrast editorial interplay: (1) High-contrast razor-thin serif (300–400 weight) for spacious centered mission statements, parenthetical micro-actions like ( Copy Address ), and understated copyright footers; (2) Heavy tight-tracked grotesque/geometric sans for monumental low-contrast full-bleed background watermarks, bold uppercase navigation stack labels, and aggressive sawtooth/serrated cutout poster letters; (3) Small crisp technical sans (10–13px) for staggered index dates, project titles, bottom-aligned vertical column lists, and compact inverted corner badge labels. Keep massive typographic size ratios while maintaining crisp wide margins around micro-copy.",
+      "surface_and_lighting": "High-craft real-time PBR optical realism juxtaposed directly against flat vector graphic precision. Dark-chrome and obsidian tubes use sharp studio softbox reflections, curved environment maps, faint RGB chromatic dispersion, and crisp Fresnel rim highlights. Transition portals use refractive dark-glass lensing with internal floating micro-dust particles. The abyssal closing chapter layers a crisp luminous water/caustic crest with soft volumetric pale-blue light shafts. White gallery chapters remain flat and clean with barely perceptible vertical pinstripe texture and razor 1px wireframe strokes.",
+      "motion_signature": "Continuous scroll-linked WebGL choreography with weighted inertia: delicate wireframe ribbons accelerate into swirling high-velocity chrome vortices on scroll, orbiting archive rings rotate smoothly along 3D tilted axes with velocity dampening, horizontal center-axis bars lock/expand cleanly around active indices, and chapter transitions culminate in an expanding refractive dark-sphere lens wipe dissolving seamlessly into slow-drifting underwater god-rays and particle stardust. Micro-UI badges snap crisply without soft bounce.",
+      "anti_patterns": [
+        "Traditional SaaS boxed layouts, rounded bento grids, or soft card elevation shadows",
+        "Crowded horizontal top navbars with 5+ links, search bars, or filled CTA pills",
+        "Generic glowing purple/cyan neon halos or sci-fi wireframe tropes replacing disciplined studio lighting",
+        "Low-craft flat matte 3D primitives lacking believable specular studio reflections or optical depth",
+        "Keeping one uniform muddy gray/dark background across the whole page instead of deliberate polarity shifts",
+        "Over-explaining with heavy dense paragraph blocks cluttering the gallery negative space"
+      ],
+      "sub_variants": [
+        "Austere Wireframe Gallery & Axis Wipe: Pure white canvas, delicate serif hero, thin gray looping wireframe ribbons, diagonally staggered date/title index rails, and central solid-black horizontal active bar",
+        "Blueprint Orbital Archive: Faint vertical-stripe white ground, whisper-gray outlined numerals and wireframe card schematics, tilted 3D circular thumbnail carousel orbiting a centered label",
+        "Atmospheric Terrain Column Curtain: Full-bleed dark monochrome aerial surface texture behind a huge translucent dark wordmark, split into four 1px hairline vertical capability columns",
+        "Chromatic Liquid-Chrome Maximalism: Blistering flat hot-magenta and white poster lettering with sawtooth serrated edges pierced by intertwined dark-chrome 3D tubes with UV-wrapped micro-copy and mirror spheres",
+        "Refractive Void Portal & God-Ray Footer: Expanding translucent obsidian glass sphere transition revealing a deep cosmic-navy void lit by volumetric pale-blue caustic shafts and floating stardust"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "light-canvas",
+        "tone_split": {
+          "light-canvas": 3,
+          "dark-canvas": 3,
+          "mixed-contrast": 1
+        },
+        "dominant_density": "spacious-restrained",
+        "dominant_axis": "horizontal-bands-dominant",
+        "avg_mean_luminance": 0.543,
+        "lum_range": [
+          0.047,
+          0.986
+        ],
+        "avg_negative_space_ratio": 0.689,
+        "avg_edge_density": 0.134,
+        "top_accent_hexes": [
+          "#e30580",
+          "#c5036e"
+        ]
+      }
+    },
+    {
+      "id": "luxury-typography",
+      "name": "High-Contrast Luxury Typography",
+      "images_analyzed": 8,
+      "feel": [
+        "poised",
+        "architectural",
+        "editorial-quiet",
+        "sculptural",
+        "restrained",
+        "high-precision"
+      ],
+      "signature_composition": "Expansive, uncluttered single-focus canvases built around one towering wordmark or serif statement that physically interacts with a hero subject—either passing seamlessly behind a crisp foreground cutout, vanishing into architectural perspective lines, or running vertically along a split solid-matte panel beside dark marble photography. Navigation and metadata sit whispered along perimeter edges using thin hairline rules and abundant breathing room.",
+      "must_have_features": [
+        "Foreground-over-type depth layering where a cleanly masked subject (architecture, portrait, equestrian figure, luxury object, or sculptural product) overlaps monumental hero lettering",
+        "Minimal single-row top navigation (either hairline-ruled spaced links with optional pill CTA in editorial mode, or minimal 2-line hamburger trigger in dark studio mode)",
+        "Full-bleed split-panel or framed-print editorial layout balancing monumental vertical/horizontal display typography against rich dark material photography and justified italic prose",
+        "Subtle architectural guide-grid overlays: 1px vertical column hairlines, fine target crosshairs, compass circles, or thin diagonal perspective wireframes cutting cleanly over photography",
+        "Quiet bottom-anchored statement pairing concise brand copy with a fine directional arrow (`LABEL ↗` asymmetric in editorial spreads, or centered downward arrow in dark studio heroes)",
+        "Restrained edge typography: vertical rotated URLs/dates, corner-pinned micro-tracked taglines, and Roman numeral issue identifiers"
+      ],
+      "look_landmarks": [
+        "Ultra-thin razor hairlines inside high-contrast Didone/modern serifs, ligatured capitals, and sharp tapered ball terminals",
+        "Generous negative space and quiet framing borders (thin inner matte frames or crisp white poster borders resting over softly lit interiors)",
+        "Hairline pill-shaped ghost buttons (`border-radius: 999px`, 1px translucent stroke) juxtaposed against crisp 0px editorial photo edges",
+        "Fine-grain studio darkness, dark veined black-gold marble, warm sunlit plaster, or brushed-metal swept gradients as primary tactile surfaces",
+        "Subtle metallic vertical alpha-fade gradients on monumental sans-serif background wordmarks in dark industrial sub-modes",
+        "Coarse halftone dot screens applied selectively to botanical accents against dark stone for tactile contrast"
+      ],
+      "palette_architecture": "Disciplined, low-saturation tonal palettes built on two poles: (1) Heritage Editorial — warm parchment alabaster or stone grey (~65% #F2F0EC / #EAE6DF), deep espresso/charcoal umber (~25% #1D1A17), antique olive-brass matte (~10% #7A6E4E) or veined obsidian-gold marble (#12120F); (2) Dark Studio/Architectural — pitch obsidian or warm soot black (~75% #050506–#151311), cool brushed silver or muted taupe-stone type (~20% #8D867C–#EAEAEA), and ultra-sparse glint accents (~5% ice-blue rim light #A5C4D4 or fine bronze wireframes #8D7C64). Zero loud primary colors.",
+      "typography_rules": "Typography is the primary architectural structure. Heritage mode pairs tightly leaded, razor-contrast Didone/transitional serifs (often mixed in a single lockup with an airy copperplate/calligraphic script word or wide-tracked condensed sans) alongside delicate italicized serif body blocks and whisper-small micro-tracked sans metadata (+0.15em to +0.4em). Industrial/dark mode switches to colossal wide or ultra-condensed geometric grotesks faded subtly into dark space, accompanied by tiny crisp uppercase labels and Roman numeral indices (`VII`, `02`).",
+      "surface_and_lighting": "High-craft photographic tactility: soft directional daylight across warm oak and plaster, deep moody interior chiaroscuro accented by delicate warm bronze rim highlights, or pitch-black studio sweeps with sharp specular rim lighting and brushed anodized/metallic sheen. Occasional delicate grain or selective fine-screen botanical halftone adds physical print richness without visual clutter.",
+      "motion_signature": "Silky, unhurried, museum-grade inertia: long smooth exponential deceleration curves `cubic-bezier(0.19, 1, 0.22, 1)` over 800–1200ms. Subtle masked line-by-line typography reveals rising smoothly behind a crisp clipping baseline, slow gentle scale settle on photography (`1.04 → 1.0`), and whisper-soft opacity fade on hairline dividers. Zero snappy bounces, frantic loops, or harsh flickers.",
+      "anti_patterns": [
+        "Overcrowded multi-card grids, bright gradient CTA buttons, or loud promotional badges competing with the hero wordmark",
+        "Using chunky uniform sans-serif headings or default system fonts instead of refined high-contrast serif/grotesk tension",
+        "Saturating photography or adding heavy black drop shadows that destroy delicate tonal subtlety",
+        "Cramming dense paragraphs into narrow boxes without generous margin and leading",
+        "Mixing playful rounded cartoon icons or heavy comic outlines with refined editorial hairlines"
+      ],
+      "sub_variants": [
+        "Heritage Editorial Serif: Warm plaster/marble/equestrian photography framed with razor-thin Didone serifs, flowing script pairings, delicate column grid lines, italicized narrative blocks, and hairline pill CTAs.",
+        "Architectural Dark Monograph: Deep matte charcoal-espresso ground with luminous bronze wireframe perspective overlays, colossal ghosted ultra-condensed display type disappearing into ceiling geometry, and symmetrically corner-pinned micro-tracked prose.",
+        "Kinetic Chrome Industrial: Pitch-black studio sweep showcasing precision objects under cool rim light, metallic gradient-masked giant sans wordmarks tucked behind hero cutouts, and crisp reticle/motion-blur macro framing."
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 8,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 4,
+          "light-canvas": 2,
+          "dark-canvas": 2
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "vertical-lines-dominant",
+        "avg_mean_luminance": 0.44,
+        "lum_range": [
+          0.175,
+          0.713
+        ],
+        "avg_negative_space_ratio": 0.542,
+        "avg_edge_density": 0.182,
+        "top_accent_hexes": [
+          "#786650"
+        ]
+      }
+    },
+    {
+      "id": "minimalism",
+      "name": "Editorial Minimalism & Quiet Swiss",
+      "images_analyzed": 7,
+      "feel": [
+        "quiet-disciplined",
+        "tactile-editorial",
+        "breathable",
+        "refined-intellectual",
+        "poetic-still",
+        "timeless"
+      ],
+      "signature_composition": "Expansive negative-space fields (45–65% open canvas) anchored by one disciplined typographic gesture or a razor-sharp rectangular/arch photographic aperture. Aligns every secondary element strictly to a visible or implied Swiss grid—single centered focal block, tall vertical pill/arch window flanked by narrow side columns, crisp asymmetric 1-over-2 window-pane photo grids, or oversized masthead topping a tight 4-column micro-header row.",
+      "must_have_features": [
+        "Generous unhurried whitespace (or quiet pure-black void) treated as an active structural element balancing one crisp focal photo or wordmark",
+        "Micro-editorial metadata grammar: bracketed uppercase tags (`[STATUS]`, `[SECTION]`), vertical-bar part-of-speech labels (`|noun|`), date/index stamps (numeric entry index + pointer glyph, parenthetical year, dot-delimited date), and multi-column footer credits",
+        "Strict hairline horizontal dividers (1px muted rules) and tiny alignment registration marks (`+` crosshairs, minimal outline window/circle glyphs, tiny red seal stamps) replacing heavy cards or boxes",
+        "Single deliberate focal color/photo window—sharp 0px-corner architectural frames, weathered sepia rectangles, or tall rounded arch apertures—where subjects occasionally break gently beyond one frame edge",
+        "Refined bilingual or dictionary-style content pairing (primary bold term + concise definition or secondary translated caption in muted scale)",
+        "Zero chrome UI clutter: no fake OS buttons, no heavy elevated shadows, no decorative gradients competing with paper tone and letterforms"
+      ],
+      "look_landmarks": [
+        "Sharp 0px corners on nearly all photo frames, inverted highlight rectangles, and editorial dividers (with tall arch/stadium pill apertures reserved as a singular poetic focal frame)",
+        "Tactile uncoated paper-stock finishes: warm alabaster, textured linen weave, weathered parchment cream, subtle speckled off-white, or fine-grain matte charcoal with soft diffused light bloom",
+        "Stark inverted black-box knockout wordmarks tightly hugging bold lowercase negative-tracked grotesks",
+        "Ultra-tall condensed outlined display letters layered cleanly behind delicate overlapping photography",
+        "Tiny single-color geometric glyphs: minimal 1px overlapping circles, radial flower/gear marks, arched window emblems, or solid downward pointer triangles",
+        "Flat zero-shadow layering—depth comes strictly from typography scale jump, photographic light/shadow, paper grain, and foreground subject cutouts"
+      ],
+      "palette_architecture": "Anchored by 75–90% disciplined neutral ground tones: warm putty/alabaster (#e6e4de, #f2efe8), parchment cream (#ebe4d5), cool off-white (#f7f9fa, #efefe9), pure obsidian black (#030303), or matte charcoal-black (#0b0b0c) accented by a whisper of soft diffused silver-white light falloff (#9a9b9d). Ink stays razor-legible deep carbon/ink black (#141414, #181818) or soft crisp white (#f4f4f2), while muted mid-gray (#6e6d68) separates labels and rules. Color enters sparingly (5–15%) solely through authentic photography or one restrained editorial accent: slate blue (#35536b), dusty blossom coral (#b86d68), botanical hydrangea/moss shadow tones, or a postage-sized vermilion stamp.",
+      "typography_rules": "Extreme intentional scale contrast and restraint (maximum 2 families per composition): Swiss neo-grotesk or tight negative-tracked bold geometric sans for mastheads and inverted knockout titles; refined classical serif (roman + italic, occasionally vertically stacked with ultra-wide tracking) for poetic definitions, pull quotes, and editorial subheads; clean crisp monospace strictly for bracketed metadata tags and dates. Lowercase titles (short 1–3 word poetic/editorial titles) feel composed and understated; numeric indices remain small, exact, and aligned to grid edges.",
+      "surface_and_lighting": "Dead-flat physical print authenticity—uncoated fine linen paper, soft organic monochrome grain, gentle natural sunlight/window-shadow photography, and subtle matte charcoal light falloff. Strictly avoids glossy specular sheen, outer drop shadows, neon glows, or thick plastic blurs.",
+      "motion_signature": "Calm, poised, print-like precision—gentle linear/decelerated opacity fades and subtle 8–16px vertical drift using cubic-bezier(0.25, 0.1, 0.25, 1) at 350–550ms, crisp hairline rule draws (`scaleX` 0→1), and restrained parallax within fixed sharp apertures. Zero spring bounce, zero glitching, zero flashy sheen sweeps.",
+      "anti_patterns": [
+        "Filling empty negative space with filler icons, rounded pill chips, decorative blobs, or nested SaaS cards—destroys the quiet authority",
+        "Applying fuzzy drop shadows, heavy rounded corners on every container, or thick multi-pixel bordered frames",
+        "Mixing more than two font families or shouting in heavy high-saturation primary colors across headlines and buttons",
+        "Misaligned margins or floating elements that break the implied horizontal/vertical Swiss grid tracks",
+        "Clinical stark #FFFFFF digital void lacking subtle warm paper tint, tonal grain, or photographic warmth"
+      ],
+      "sub_variants": [
+        "Warm Editorial & Archival Print — uncoated cream/linen/parchment grounds with oversized bold lowercase or condensed-outlined mastheads, sepia/botanical apertures, tiny red stamps, dictionary/bilingual notes, and quiet muted accents",
+        "Swiss Grotesk Typographic Study — fine-grain speckled off-white ground, generous asymmetric margins, `+` registration crosshairs, tight inverted black-box knockout display words, and explicit typographic metadata",
+        "Dark Quiet Void & Grain — pure obsidian or soft light-bloomed matte charcoal canvases pairing sharp geometric window-pane photography or bracketed monospace job/spec metadata with ultra-crisp white typography"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "light-canvas",
+        "tone_split": {
+          "mixed-contrast": 1,
+          "dark-canvas": 2,
+          "light-canvas": 4
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.583,
+        "lum_range": [
+          0.066,
+          0.886
+        ],
+        "avg_negative_space_ratio": 0.687,
+        "avg_edge_density": 0.112,
+        "top_accent_hexes": [
+          "#8b7255",
+          "#755a3e",
+          "#cb7973",
+          "#e7b2a6",
+          "#8d494e"
+        ]
+      }
+    },
+    {
+      "id": "mixed-media",
+      "name": "Tactile Cutout Collage & Analog-Digital Mashup",
+      "images_analyzed": 6,
+      "feel": [
+        "raw",
+        "layered",
+        "tactile",
+        "rebellious",
+        "hand-assembled",
+        "nostalgic"
+      ],
+      "signature_composition": "Dense multi-planar z-axis collages anchoring a commanding central focal figure/object (ripped monochrome portrait, bold orange silhouette with hard cast shadow, woven OS window stack, or tilted desk flatlay headline) surrounded by aggressively overlapping fragments: filmstrips, masking tape strips, handwritten notes, cut-out stickers, vector tool palettes, and scrawled continuous ink loops.",
+      "must_have_features": [
+        "Distinct physical cutout edges combining ragged torn-paper fibers, crisp white die-cut sticker outlines, jagged polygon lasso borders, and frayed woven canvas hems",
+        "Intentional collision between analog material layers (filmstrips, Polaroid cards, masking tape, grid cutting mats, dried botanicals, scribbled marker) and retro digital UI artifacts (pixel cursor arrows, crash-dump error dialogs, OS progress bars, floating vector toolbars, chat bubbles)",
+        "Taped/pinned/stacked layering using diagonal matte black or beige masking-tape X-crosses, binder clips, cascading offset modal bars, and translucent tape tabs",
+        "Handwritten annotations, speech-bubble micro-dialogues, crossed/circled checklist marks, and scrawled continuous black ink line scribbles weaving across photographic cutouts",
+        "Bold color-blocked label strips and highlighter/stamp badges framing headlines, usernames, warnings, and tag pills",
+        "Exposed edge-to-edge collage framing featuring perforated 35mm film sprockets, vertical repeating social/credit borders, blueprint coordinate rulers, or green grid-mat markings"
+      ],
+      "look_landmarks": [
+        "Visible frayed embroidery/canvas fabric weave wrapping literal UI chrome (progress bars, error windows, 404 browsers, hardware fan cutouts)",
+        "Wide jagged white die-cut silhouette halos isolating subjects against distressed cobalt/crimson paint-splattered posters",
+        "Raw halftone screenprint portraits sliced horizontally across wildly mismatched bands (magenta halftone eye strip, graph paper forehead, olive/green-tinted lower-face lab photo band, textured wool collar)",
+        "Aggressive dry-brush paint strokes (violet, crimson, neon orange) slashes across B&W subjects—including eye-bar redaction stripes",
+        "Tactile flatlay cutting-mat grids (#3C6E3B with white coordinate ticks) anchored by realistic soft-shadowed physical props (mouse, Polaroid, earbuds, keyboard, star cutouts)"
+      ],
+      "palette_architecture": "High-contrast eclectic analog-digital palettes anchored by a textured neutral or saturated base: distressed gray/cream paper (#D8D6D1–#ECEAE4), dark industrial blueprint mesh (#1F242B), cobalt ripped poster (#1A5CD6), or deep green cutting mat (#3B6B38). Explosions of high-chroma secondary collisions punctuate focal layers—vermilion/crimson (#D91E18, #FF4820), electric violet brush (#A35CFF), acid yellow tape/stickers (#F2E61D, #E8CA20), denim blue canvas (#2D6DA3), and magenta halftone (#C80088)—always unified by crisp black ink and raw white paper tears.",
+      "typography_rules": "Multi-voice typographic clash: ultra-condensed heavyweight poster sans (orange/black) colliding with clean humanist rounded stickers, literal serif 404/error headings, pixel/terminal monospace crash dumps (0x0003844h, > CARD: NO NAME), casual ballpoint/marker handwriting on scrap paper, and crisp tiny rotated border credits running continuously along canvas margins.",
+      "surface_and_lighting": "Hyper-tactile physical surface density: visible uncoated paper pulp, corrugated creases, canvas cross-weave threads, dried ink splatters, torn fiber fringes, worn poster fold lines, and gritty film grain. Shallow directional drop shadows separate physically lifted cutouts (stickers, polaroids, hardware props, masking tape, cascading fabric windows) from deeper distressed backgrounds.",
+      "motion_signature": "Stop-motion zine & physical desk-collage timing—stepped jerky keyframes or snappy low-frame-rate cuts (steps(4–6) or sharp spring cubic-bezier(0.3, 1.35, 0.4, 1) over 180–280ms), subtle tilted sticker pops (rotate ±2–6deg on hover), and tactile peel/tape-down entrances with zero silky corporate fading.",
+      "anti_patterns": [
+        "Polishing every cutout into smooth feather-blended Photoshop layers with uniform rounded corners and spotless solid fills",
+        "Floating unrelated stickers without a unified focal anchor or directional overlap (note: expressive poster sub-modes may intentionally run display copy through scribble lines for raw tension, while core UI controls remain legible)",
+        "Using sterile smooth CSS gradients instead of authentic paper tooth, fabric weave, halftone dot screens, torn fibers, and dry-brush texture",
+        "Keeping all typography in one polite matched font family—kills the raw dialogic clash between editorial, terminal, sticker, and handwritten voices",
+        "Over-smoothing animation into slow luxurious glides when collage energy demands crisp tactile stop-motion snaps and micro-rotations"
+      ],
+      "sub_variants": [
+        "Torn-paper zine & brush-scribble editorial: desaturated grainy gray/paper canvas, ripped B&W portraits slashed with red paint or violet dry-brush bars, filmstrips, masking-tape X-marks, chat bubbles, and chaotic ballpoint loops",
+        "Physical-fabric digital skeuocollage & flatlay: literal stitched canvas/denim OS dialogs (404, Trash progress bars, BSOD dumps) on blueprint wire mesh, OR crisp green self-healing cutting mat flatlays mixing bold sticker headlines with real studio props",
+        "Pop-punk halftone & neon cutout poster: electric cobalt/red ripped backgrounds, jagged white die-cut silhouettes casting hard colored shadows, mismatched halftone face bands, and retro floating toolbar chrome"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 6,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 5,
+          "light-canvas": 1
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.523,
+        "lum_range": [
+          0.345,
+          0.755
+        ],
+        "avg_negative_space_ratio": 0.324,
+        "avg_edge_density": 0.311,
+        "top_accent_hexes": [
+          "#a91521",
+          "#315e76",
+          "#4b7749",
+          "#5f8853",
+          "#839569",
+          "#1364e2"
+        ]
+      }
+    },
+    {
+      "id": "neobrutalism",
+      "name": "Neo-Brutalism Playful Structural",
+      "images_analyzed": 6,
+      "feel": [
+        "punchy",
+        "tactile-pop",
+        "unapologetic",
+        "playful-graphic",
+        "toy-like-crisp",
+        "high-energy"
+      ],
+      "signature_composition": "High-clarity bento-grid dashboards, mobile card stacks, and comic-poster landing pages where every component lives inside a thick black-outlined color block casting a crisp solid offset shadow. Layouts alternate chunky display headlines and playful mascot/sticker illustrations with clean functional widgets (folder cards, pill tabs, toggles, savings bar charts, gauges, and transaction rows) anchored over flat bright color fields or warm newsprint/cream grounds.",
+      "must_have_features": [
+        "Hard offset drop shadows with zero blur (3px 3px 0 #000 to 8px 8px 0 #000) on primary cards, CTAs, and outer containers (inner mobile pills/chips may use flat borders alone to prevent visual noise)",
+        "Uniform heavy solid black outlines (`2px–4px solid #000000`) wrapping every interactive element, badge, icon tile, chart bar, progress track, and modal container",
+        "Color-coded modular cards and folder tabs where distinct saturated hues identify categories, navigation states, metrics, and CTAs at an instant glance",
+        "Chunky pill-shaped filter tabs, rounded-square icon chips, physical-feeling toggle switches, crisp segmented progress bars, and bottom-bar icon docks",
+        "High-contrast notification stickers, tilted/rotated ribbon badges (`NEW`, `TOP SECRET!`), speech bubbles, and micro floating geometric confetti (stars, diamonds, sparkles, eyes)",
+        "Expressive bold comic/mascot illustrations, retro rubber-hose characters, or crisp flat iconography tightly integrated inside thick-bordered media panes"
+      ],
+      "look_landmarks": [
+        "Zero-blur solid `#000000` offset drop shadows creating crisp paper-cutout elevation",
+        "Crisp uniform black border strokes across all UI chrome (including progress tracks, avatars, folder tabs, and chart bars)",
+        "Two corner-radius dialects: tight chunky rounds (`8px–16px` / `999px` pills for playful app UI) and razor sharp `0px` boxy tiles (for crisp neo-brutalist fintech dashboards)",
+        "Flat unshaded vibrant fills with zero linear/radial UI gradients inside buttons or cards",
+        "Physical folder-tab card silhouettes and overlapping stacked circular avatar badges",
+        "Stark pure-black inverted CTA buttons or top accent bars paired against high-energy pastel-saturated tiles"
+      ],
+      "palette_architecture": "High-contrast structural framework pairing a crisp warm cream/off-white primary canvas (~55% #FAF7F0–#F3E6CE) and razor solid black ink/borders (~15% #000000–#111111) with punchy, flat candy/pop accents (~30% distributed across modular tiles): sunshine yellow (#FFD21F / #FFCE2E), bubblegum pink (#FF72A8 / #FFA2D2), electric lavender/periwinkle (#9E7EFF / #7B99FF), mint/teal turquoise (#3AD2C0 / #86E3B8), acid lime (#D5F062), and punchy tangerine/coral (#FF6A3D / #FF5E62). Strictly flat solid color blocks—no muddied midtones.",
+      "typography_rules": "Bold, confident neo-grotesque or geometric sans-serif display type in tight tracking with heavy weights (`700–900`, ultra-black compressed uppercase for comic-poster mastheads) paired with crisp medium-weight readable sans body copy and tabular bold numerals for currency, balances, and metric cards (currency totals, counts, compact link tallies). Occasional high-contrast editorial serif numerals appear specifically inside sharp boxy financial widgets for dry neo-editorial tension. Minimal decorative italics; uppercase tracking reserved for small pill badges, category eyebrows, and CTA buttons.",
+      "surface_and_lighting": "100% flat, graphic, un-diffused vector-ink surfaces—like silkscreened stickers or zine cutouts layered over flat construction paper. Elevation is communicated purely through uniform crisp hard-offset black shadow geometry and stark 2D z-order overlapping; optional subtle halftone/paper grain appears only in retro comic illustration variants.",
+      "motion_signature": "Snappy, mechanical, spring-loaded tactile press physics: interactive buttons and cards physically translate diagonally down-right (`translate(4px, 4px)`) while collapsing their hard offset shadow to `0px 0px` on active press (`100–140ms`, crisp ease-out), rebounding quickly on release with subtle bouncy overshoot `cubic-bezier(0.34, 1.56, 0.64, 1)`. Zero sluggish dreamy fades or blurry soft dissolves.",
+      "anti_patterns": [
+        "Soft blurred gray drop shadows, subtle translucent glassmorphism, or faint 1px hairline borders that remove the crisp graphic punch",
+        "Applying smooth pastel-to-pastel CSS gradients across cards or buttons instead of bold flat solid fills",
+        "Using wispy low-contrast light-weight gray body text or thin airy serif headlines across noisy color tiles",
+        "Leaving components inconsistently outlined—forgetting borders on inputs, badges, progress tracks, or chart bars",
+        "Drowning every section in ten competing random neon hues with no calm cream/white breathing tile to anchor visual hierarchy"
+      ],
+      "sub_variants": [
+        "Playful Pop Component / Mobile App UI: Warm cream canvases packed with rounded chunky pills, folder-tab cards, bright flat pastel-vivid tiles, chunky toggles, and floating diamond/sparkle confetti.",
+        "Retro-Comic Illustrated Poster UI: Warm newsprint tan backgrounds, heavy condensed black uppercase mastheads, rubber-hose/skeleton comic panels with thick black ink lines, speech bubbles, and stamp badges.",
+        "Sharp-Corner Editorial Neo-Brutalist Fintech: Crisp `0px`-radius modular bento tiles with thick black borders, crisp hard offset shadows, clean flat charts/gauges, high-contrast serif balance figures paired with monospace/sans rows, and stark solid black action bars."
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 6,
+        "dominant_tone": "light-canvas",
+        "tone_split": {
+          "light-canvas": 3,
+          "mixed-contrast": 3
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "horizontal-bands-dominant",
+        "avg_mean_luminance": 0.746,
+        "lum_range": [
+          0.649,
+          0.869
+        ],
+        "avg_negative_space_ratio": 0.601,
+        "avg_edge_density": 0.289,
+        "top_accent_hexes": [
+          "#fee19c",
+          "#6c4d4f",
+          "#fed01a",
+          "#9f527f",
+          "#7970bf",
+          "#baa67f"
+        ]
+      }
+    },
+    {
+      "id": "neoclassical",
+      "name": "Neo-Classical Editorial Collage",
+      "images_analyzed": 7,
+      "feel": [
+        "archival-yet-futuristic",
+        "razor-calibrated",
+        "monumental",
+        "ceremonial",
+        "tactile-printed",
+        "cerebral"
+      ],
+      "signature_composition": "Poster-proportioned layered editorial canvases anchoring a classical oil painting or monochrome marble sculpture dead-center or right-weighted beneath colossal ultra-condensed serif display type that slices across or sits behind the artwork. Outer margins function as an instrument bezel filled with vertical letter stacks, hairline crosshairs, quarter-arc geometric drafting lines, small calibration swatch strips, and right/left-aligned micro-annotations.",
+      "must_have_features": [
+        "Layered depth interleaving where monumental display lettering passes behind foreground sculptural cutouts or splits between solid fill and razor-thin stroke across image edges",
+        "Geometric drafting overlays using 1px concentric target crosshairs, semicircles, radial starburst lines converging on a focal object, and dotted orbital arcs",
+        "Arch, tall oval, or rounded-corner rectangular clipping masks framing classical oil paintings with generous surrounding margin for technical chrome",
+        "Micro-metadata chrome pinned along perimeter edges: vertical sidebars, date ranges, numbered figure captions, wireframe globes, barcode footers, and tiny pill status tags",
+        "Multi-column or modular stacked collage bands pairing opposing profile busts, repeating echo-word type grids, and centered narrative callouts",
+        "Interactive-feeling diagnostic/search header motifs or terminal-style log callouts (code lines, percentage readouts, hatch-pattern legend boxes) juxtaposed directly against classical imagery"
+      ],
+      "look_landmarks": [
+        "Razor-thin four-pointed sparkle glyphs punctuating counterforms, letter intersections, and corners",
+        "Sharp 0px structural frames contrasted selectively against full-pill capsules, tall arch masks, and single rounded corner notches",
+        "1px hairline borders, open bracket corner ticks, and fine radial sunburst vectors radiating from a central focal point",
+        "Coarse halftone dot screens, distressed stone/parchment grain, or chromatic prismatic lens flares applied selectively over sculpted marble",
+        "Row strips of miniature square hatch/crosshatch/checker/bull's-eye calibration swatches",
+        "Curved serif display text orbiting the upper rim of an oval painting aperture"
+      ],
+      "palette_architecture": "Three distinct ground families observed: (1) Deep forest olive slate (~65% #2F3C32) paired with muted sage-parchment type and panels (~25% #B8B59B–#D6D1BC) plus warm painting highlights (~10% #A8382B crimson drapery, #C9A15A ochre); (2) Warm unbleached archival cream/ivory (~70% #EAE5DC–#F6F5F0) with carbon black ink (~25% #141414), desaturated grey marble photography, and rare surgical signal-red status pops (~5% #E61C24); (3) Deep obsidian slate (~65% #161C20) lit by chalk white type (~25% #F2F0EC) and muted antique gold hairlines (~10% #D5C675). Zero soft gradients or pastel washes.",
+      "typography_rules": "Extreme contrast between razor-condensed high-contrast Didone/modern display serifs (frequently elongated vertically with exaggerated hairlines, stacked outline-to-solid transitions, or bent around circular arcs) and tiny widely tracked uppercase grotesk or crisp monospace annotations. Occasional sweeping calligraphic script word or single blackletter drop initial creates deliberate tension. Mixed vertical orientation (90-degree rotated mastheads or stacked single-letter vertical columns), tight negative vertical tracking on display words, generous tracking (+0.15em to +0.35em) on micro-labels, and tabular/zero-padded dates and percentages.",
+      "surface_and_lighting": "Matte museum-stock paper grain, subtle linen weave, or fine xeroxed halftone dot matrices overlay both backgrounds and sculptures, keeping blacks slightly lifted and chalky rather than glossy OLED black. Dramatic chiaroscuro sculpting lights marble reliefs from one side, while rare prismatic edge-flare halos or crisp white visor-like glints introduce optical tension without soft drop shadows.",
+      "motion_signature": "Weighted, architectural, and instrument-precise: slow deliberate cubic-bezier(0.22, 1, 0.36, 1) reveals (600–900ms) for monumental type masks and arched image apertures, paired with crisp hairline-drawing SVG strokes on crosshairs and orbital rings, plus subtle parallax separation between foreground marble cutouts and background letterforms. Zero bouncy springs or jittery micro-wiggles.",
+      "anti_patterns": [
+        "Generic symmetrical SaaS cards with beige marble backgrounds, drop shadows, and standard centered gold buttons",
+        "Using soft rounded UI fonts or uniform medium-weight sans-serif headings that erase the sharp high-contrast serif tension",
+        "Treating classical imagery as a muddy low-opacity full-bleed wallpaper instead of a crisp sculpted or arch-masked foreground anchor",
+        "Omitting technical drafting hairlines, calibration swatches, and perimeter micro-copy—leaving only bare serif text and a painting",
+        "Applying flashy neon glows, glassmorphic blur cards, or saturated rainbow gradients"
+      ],
+      "sub_variants": [
+        "Archival Olive/Parchment Poster: Oil-painting centerpiece on deep forest green or warm linen with elongated outline/fill serif overlaps, radial starbursts, and ornamental script accents.",
+        "Cyber-Taxonomic Specimen: Stark bone-white grid sheet combining a monochrome marble bust fused with botanicals, monospace system-log telemetry, crosshatch calibration legends, and sharp signal-red warning/error pills.",
+        "Halftone Chiaroscuro Monolith: Dark slate-obsidian void featuring coarsely dithered classical sculpture, ultra-tall razor-white condensed capitals, thin pale-gold geometric crosshairs, and subtle rainbow prism flares at frame edges."
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 4,
+          "light-canvas": 3
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.535,
+        "lum_range": [
+          0.305,
+          0.799
+        ],
+        "avg_negative_space_ratio": 0.458,
+        "avg_edge_density": 0.242,
+        "top_accent_hexes": [
+          "#694f33",
+          "#877659",
+          "#c2b389",
+          "#6c5e4d",
+          "#785944"
+        ]
+      }
+    },
+    {
+      "id": "retro-terminal",
+      "name": "Retro Terminal, CRT & Early-OS Console",
+      "images_analyzed": 9,
+      "feel": [
+        "tactile phosphor hardware authenticity",
+        "strict character-grid precision",
+        "keyboard-driven utilitarian directness",
+        "nostalgic engineering instrumentation",
+        "sparse, zero-decoration signal density"
+      ],
+      "signature_composition": "Every screen locks rigidly to an implicit fixed-width character matrix or early display raster—built from ASCII box-drawing frames (corners, pipes, single/double rules), hairline wireframe dashboard quadrants, pipe-delimited header/footer status strips, or stacked bevelled flat desktop dialog boxes. Navigation relies on full-width inverted highlight bars (swapping foreground and background colors on the active row), aligned tabular columns, key-legend footers, and bare command prompts. Generous dark negative space lets crisp luminous characters, ASCII illustrations, or minimalist vector wireframes carry complete focus.",
+      "must_have_features": [
+        "True monospace or fixed-width pixel-bitmap typography driving vertical column alignment across tables, logs, and menus",
+        "Character-grid framing: ASCII box-drawing rectangles, dashed/double horizontal divider rules, pipe-delimited status bars, or hairline 1px telemetry quadrant borders",
+        "Single solid inverted-color highlight bar designating the active row/menu selection instead of shadows or glowing pills",
+        "Explicit keyboard affordances: inline hotkey mnemonics in parentheses (e.g., (S)earch), directional triangle/arrow key legends, action prompt labels, or bare shell cursor prompts",
+        "Authentic display-era color restraint—strictly 1–2 dominant phosphor or system hues per viewport rather than modern rainbow neons",
+        "Crisp 0px sharp edges on all panels, selection bars, progress segments, buttons, and bracketed HUD corners",
+        "Period-accurate optical subtlety (scanlines, mild barrel vignette, gentle phosphor bloom, restrained chromatic edge fringe, or microfiche paper grain) applied lightly without obscuring legibility"
+      ],
+      "look_landmarks": [
+        "Double-bracket corner viewfinder frames carrying timestamp, recording indicator, target/type metadata, and a segmented horizontal battery meter",
+        "Hand-crafted ASCII architecture diagrams connected by vertical/horizontal line-drawing arrows inside clean dark terminal windows topped with blocky bitmap display headlines",
+        "Cassette-futurist spacecraft console featuring a 3D perspective wireframe horizon grid, celestial radar plot, triangular ramp meters, and segmented dusty-salmon thruster bars",
+        "Pure black-and-white multi-character ASCII art login splash screens ending with bare text-entry prompts",
+        "Full-bleed saturated cobalt-blue menu screen with dashed centered title rule, inverted crisp white active bar, and bottom triangle-glyph remote key legend",
+        "Grainy monochrome vector floorplan partitioned into numbered rectangular cells with outer side markers, stacked command list right, and numeric constraint-scoring matrix below",
+        "Classic late-90s desktop OS flat gray bevelled dialogs (1px light/dark inset border, solid/gradient titlebar, square X close button, recessed centered OK button) cascading over a deep royal-blue perspective grid with edge-scrolling ticker text",
+        "Warm amber-gold phosphor file browser with top date/time bars, aligned two-column directory list, inverted amber selection bar, boxed active-field inspector panel, and bottom amber key-hint strip",
+        "Multi-color ANSI block-letter logo inside double-pipe ASCII border paired with bright green welcome greeting and solid royal-blue pipe-separated connection status bar (cyan reserved for bullets and accents)"
+      ],
+      "palette_architecture": "Choose one era-authentic closed palette per interface and never blend them arbitrarily: (1) Pure Monochrome Terminal—#000000 void + #FFFFFF/#E8E8E8 phosphor ink; (2) Warm Amber Phosphor—#080500 deep black + #FFB31A–#FFD952 amber-gold illumination with inverted black-on-amber highlights; (3) Cobalt OSD—#0A08A8 deep royal blue ground + crisp #FFFFFF bitmap ink and #D8DAE0 active bar; (4) Cassette-Futurist Telemetry—#151716 matte green-tinted charcoal + #EAEAEA crisp hairlines, #F4A6A6 muted dusty-salmon active bars, and #4A4F5A dormant slate meters; (5) Classic ANSI 4-Color—#000000 ground + saturated red, green, cyan, blue, and yellow primaries strictly assigned to borders/header/status zones; (6) Early Desktop Dialog—deep #0A0FC0 grid ground hosting #C0C0C0 flat neutral gray chrome with #FFFFFF/#404040 1px bevels and crisp black text.",
+      "typography_rules": "Monospace bitmap, console fixed-width, or blocky pixel-display fonts everywhere—never airy editorial serifs or rounded geometric SaaS sans (except inside small cassette-futurist telemetry placard headers that pair clean grotesk sans directly above crisp technical coordinates). Use ALL-CAPS for menu bars, OSD options, table headers, and key legends; preserve strict whitespace column alignment with padded gaps; mark system states with inverted solid blocks, dashed rules, leading asterisks, angle brackets, or backslash path separators.",
+      "surface_and_lighting": "Simulate authentic CRT and early-raster physics subtly: faint horizontal scanline banding, mild edge barrel curvature on telemetry frames, slight vignette falloff into darkness, soft local phosphor halo on active bright text, occasional tiny RGB chromatic aberration split strictly at high-contrast bright edges, or weathered analog/microfiche noise texture. Matte charcoal CLI cards can remain razor-flat with subtle grain behind them. Zero frosted glass blur, zero glossy modern plastic shading.",
+      "motion_signature": "Discrete, stepped hardware cadence: instantaneous row highlight jumps (no sliding pill eases), hard block-cursor blinks (~530ms square wave), character-by-character teletype streaming or fast staggered row paint-ins, subtle horizontal jitter/sync flash on view transitions, and crisp frame-stepped readout ticks on progress segments and live plots. Never smooth floating parallax or bouncy spring physics.",
+      "anti_patterns": [
+        "Generic cyan-purple-magenta cyberpunk glow-slop gradients and neon halo rings",
+        "Cascading falling-green-code rain clichés distracting from actual structured UI content",
+        "Soft rounded corners (>0px), floating pill buttons, or translucent frosted glass cards",
+        "Proportional rounded sans-serif body text breaking column grid alignment",
+        "Heavy blur, bloom, or fake glitch corruption that makes data unreadable",
+        "Mixing smooth photorealistic 3D avatars or glossy illustrations inside pure character-grid consoles"
+      ],
+      "sub_variants": [
+        "Phosphor CLI & Amber File Browser: Pure black void with crisp white ASCII box-drawing diagrams or glowing warm amber two-column browser featuring full-width inverted highlight bar, boxed field inspector, and key-hint bar",
+        "Cobalt VCR / BIOS OSD: Full-bleed saturated royal-blue menu with crisp white bitmap type, dashed header, single inverted white selection row, and directional glyph key legend",
+        "Cassette-Futurist Spacecraft Telemetry: Barrel-curved matte charcoal CRT partitioned by hairline wireframe boxes, 3D perspective horizon grid, dusty-salmon ramp/bar gauges, dot-matrix glyphs, and coordinate info card",
+        "ANSI BBS Splash & Early-OS Dialog Cascade: Pipe-bordered multi-primary ANSI terminal with royal-blue connection status bar—or stacked flat 3D-bevelled gray desktop dialogs with OK buttons over a perspective blue scrolling grid",
+        "CRT Viewfinder & Microfiche Logic Plotter: Double-bracketed recording HUD with chromatic aberration fringes and battery meter—or grainy monochrome numbered floorplan paired with monospace constraint matrix"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 9,
+        "dominant_tone": "dark-canvas",
+        "tone_split": {
+          "dark-canvas": 9
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "horizontal-bands-dominant",
+        "avg_mean_luminance": 0.192,
+        "lum_range": [
+          0.02,
+          0.389
+        ],
+        "avg_negative_space_ratio": 0.665,
+        "avg_edge_density": 0.198,
+        "top_accent_hexes": [
+          "#edbe36",
+          "#b78f4e",
+          "#704c20",
+          "#4b8c6b"
+        ]
+      }
+    },
+    {
+      "id": "swiss-design",
+      "name": "International Typographic Grid & Geometric Poster",
+      "images_analyzed": 9,
+      "feel": [
+        "rational",
+        "mathematical",
+        "austere",
+        "rhythmic",
+        "objective",
+        "poster-bold"
+      ],
+      "signature_composition": "Asymmetric multi-column mathematical grids built on expansive matte paper space, locking giant geometric primitive studies (semicircles, quarter-arcs, concentric interference rings, corner-radius morph matrices, or overlapping circles) against flush-left stacked micro-copy and monumental neo-grotesque headlines that frequently bleed off canvas edges.",
+      "must_have_features": [
+        "Strict shared column alignments spanning top-to-bottom across headline baselines, rotated metadata, geometric blocks, and footer index markers",
+        "Short chunky horizontal rule ticks (2–3em, 1.5–2px) anchoring stacked left-aligned micro-copy blocks and editorial captions",
+        "Sequential numeric indexes (01 / 04, 01–06, 01 / 03) paired with uppercase section labels and hairline horizontal or vertical dividers",
+        "Mathematical shape-system visualizations demonstrating progression, moire interference, corner-radius morphing (square → rounded leaf → circle), or figure-ground overlapping lenses",
+        "Extreme scale contrast between hero display letterforms/numerals (often 10–15× body size or cropped tightly at the frame border) and calm small-scale supporting columns",
+        "Negative-space interlocking where cropped giant glyphs carve counter-forms directly into contrasting black, red, or off-white planes"
+      ],
+      "look_landmarks": [
+        "Zero decorative corner radius on layout frames, buttons, and image boxes—curves live solely inside deliberate geometric diagram/poster primitives",
+        "Full-width crisp 1px horizontal divider rules and thin hairline square construction grids with diagonal reference strokes",
+        "Flat ungraduated spot-ink color shapes (overlapping circle lens turning cool gray #C5C7C9, pure cobalt blue #0043C6 counterweight rectangle, razor-crisp concentric arcs)",
+        "Tactile uncoated paper tooth and faint risograph/halftone ink speckle on print-inspired variants",
+        "Occasional oblique architectural sunlight/window shadow sweeping across an ultra-minimal monochrome system grid for subtle spatial warmth"
+      ],
+      "palette_architecture": "Dominantly dual-tone or strict tri-tone spot palettes: ~65–80% warm off-white, bone, newsprint, or faint blush-lilac ground (#F4F3EF, #EDEBE3, #F5E6F5) paired with ~15–25% solid ink black (#111111, optional—pure two-tone vermilion-on-blush posters omit black ink completely) and one commanding flat primary accent—typically vermilion/signal red-orange (#E94E28, #F04A24, #C82F2A, #F5331E) or cobalt blue (#0043C6). Inverse full-bleed variant flips to ~75% vivid vermilion field carrying black and off-white interlocking glyphs.",
+      "typography_rules": "Neo-grotesque sans-serif dominates (medium to extra-bold weights, tight negative tracking -0.04em to -0.06em on giant display type, crisp tight leading 0.85–0.95). One modern web-system variant pairs a dramatic high-contrast stencil serif display headline with neo-grotesque body copy. Supporting micro-copy is consistently flush-left ragged-right with short stacked lines (3–5 words per line), small sizes, and tabular figures for dates and step counters (16, 01–12).",
+      "surface_and_lighting": "Primarily flat zero-elevation ink-on-paper surfaces with no UI drop shadows or beveled buttons. Subtle analog print materiality appears via fine uncoated paper grain, speckled screenprint texture inside red ink blocks, and rare cast natural window shadow + single matte shaded sphere specimen in digital system showcases.",
+      "motion_signature": "Crisp linear-feeling architectural precision—tight expo-out cubic-bezier(0.16, 1, 0.3, 1) over 220–320ms, clean mask-clip text/shape reveals sliding strictly along grid axes, and synchronized stagger increments along mathematical ratios.",
+      "anti_patterns": [
+        "Centered symmetrical hero layouts that break the dynamic tension of asymmetric column counterweighting",
+        "Adding glossy gradients, soft drop shadows, rounded SaaS cards, or multi-color icon packs onto flat ink planes",
+        "Soft loose tracking or tall line-height on display headlines—destroys the sculpted poster mass",
+        "Introducing more than one primary accent hue per composition without strict structural justification",
+        "Cluttering negative space—margins and blank paper quadrants are active load-bearing elements of the composition"
+      ],
+      "sub_variants": [
+        "Pure constructivist poster grid: flat off-white or vermilion ground with mathematical arcs, concentric interference waves, morph matrices, and flush-left neo-grotesque type",
+        "Textured newsprint calendar/editorial Swiss: grainy cream paper stock, distressed crimson giant cropped letters, tiny sequential date timeline with monochrome walking silhouette",
+        "Digital design-system monograph UI: clean warm-gray canvas, high-contrast stencil serif display headline, rectangular solid black arrow CTA, 3×2 geometric principle tile grid, and soft diagonal window shadow"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 9,
+        "dominant_tone": "light-canvas",
+        "tone_split": {
+          "light-canvas": 7,
+          "mixed-contrast": 2
+        },
+        "dominant_density": "spacious-restrained",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.708,
+        "lum_range": [
+          0.438,
+          0.833
+        ],
+        "avg_negative_space_ratio": 0.754,
+        "avg_edge_density": 0.15,
+        "top_accent_hexes": [
+          "#eea99a",
+          "#c53335",
+          "#0542ca",
+          "#e8949e",
+          "#ef6438",
+          "#f1b49f"
+        ]
+      }
+    },
+    {
+      "id": "wabi-sabi",
+      "name": "Wabi-Sabi Organic Editorial",
+      "images_analyzed": 7,
+      "feel": [
+        "impermanent",
+        "tactile-raw",
+        "contemplative",
+        "asymmetrical",
+        "aged",
+        "quietly-resonant"
+      ],
+      "signature_composition": "Unbalanced, generous editorial canvases honoring empty space (ma) around one imperfect sculptural anchor—a hand-pinched raw clay bowl, a cracked stoneware vase, a kintsugi plate, or ink-wash tree rings/landscape. Vertical East Asian character columns, delicate horizontal serif definitions, and organic torn-paper or jagged crack seams bisect the layout while photography bleeds naturally or clusters asymmetrically across open parchment.",
+      "must_have_features": [
+        "Deliberate fracture lines, kintsugi gold seams, or torn-paper edge dividers crossing between background panels and directly over foreground objects or text blocks",
+        "Asymmetric bilingual typographic pairing combining understated refined serif/display headlines with vertical stacked Japanese/CJK character columns and phonetic/dictionary definition blocks",
+        "Tactile material focal subjects shown with honest wear: unglazed raw ceramic texture, wood-grain concentric ink prints, misty ink-wash architecture, kintsugi repair seams, ripples, and torn stubs",
+        "Compact vermilion/crimson seal stamp (hanko) or single solid red circle accent anchoring whitespace as a counterweight to large neutral areas",
+        "Numeric archival chapter markers (`001`, `#01`, bracketed pronunciations `[ wa - bi - sa - bi ]`) paired with ultra-thin hairline divider rules",
+        "Collage-mosaic alternative interleaving giant cropped sans syllables with raw unframed square/horizontal photographic fragments of everyday imperfection"
+      ],
+      "look_landmarks": [
+        "Tactile fibrous washi paper, raw plaster ash, or stippled matte grain backgrounds with zero glossy digital flatness",
+        "Hand-drawn jagged hairline cracks or ripped-edge color bands spanning vertically/diagonally across the canvas",
+        "Square vermilion-red ink chop stamps with knocked-out calligraphy, or solid circular crimson dots placed deliberately off-center",
+        "Clean un-bordered photographic cutouts casting soft grounded contact shadows onto raw stone/plaster floors",
+        "Oversized ghosted watermark ideographs fading softly into the pale background at 10%–20% opacity behind the main vessel",
+        "High-contrast horizontal block-print textures (tree-ring woodcut arcs, stippled indigo rain) emerging from raw cream space"
+      ],
+      "palette_architecture": "Restrained mineral and earth palette: warm raw washi/cream parchment (~65% #EAE4D7–#F3EFE6) or cool weathered ash-plaster grey (~65% #D2D4D3–#B7B9B6), carbon ink / soot charcoal (~25% #161615–#2E2B27), muted raw clay/sandstone/taupe (~10% #B6A993–#8C7F6C), and a single disciplined crimson-vermilion seal accent (~3%–5% #8E1F1B–#B4221F) or occasional kintsugi ochre gold seam (#B99A48). Outliers introduce bold risograph vermilion-orange (#EA440B) or deep indigo (#2B3357) paired with off-white grain.",
+      "typography_rules": "Balanced stillness between classical wide-tracked serif/transitional display lettering (lowercase poetic headlines or clean tracked small-caps titles), crisp readable human/grotesk editorial prose with generous line-height (1.55–1.75), and vertical top-to-bottom CJK character columns that guide eye flow organically alongside horizontal reading lines. Occasional bold key-phrase emphasis inside quiet light-weight paragraphs, thin slash-separated transliterations, and crisp Roman/numeric issue tags (`#01`, `001`).",
+      "surface_and_lighting": "Dry, matte, porous physicality: handmade cotton/washi fibers, unglazed biscuit clay, raw mortar walls, charcoal sumi-e ink bleeds, woodcut relief impressions, and fine stippled risograph grain. Lighting is soft, diffused, overcast daylight with gentle, honest shadows—never hard synthetic neon or specular plastic sheen.",
+      "motion_signature": "Organic, unhurried, breath-paced settling: soft slow curves `cubic-bezier(0.25, 0.8, 0.25, 1)` over 700–1100ms, gentle vertical ink-reveal masks or subtle cross-dissolves mimicking ink absorbing into paper, and quiet drifting parallax on floating watermark glyphs. Zero snappy elastic springs, sterile linear snaps, or flashy digital glitch effects.",
+      "anti_patterns": [
+        "Hyper-symmetrical glossy UI grids filled with rounded glass cards, crisp pure `#FFFFFF` backgrounds, and polished 3D studio renders",
+        "Over-decorating with fake zen clichés like bright neon lanterns, busy floral borders, or saturated gradient washes",
+        "Filling every pixel of whitespace—destroying the quiet breathing room (ma) that defines the aesthetic",
+        "Using uniform cold corporate sans-serif typography with cramped line-height and harsh jet-black boxes",
+        "Omitting tactile paper grain, natural wear, or organic irregular edge variation"
+      ],
+      "sub_variants": [
+        "Classic Wabi-Sabi Mineral Editorial: Warm washi or ash-plaster grounds, fractured raw clay ceramics or misty ink landscapes, oversized ghosted kanji, vertical calligraphy, crimson hanko stamps, and quiet etymology/definition blocks.",
+        "Raw Imperfection Photo-Mosaic: Stark cream poster interleaving giant cropped heavy black sans syllables with unframed rectangular snapshots of kintsugi pottery, torn paper tickets, water ripples, and aged skin.",
+        "Experimental Neo-Craft Risograph (Outlier): High-saturation vermilion-orange or stippled indigo-and-crimson woodblock graphics featuring dual oval apertures, raw concrete sculptural forms, handwritten chalk strokes, and rounded-square red stamp seals."
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 4,
+          "light-canvas": 3
+        },
+        "dominant_density": "balanced-editorial",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.632,
+        "lum_range": [
+          0.505,
+          0.794
+        ],
+        "avg_negative_space_ratio": 0.494,
+        "avg_edge_density": 0.249,
+        "top_accent_hexes": [
+          "#5c5d84"
+        ]
+      }
+    },
+    {
+      "id": "y2k-aesthetic",
+      "name": "Y2K Cyber-Chrome & Millennium Zine",
+      "images_analyzed": 7,
+      "feel": [
+        "hyper-nostalgic",
+        "metallic-liquid",
+        "optimistic-kinetic",
+        "glossy-raw",
+        "cyber-retro",
+        "dense-collaged"
+      ],
+      "signature_composition": "High-energy asymmetric poster and zine collages stacking oversized liquid-chrome wordmarks or optical discs across radial electric gradients, anchored by scattered floating micro-UI artifacts (mini translucent OS windows, wireframe globes, barcode stamps, elbow-leader callout lines, and starbursts). Print-zine siblings swap chrome blur for jagged halftone-bordered photo cutouts and crisp column strips divided by worn crease textures.",
+      "must_have_features": [
+        "Mini nostalgic OS dialog windows and media widgets with crisp 1px white borders, title bars, close squares (`[x]`), audio waveform progress bars, playback timestamps (`PLAY ► 00:00:25`), and status text (`LOADING...`, `STATUS: ONLINE`)",
+        "Technical HUD annotations: hairline 90° elbow leader lines linking objects to short uppercase callout notes, wireframe globe/mesh icons, segmented block progress meters (`████□□□□`), and corner crosshairs",
+        "Optical media and sci-fi emblems: iridescent rainbow-diffraction CD discs, 4-point chrome star flares, 12-point jagged starbursts, compact-disc/warning corner badges, and vertical barcodes",
+        "Layered foreground-over-type overlap where reflective portraits, molten chrome blobs, vintage flip/monochrome-LCD hardware, or action cutouts punch cleanly in front of giant display words",
+        "Compact numeric indexing markers (capsule `0001`, vertical stacked year `2000`, apostrophe shorthand `'24`, slashed technical lists `01 // ...`) reinforcing archive/OS energy",
+        "Authentic analog print/scan degradation—fine film grain, halftone dot borders, subtle vertical scan lines, or folded paper creases giving digital chrome tactile nostalgia"
+      ],
+      "look_landmarks": [
+        "Liquid mercury/3D beveled chrome typography (spiky cyber lettering or inflated rounded chrome balloons) catching harsh sky-blue/black horizon reflections and white 4-point sparkle flares",
+        "Wide ultra-extended geometric sans-serif display copy paired with crisp tiny terminal monospace labels",
+        "Holographic rainbow diffraction bands sweeping diagonally across silver optical disc surfaces",
+        "Translucent lavender-blue/white frosted mini OS panels with razor-sharp 0px–4px rectangular corners (never mushy soft pills)",
+        "Sharp rectangular grainy full-color photography with subjects breaking frame edges (or halftone cutouts) on flat denim-blue or warm kraft-paper grounds",
+        "1px sharp hairline frames, double-line dividers, and solid-bar technical badges framing perimeter edges"
+      ],
+      "palette_architecture": "Anchored by electric cyber blues and cool silver-lavender iridescence across 55–70% of digital compositions: deep cobalt/indigo (#1e3a7a, #2e2f91), bright royal radial glow (#0e5be6), periwinkle-lavender haze (#a58bff, #b3c8ff), and crisp holographic pastel sheen (#e3f2ff, #ffd6f6) contrasting against stark obsidian black (#090a0d) and liquid silver-chrome highlights (#f8fbff, #4c566a). Print-zine counterpoints shift to dusty denim steel-blue (#5d82b5), weathered kraft beige (#d4c7b3), or warm cream strips (#e9e6dd) punctuated sharply by xerox black (#141414) and occasional signal crimson (#c9322c) or metallic slate blue (#4f6fa8).",
+      "typography_rules": "High contrast between ultra-wide/extended bold geometric sans or custom spiky chrome display wordmarks (tight vertical rhythm, full-width horizontal stretch) and tiny crisp uppercase monospace/grotesk micro-copy (slashed numbering like `01 //`, terminal prompts, playback counters, legal micro-blocks). Heavy condensed block sans appears in distressed print-zine variants; generous horizontal letter-spacing defines futuristic subheads (`EXPLAINED`, `LOADING...`).",
+      "surface_and_lighting": "Combines high-specular liquid metallic reflections (crisp chrome horizon gradients jumping straight from near-white to deep cobalt/black), iridescent CD diffraction rainbows, soft bloomed radial backlights, and star-shaped specular lens flares against gritty low-fi film grain, subtle CRT/xerox noise, halftone dot masks, and worn paper crease overlays.",
+      "motion_signature": "Snappy, crisp, slightly mechanical millennium-tech cadence: fast cubic-bezier(0.16, 1, 0.3, 1) snaps (160–240ms) for OS window pops, stepped LED/block loader fills, subtle linear shimmering rotations on CDs/wireframe globes, and taut micro-glints sweeping across chrome stars. No sluggish organic easing.",
+      "anti_patterns": [
+        "Generic flat purple-to-pink vaporwave gradients missing crisp liquid-chrome reflections, technical hairline callouts, or analog grain/print texture",
+        "Mushy oversized soft drop shadows and plump pastel rounded cards (turns crisp millennium cyber-UI into soft contemporary clay/SaaS)",
+        "Clean sterile vector-flat gradients with zero lens flares, scan grain, halftone edges, or typographic micro-metadata",
+        "Using polite neo-grotesk body fonts for hero display headlines instead of stretched extended sans, jagged cyber chrome, or heavy distressed block type",
+        "Omitting framing UI micro-artifacts (corner indices, crosshairs, barcodes, wireframe marks, close boxes)—strips away the authentic era density"
+      ],
+      "sub_variants": [
+        "Cyber-Chrome & Translucent OS Futurism — liquid mercury 3D/balloon chrome wordmarks, rainbow CDs, 4-point flares, frosted rectangular mini-OS windows, and wireframe globes over glowing lavender-blue radial meshes",
+        "Technical Blueprint Chrome HUD — split reflective-silver vs. CAD wireframe schematics with hairline elbow callouts, terminal monospace prompts, and grainy deep-indigo-to-black vertical gradients",
+        "Turn-of-Millennium Print Zine & Streetwear Collage — jagged halftone photo cutouts, vertical stacked years, vintage monochrome hardware silhouettes, distressed starbursts, barcodes, and creased kraft/denim paper textures"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00",
+      "measured_profile": {
+        "ref_count": 7,
+        "dominant_tone": "mixed-contrast",
+        "tone_split": {
+          "mixed-contrast": 6,
+          "dark-canvas": 1
+        },
+        "dominant_density": "dense-complex",
+        "dominant_axis": "balanced-grid",
+        "avg_mean_luminance": 0.469,
+        "lum_range": [
+          0.284,
+          0.604
+        ],
+        "avg_negative_space_ratio": 0.449,
+        "avg_edge_density": 0.207,
+        "top_accent_hexes": [
+          "#586890",
+          "#3d5682",
+          "#6269b2",
+          "#7289be",
+          "#7b92bf",
+          "#0f4eaa"
+        ]
+      }
+    }
+  ],
+  "caution_blueprints": [
+    {
+      "id": "caution-generic-ai-slop",
+      "name": "Generic AI-Slop Neon Dashboard (Anti-Pattern)",
+      "images_analyzed": 1,
+      "why_it_fails": "It substitutes arbitrary glowing decoration for actual hierarchy, craft, and product clarity. Every panel, icon, chart, illustration, and control shouts at the exact same neon luminance against a midnight-indigo void, creating severe visual fatigue while collapsing four incompatible art styles into interchangeable rounded-rectangle soup that instantly signals low-effort template output.",
+      "recognizable_tells": [
+        "Default midnight-navy-to-indigo gradient canvas (#080D1F–#101A3B) flooded with arbitrary cyan, electric-blue, violet, and magenta radial glow halos",
+        "Central symmetrical glowing holographic humanoid avatar with wireframe neural circuits, headphones, halo rings, and glowing chest core representing generic AI",
+        "Oversized circular voice/microphone CTA encased in thick concentric rainbow purple-to-cyan bloom rings flanked by decorative cyan/magenta audio waveform bars",
+        "Monotonous grid of heavily rounded (16–24px) translucent dark-navy bento cards each ringed with identical faint glowing cyan/blue 1px hairline borders",
+        "Aimless floating blue/purple bokeh speckles, cosmic glitter dust, drifting across viewport edges and behind focal cards",
+        "Simultaneous competing focal points where literally everything glows (avatar, weather cloud/moon, active nav tab, center circular dock icon, sparkline fill, purple donut ring, schedule bars)",
+        "Contextless decorative charts and vanity widgets: glowing axisless purple-cyan area sparkline (even with a short % delta, lacking units/timestamps/baseline) and arbitrary circular score donut",
+        "Formulaic placeholder copy and hyper-literal cliché labels ('Hello, [First Name]', 'What would you like to accomplish today?', 'AI ASSISTANT', 'AI Tools', 'AI INSIGHTS', 'SMART SHORTCUTS', 'TRENDING FOR YOU', 'Listening... Tap to speak')",
+        "Identical pastel-gradient square icon tiles inside repetitive shortcut/tool grids paired with generic thumbs-up/action feedback chips",
+        "Clashing mixed rendering styles forced together: glossy anime/CG sci-fi portrait + hyper-rendered 3D fluffy weather cloud/moon + flat thin outline vector icons + generic dark stock-photo thumbnails",
+        "Floating pill-shaped translucent bottom dock dominated by an oversized glowing cyan-ringed centerpiece button alongside generic outline nav icons and a glowing indigo active squircle",
+        "Triple redundant AI entry points competing on one screen (central hologram avatar card + giant voice/mic ring orb + oversized center 'AI' bottom dock button)",
+        "Cross-platform chrome mismatch: mobile phone status bar (clock/signal/battery) pasted above a dense 3-column desktop/tablet dashboard"
+      ],
+      "do_instead": [
+        "Commit to one grounded, disciplined palette built on authentic dark neutrals (warm charcoal, ink black, muted slate) with at most one restrained accent reserved strictly for active state or primary action—eliminate multi-hue purple/cyan/magenta neon halos completely",
+        "Remove the glowing humanoid sci-fi avatar, floating sparkle glitter, and rainbow pulsing mic orb; express intelligence through sharp typography, responsive real-time data clarity, and purposeful minimalist interaction feedback",
+        "Break monotonous rounded-card soup with genuine layout hierarchy: use generous open spacing, 1px hairline structural dividers, typographic contrast, and varied module scale so the primary task owns unmistakable dominance",
+        "Assign luminance deliberately—90% calm low-contrast structural surface, 10% crisp high-contrast signal—so only one focal element leads the eye at any moment",
+        "Unify all visual assets under a single cohesive rendering language (e.g., all crisp monochrome icons + authentic editorial photography, or pure precision line diagrams), eliminating clashing 3D weather clouds and CGI portraits",
+        "Replace vanity sparklines, unlabeled score donuts, and generic AI tool grids with real, labeled axes, units, deltas, baseline context, and domain-specific actionable controls",
+        "Write crisp, domain-grounded, human copy tailored to the real workflow instead of robotic greetings, hyper-literal 'AI' prefixes on every header, or generic stock article cards",
+        "Use a calm, proportionate navigation bar with crisp state indicators (e.g., sharp solid fill, underline rule, or inverted contrast) rather than a giant glowing pill-dock centerpiece"
+      ],
+      "encoding_source": "user_inbox_visually_encoded_v4",
+      "encoded_at": "2026-12-25T18:17:38+00:00"
+    }
+  ],
+  "blind_audit_refinement": "Refined 11 blueprints based on Round 1 randomized blind A/B critic feedback (20/20 unblinded wins, mean BEFORE 4.70/10 -> AFTER 9.15/10)."
+}

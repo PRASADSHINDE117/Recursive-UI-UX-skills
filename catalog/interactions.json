@@ -1,0 +1,163 @@
+{
+  "version": "4.0.0",
+  "rules": {
+    "contract": [
+      "What changed? Reveal state, causality, hierarchy, location, progress, or feedback.",
+      "What triggered it? Explicit user gesture or real system state.",
+      "Interruptible? Never block subsequent input, Escape, or route navigation.",
+      "Quiet version? Respect reduced-motion without freezing critical feedback — replace spatial travel with crisp opacity/color swap."
+    ],
+    "budget": "Restrained mode: max 3 supporting micro-interactions + 1 signature hero pattern. Showcase mode: pick 1 centerpiece interactive stage (WebGL/3D/scroll-film) + up to 5 choreographed motion touches (springs, parallax, magnetic CTA, view-transitions, kinetic headlines) — keep all effects unified under ONE physical material language.",
+    "hover_and_easing": "Use smooth, calm decelerated curves: 220–320ms cubic-bezier(0.22, 1, 0.36, 1) for hovers, card lifts, finish swaps, and tab glides. Avoid jarring <150ms snaps on hover or linear pops.",
+    "os_warning": "Some Windows/desktop users have OS animation flags off (e.g. MinAnimate=0 -> prefers-reduced-motion: reduce). Do NOT globally kill all meaningful state feedback with `animation-duration: 0.01ms !important`; simplify decorative loops and large parallax instead."
+  },
+  "patterns": [
+    { "id": "toggle-squash", "name": "Toggle squash", "category": "state", "purpose": "Tactile binary switch confirmation", "trigger": "click/tap/key", "interruptible": true, "reduced_motion": "instant color + position shift", "avoid_when": "high-density preference tables", "max_per_page": 6, "stack_hints": "Web: checkbox + scaleX/Y thumb. Qt/PySide6: QPropertyAnimation. C#/Avalonia: TransitioningContentControl/Transform." },
+    { "id": "hold-to-confirm", "name": "Hold to confirm", "category": "safety", "purpose": "Prevent accidental destructive action", "trigger": "pointerdown/keydown hold", "interruptible": true, "reduced_motion": "linear progress bar fill, no shake", "avoid_when": "routine reversible actions or sole path without accessible click alternative", "max_per_page": 2, "stack_hints": "Track idle->holding->confirmed/cancelled; cancel on blur, Escape, visibility change." },
+    { "id": "magnetic-button", "name": "Magnetic button", "category": "expression", "purpose": "Subtle physical gravity on primary CTA", "trigger": "fine pointer hover", "interruptible": true, "reduced_motion": "static button with press scale 0.98", "avoid_when": "touch devices, dense toolbars, secondary buttons", "max_per_page": 1, "stack_hints": "Keep clickable bounding box fixed; shift inner label slightly further than shell." },
+    { "id": "tab-pill-glide", "name": "Tab pill glide", "category": "navigation", "purpose": "Continuity between active filter/tab states", "trigger": "click/arrow key", "interruptible": true, "reduced_motion": "instant border/background swap", "avoid_when": "wrapping multi-line nav groups", "max_per_page": 3, "stack_hints": "Web: Motion layoutId or CSS transform FLIP. Avoid CSS selectors matching the indicator slab as a text span." },
+    { "id": "skeleton-handoff", "name": "Skeleton handoff", "category": "loading", "purpose": "Zero-CLS transition from waiting state to loaded content", "trigger": "real async resolution", "interruptible": true, "reduced_motion": "static matte placeholder crossfade", "avoid_when": "data is already synchronous/local (never fake loading)", "max_per_page": 1, "stack_hints": "Match exact container dimensions; crossfade container as one wrapper group." },
+    { "id": "button-to-progress", "name": "Button to progress", "category": "progress", "purpose": "In-place async lifecycle feedback", "trigger": "submit/upload/save", "interruptible": true, "reduced_motion": "label swap + static progress bar", "avoid_when": "faking percentages with timers", "max_per_page": 2, "stack_hints": "Announce status via aria-live / UI Automation notification; morph inner content inside stable shell." },
+    { "id": "origin-aware-menu", "name": "Origin-aware menu", "category": "spatial", "purpose": "Anchor floating menu to its trigger", "trigger": "click/context", "interruptible": true, "reduced_motion": "instant appear with opacity", "avoid_when": "stale pre-scroll trigger rects", "max_per_page": 4, "stack_hints": "Web: Popover API + CSS Anchor Positioning (with fallback). Desktop: relative Popup placement." },
+    { "id": "search-expand", "name": "Search expand", "category": "navigation", "purpose": "Reclaim toolbar space until search is needed", "trigger": "click/shortcut", "interruptible": true, "reduced_motion": "instant reveal + focus", "avoid_when": "search-primary apps or cramped mobile headers", "max_per_page": 1, "stack_hints": "Keep input mounted with persistent accessible label; focus on open." },
+    { "id": "velocity-tilt", "name": "Velocity tilt", "category": "direct-manipulation", "purpose": "Physical momentum feedback during drag", "trigger": "pointer drag", "interruptible": true, "reduced_motion": "flat drag offset only", "avoid_when": "forms, tables, reading cards", "max_per_page": 1, "stack_hints": "Clamp tilt angle tightly (<=8 deg); smooth with spring returning to 0." },
+    { "id": "liquid-heart", "name": "Liquid heart", "category": "state", "purpose": "Playful fill confirmation for save/favorite", "trigger": "click after real save", "interruptible": true, "reduced_motion": "crisp filled icon swap", "avoid_when": "sober enterprise or luxury technical interfaces", "max_per_page": 1, "stack_hints": "SVG clip-path fill tied to real aria-pressed state." },
+    { "id": "copy-to-check-morph", "name": "Copy-to-check morph", "category": "state", "purpose": "Confirm clipboard write in fixed-size slot", "trigger": "resolved clipboard promise", "interruptible": true, "reduced_motion": "instant icon + 'Copied' text swap", "avoid_when": "optimistically firing before promise resolves", "max_per_page": 6, "stack_hints": "Show honest error fallback if clipboard permission fails." },
+    { "id": "field-validation-trace", "name": "Field validation trace", "category": "feedback", "purpose": "Pinpoint validation result beside field", "trigger": "blur/submit validation", "interruptible": true, "reduced_motion": "border + text message, no animated stroke", "avoid_when": "shaking the whole form or using color alone", "max_per_page": 12, "stack_hints": "Reserve message height to avoid layout jump; associate via aria-describedby." },
+    { "id": "quantity-stepper-snap", "name": "Quantity stepper snap", "category": "state", "purpose": "Readable numeric roll when adjusting counts", "trigger": "increment/decrement", "interruptible": true, "reduced_motion": "instant tabular digit swap", "avoid_when": "rapid keyboard bulk typing", "max_per_page": 4, "stack_hints": "Always use font-variant-numeric: tabular-nums." },
+    { "id": "dropzone-border-draw", "name": "Dropzone border draw", "category": "feedback", "purpose": "Signal active drop target before release", "trigger": "dragenter/drop", "interruptible": true, "reduced_motion": "static high-contrast dashed/solid outline change", "avoid_when": "without browse-file button and keyboard path", "max_per_page": 2, "stack_hints": "Validate mime/size before confirming acceptance." },
+    { "id": "undo-toast-timer", "name": "Undo toast with time cue", "category": "safety", "purpose": "Reversible dismissal with honest deadline bar", "trigger": "archive/remove", "interruptible": true, "reduced_motion": "static bar + readable Undo button", "avoid_when": "permanent high-stakes deletions", "max_per_page": 1, "stack_hints": "Match draining cue to real cancellation timer; pause on hover/focus." },
+    { "id": "stepper-path-draw", "name": "Stepper path draw", "category": "progress", "purpose": "Visual progression across multi-step flow", "trigger": "real stage completion", "interruptible": true, "reduced_motion": "instant filled connector", "avoid_when": "implying completion for skipped/failed steps", "max_per_page": 1, "stack_hints": "SVG pathLength or scaleX synced to step state + text label." },
+    { "id": "nav-underline-chase", "name": "Navigation underline chase", "category": "navigation", "purpose": "Single gliding marker linking primary routes", "trigger": "route/tab change", "interruptible": true, "reduced_motion": "instant underline move", "avoid_when": "making underline the sole active indicator", "max_per_page": 2, "stack_hints": "Recalculate on font load and viewport resize." },
+    { "id": "accordion-push-open", "name": "Accordion push-open", "category": "disclosure", "purpose": "Smooth in-flow reveal of secondary details", "trigger": "click/enter/space", "interruptible": true, "reduced_motion": "instant expand/collapse", "avoid_when": "hiding primary required fields", "max_per_page": 10, "stack_hints": "CSS grid-template-rows 0fr->1fr or Motion height auto." },
+    { "id": "shared-element-transition", "name": "Shared-element page transition", "category": "spatial", "purpose": "Preserve object continuity from grid to detail", "trigger": "item select", "interruptible": true, "reduced_motion": "instant route swap with short fade", "avoid_when": "unrelated source and destination objects", "max_per_page": 1, "stack_hints": "View Transitions API, Motion layoutId, or GSAP Flip." },
+    { "id": "direction-aware-pagination", "name": "Direction-aware pagination", "category": "navigation", "purpose": "Move next/prev along expected reading vector", "trigger": "next/prev control", "interruptible": true, "reduced_motion": "short crossfade", "avoid_when": "rapid-click race conditions without direction lock", "max_per_page": 2, "stack_hints": "Keep outgoing/incoming content keyed with direction state." },
+    { "id": "drawer-edge-snap", "name": "Drawer edge-follow and snap", "category": "direct-manipulation", "purpose": "Tactile side/bottom sheet for detail/cart/filter", "trigger": "click or pointer drag", "interruptible": true, "reduced_motion": "instant appear with dark scrim", "avoid_when": "no visible close button or Escape dismissal", "max_per_page": 2, "stack_hints": "Separate inner scroll from sheet drag; trap focus cleanly when modal." },
+    { "id": "tooltip-tether", "name": "Tooltip tether", "category": "spatial", "purpose": "Short contextual hint anchored to control", "trigger": "hover/focus", "interruptible": true, "reduced_motion": "opacity only", "avoid_when": "essential instructions only inside hover tooltip", "max_per_page": 12, "stack_hints": "Auto-flip near viewport edges; never cover trigger." },
+    { "id": "toast-stack-fan", "name": "Toast stack fan and collapse", "category": "feedback", "purpose": "Coordinated notification queue without overlap clutter", "trigger": "system events", "interruptible": true, "reduced_motion": "simple stacked vertical list", "avoid_when": "hiding critical errors behind transient toasts", "max_per_page": 1, "stack_hints": "Animate stack parent layout; cap visible count at 3." },
+    { "id": "image-reveal-wipe", "name": "Image reveal wipe", "category": "reveal", "purpose": "Directional shutter reveal matching layout grid", "trigger": "mount/in-view", "interruptible": true, "reduced_motion": "visible immediately at opacity 1", "avoid_when": "keeping fast-scrolled imagery stuck clipped/hidden", "max_per_page": 4, "stack_hints": "Prefer clip-path inset settle >= opacity 0.9 or subtle scale 1.04->1 so fast scrolls never show blank boxes." },
+    { "id": "caption-anchored-zoom", "name": "Caption-anchored image zoom", "category": "reveal", "purpose": "Gentle media depth while keeping price/caption pinned", "trigger": "hover/focus", "interruptible": true, "reduced_motion": "static frame + crisp border change", "avoid_when": "cropping subject face/product edge", "max_per_page": 12, "stack_hints": "Zoom inner image wrapper only; keep text outside overflow clip." },
+    { "id": "text-line-curtain", "name": "Text line curtain", "category": "reveal", "purpose": "Editorial masked headline entrance in reading order", "trigger": "route/hero mount", "interruptible": true, "reduced_motion": "immediate legible heading", "avoid_when": "long body paragraphs or clipping italic descenders", "max_per_page": 2, "stack_hints": "Always add right/bottom overhang padding (e.g. 0.16em) for italic serifs." },
+    { "id": "scramble-to-settle", "name": "Scramble-to-settle label", "category": "expression", "purpose": "Mechanical readout settle for 1 short mode label", "trigger": "mode switch/mount", "interruptible": true, "reduced_motion": "instant target string", "avoid_when": "prices, dates, IDs, form labels, or continuous looping", "max_per_page": 1, "stack_hints": "Keep real accessible text intact via aria-label; max ~240ms total." },
+    { "id": "scroll-reading-progress", "name": "Scroll-linked reading progress", "category": "progress", "purpose": "Orientation bar across long editorial pages", "trigger": "scroll position", "interruptible": true, "reduced_motion": "still progress bar (valid non-vestibular indicator)", "avoid_when": "short single-screen apps", "max_per_page": 1, "stack_hints": "CSS animation-timeline: scroll() with transform scaleX fallback." },
+    { "id": "sticky-section-marker", "name": "Sticky section marker glide", "category": "navigation", "purpose": "Show current section during long scroll", "trigger": "IntersectionObserver", "interruptible": true, "reduced_motion": "instant active label change", "avoid_when": "flickering boundaries on short sections", "max_per_page": 1, "stack_hints": "Use rootMargin tuned to top masthead height." },
+    { "id": "number-odometer", "name": "Number odometer", "category": "state", "purpose": "Smooth delta readout for meaningful metric/subtotal change", "trigger": "value change", "interruptible": true, "reduced_motion": "instant tabular swap", "avoid_when": "every background render tick", "max_per_page": 3, "stack_hints": "Animate changed digits only; tabular-nums mandatory." },
+    { "id": "cursor-spotlight", "name": "Cursor spotlight", "category": "expression", "purpose": "Subtle radial surface reveal on 1 featured dark card", "trigger": "fine pointer move", "interruptible": true, "reduced_motion": "off", "avoid_when": "coarse touch, busy copy, or paired with fake cursor halo", "max_per_page": 1, "stack_hints": "Single CSS variable update via rAF; never reduce text contrast." },
+    { "id": "magnetic-nav-field", "name": "Magnetic navigation field", "category": "expression", "purpose": "Playful proximity lean for experimental portfolio nav", "trigger": "fine pointer move", "interruptible": true, "reduced_motion": "static links", "avoid_when": "dense app nav or ecommerce checkout", "max_per_page": 1, "stack_hints": "Max 4-5 items; bounded falloff; preserve normal hit target." },
+    { "id": "drag-reorder-gap", "name": "Drag reorder with breathing gap", "category": "direct-manipulation", "purpose": "Clear insertion slot during manual sorting", "trigger": "pointer/keyboard reorder", "interruptible": true, "reduced_motion": "instant slot swap", "avoid_when": "missing keyboard move up/down alternative", "max_per_page": 1, "stack_hints": "Separate visual drag transform from committed data array." },
+    { "id": "swipe-away-elastic", "name": "Swipe-away with elastic resistance", "category": "direct-manipulation", "purpose": "Quickly triage cards/notifications with velocity release", "trigger": "horizontal pointer drag", "interruptible": true, "reduced_motion": "visible dismiss button only", "avoid_when": "destructive delete without Undo", "max_per_page": 1, "stack_hints": "Threshold both distance AND velocity; always keep explicit button." },
+    { "id": "hover-gallery-wave", "name": "Hover gallery wave", "category": "expression", "purpose": "Coordinated ripple across thumbnail index", "trigger": "pointer enter gallery", "interruptible": true, "reduced_motion": "static grid", "avoid_when": "crowded product grids or distorting text alignment", "max_per_page": 1, "stack_hints": "One shared motion value; very small amplitude (<=4px)." },
+    { "id": "card-stack-depth-shift", "name": "Card stack depth shift", "category": "spatial", "purpose": "Layered carousel/deck hierarchy", "trigger": "select/hover/arrow keys", "interruptible": true, "reduced_motion": "clean horizontal track shift", "avoid_when": "data tables or making cards unclickable via stacking bugs", "max_per_page": 1, "stack_hints": "Compute symmetric offset; cap visible neighbors for even counts (e.g. 4)." },
+    { "id": "focus-trail-form", "name": "Focus trail through form", "category": "feedback", "purpose": "Subtle spatial guide following tab order", "trigger": "real focus change", "interruptible": true, "reduced_motion": "standard :focus-visible ring", "avoid_when": "replacing the native focus ring or faking completion", "max_per_page": 1, "stack_hints": "Keep strong 2px :focus-visible outline on every control." },
+    { "id": "drag-to-reveal-actions", "name": "Drag-to-reveal actions", "category": "direct-manipulation", "purpose": "Reveal secondary row controls on mobile", "trigger": "row swipe", "interruptible": true, "reduced_motion": "static overflow menu button", "avoid_when": "hiding the only route to important actions", "max_per_page": 1, "stack_hints": "Mirror actions in visible menu/button for keyboard and desktop." },
+    { "id": "media-scrubber-magnetic", "name": "Media scrubber with magnetic ticks", "category": "direct-manipulation", "purpose": "Snap timeline scrubbing to chapters/markers", "trigger": "pointer/arrow scrub", "interruptible": true, "reduced_motion": "direct jump on arrow/click", "avoid_when": "frame-accurate editing tools", "max_per_page": 1, "stack_hints": "Never lag playhead behind pointer; expose keyboard step controls." },
+    { "id": "brand-mark-progress", "name": "Brand mark as progress guide", "category": "expression", "purpose": "Functional geometric motif across real states", "trigger": "real load/submit/route transition", "interruptible": true, "reduced_motion": "static mark + text label", "avoid_when": "replacing text status messages or looping perpetually", "max_per_page": 1, "stack_hints": "Define 3 clear geometric states max (idle, working, done)." }
+  ],
+  "signature_recipes": [
+    {
+      "id": "machined-product-stage",
+      "name": "Shaded Physical Object Stage + Live Control",
+      "style_fit": ["braun-industrial", "minimalism", "swiss-design", "luxury-typography"],
+      "description": "Softly lit, clean elevated showcase plate featuring a realistically shaded physical object (multi-stop metal/matte SVG gradients + soft contact shadow — zero harsh box borders or wireframe grids), smooth 280ms crossfade switching, live finish swatch recolor, and one genuine tactile control (e.g. level dial, angle, or scale toggle).",
+      "avoid_when": "pure text docs or dense admin tables"
+    },
+    {
+      "id": "drafting-cad-hero",
+      "name": "Subtle Architectural Grid Hero (Desktop Only)",
+      "style_fit": ["graphic-realism", "cyberpunk", "dark-mode-ui"],
+      "description": "Restrained low-contrast structural backdrop (<=5% opacity, hidden on <768px mobile) paired with clean horizontal index rail. Use ONLY when prompt explicitly asks for dark/blueprint/sci-fi aesthetic — never outline every nested cell.",
+      "avoid_when": "warm consumer hardware, audio objects, soft wellness, organic bakery, minimal blog, mobile viewports"
+    },
+    {
+      "id": "inverted-plate-editorial",
+      "name": "Obsidian / Inverted Cream Plate Rhythm",
+      "style_fit": ["graphic-realism", "luxury-typography", "editorial-design"],
+      "description": "Alternate deep matte dark bands with stark inverted bone-cream specimen plates separated by 1px rules — creates high visual tension with zero neon or box shadows.",
+      "avoid_when": "pastel playful consumer apps"
+    },
+    {
+      "id": "macro-quiet-cover",
+      "name": "Full-Bleed Editorial Cover + Hairline Index",
+      "style_fit": ["luxury-typography", "minimalism", "editorial-design"],
+      "description": "Single calm photograph occupying the viewport with optical serif headline, quiet hairline bottom index, and gentle scroll-linked scale settle.",
+      "avoid_when": "dense SaaS admin consoles"
+    },
+    {
+      "id": "precision-bento-instrument",
+      "name": "Hardware Instrument Bento (1 Real Live State)",
+      "style_fit": ["bento-grid", "swiss-design", "dark-mode-ui", "minimalism"],
+      "description": "Asymmetric grid where tiles share a single reactive selection/filter state (e.g. selecting a frequency band updates specs, response curve SVG, and price simultaneously).",
+      "avoid_when": "padding with fake analytics charts or disconnected filler cards"
+    },
+    {
+      "id": "tactile-form-sheet",
+      "name": "Split Specimen & Stacked Validation Form",
+      "style_fit": ["swiss-design", "graphic-realism", "minimalism", "dark-mode-ui"],
+      "description": "Sticky live summary/preview column paired with cleanly grouped interactive inputs, inline validation traces, segmented pills, and instant confirmation receipt.",
+      "avoid_when": "cramping summary and form inside a narrow modal on desktop"
+    },
+    {
+      "id": "halftone-dither-accent",
+      "name": "Subtle Monotone Halftone / Dither Texture",
+      "style_fit": ["cyberpunk", "graphic-realism", "swiss-design"],
+      "description": "Low-opacity (<=8%) resolution-aware Bayer/halftone grain layered inside a single photography frame or schematic backdrop — never covering body text.",
+      "avoid_when": "chunky low-res stretched canvas behind prose"
+    },
+    {
+      "id": "webgl-shader-atmosphere",
+      "name": "Reactive WebGL2 / Shader Studio Atmosphere",
+      "mode": "showcase",
+      "style_fit": ["braun-industrial", "graphic-realism", "dark-mode-ui", "luxury-typography", "cyberpunk"],
+      "description": "Custom smooth GLSL shader backdrop (flowing brushed-metal caustics, acoustic wave-field interference, or warm key-light gradient sweep) that breathes slowly and responds organically to pointer velocity and selected product state — restrained cohesive palette, NEVER neon rainbow blobs.",
+      "avoid_when": "dense data tables or low-power mobile without fallback"
+    },
+    {
+      "id": "interactive-3d-turntable",
+      "name": "Volumetric 3D / Multi-Layer Parallax Object Stage",
+      "mode": "showcase",
+      "style_fit": ["braun-industrial", "minimalism", "swiss-design", "luxury-typography"],
+      "description": "Drag-to-orbit / pointer-tilt volumetric hardware hero (Three.js/R3F studio PBR model OR stacked CSS 3D extruded planes + dynamic specular highlight sweep) with smooth damped spring return and real tactile controls (finish swap, aperture/gain dial, exploded-view toggle).",
+      "avoid_when": "flat text-only documentation"
+    },
+    {
+      "id": "scroll-choreography-film",
+      "name": "Scroll-Linked Product Launch Film",
+      "mode": "showcase",
+      "style_fit": ["braun-industrial", "luxury-typography", "editorial-design", "graphic-realism"],
+      "description": "Sticky viewport storytelling band driven by real scroll progress (motion useScroll/useTransform or GSAP ScrollTrigger): hardware scales/rotates, cross-section layers separate smoothly, acoustic wave curves morph, and typographic statements glide cleanly in rhythm.",
+      "avoid_when": "short single-viewport utility forms"
+    },
+    {
+      "id": "anchored-trigger-morph",
+      "name": "Anchored Trigger-to-Surface Morph (Ease-In-Out)",
+      "mode": "showcase",
+      "style_fit": ["graphic-realism", "braun-industrial", "glassmorphism", "luxury-typography", "surrealism", "wabi-sabi", "swiss-design"],
+      "description": "Clicking Menu, Search, Bag/Queue, or a Card morphs/expands the destination surface directly from the trigger button's exact viewport coordinates (`clip-path` / `transform-origin` / `layoutId` shared shell, `360–460ms cubic-bezier(0.77, 0, 0.175, 1)` ease-in-out) and folds cleanly back into that button on dismiss — zero teleporting.",
+      "avoid_when": "abrupt display:none pops detached from the triggering control"
+    },
+    {
+      "id": "exploded-assembly-view",
+      "name": "Interactive Exploded Assembly Toggle (Spring-Interpolated)",
+      "mode": "showcase",
+      "style_fit": ["braun-industrial", "swiss-design", "graphic-realism"],
+      "description": "One clean tactile switch smoothly interpolates a product illustration/3D model between assembled and exploded layers via damped spring/rAF (400–600ms, NEVER a raw 1-frame React state snap!). Leader labels fade in cleanly near full separation; hover shifts luminance or dims siblings rather than drawing box outlines.",
+      "avoid_when": "always-on exploded clutter obscuring the main product silhouette or un-animated state jumps"
+    },
+    {
+      "id": "dev-studio-eyedropper-panel",
+      "name": "Collapsible Dev Studio Panel + UI Eyedropper",
+      "mode": "showcase",
+      "style_fit": ["dark-mode-ui", "graphic-realism", "braun-industrial", "neoclassical"],
+      "description": "Zero-clutter collapsible studio drawer combining a capture-phase DOM UI Eyedropper (hover highlight, click-to-pin, Change Note, Copy Element Prompt) with a 3D Viewport Mode (360° orbit, camera presets, light gizmos, Chrome Test Sphere, live HDRI/material/post-FX sliders, and Copy Config JSON).",
+      "avoid_when": "shipping always-open developer chrome over calm consumer layouts"
+    },
+    {
+      "id": "track-point-3d-popover",
+      "name": "3D Projected Track-Point Popover",
+      "mode": "showcase",
+      "style_fit": ["graphic-realism", "neoclassical", "gothic", "braun-industrial", "glassmorphism"],
+      "description": "Projects a hovered/selected 3D object's world anchor to 2D screen coordinates and tethers a tactile manuscript/card popover directly beside it (clamped inside viewport safe margins), instead of dumping descriptions into a detached corner HUD.",
+      "avoid_when": "floating unreadable labels during rapid camera drag or without viewport-edge clamping"
+    }
+  ]
+}

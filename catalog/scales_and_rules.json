@@ -1,0 +1,52 @@
+{
+  "version": "4.0.0",
+  "modular_type_scales": [
+    { "id": "minor-third", "name": "Minor Third", "ratio": 1.2, "character": "gentle, compact, calm", "best_for": "dense apps, dashboards, forms, long-reading UI" },
+    { "id": "major-third", "name": "Major Third", "ratio": 1.25, "character": "controlled, versatile", "best_for": "general web apps, product UI, balanced landing pages (NOTE: 1.25 is Major Third, NOT Perfect Fifth)" },
+    { "id": "perfect-fourth", "name": "Perfect Fourth", "ratio": 1.333, "character": "balanced, clear, stable", "best_for": "H1-H3 editorial hierarchy, storefronts, posters" },
+    { "id": "sqrt2", "name": "Augmented Fourth (√2)", "ratio": 1.414, "character": "geometric, crisp, high-contrast", "best_for": "editorial grids, Swiss posters, tech launches (sometimes aliased as 'silver ratio')" },
+    { "id": "perfect-fifth", "name": "Perfect Fifth", "ratio": 1.5, "character": "strong, theatrical contrast", "best_for": "expressive display pages, hero campaigns (avoid as default in dense shells)" },
+    { "id": "golden-ratio", "name": "Golden Ratio", "ratio": 1.618, "character": "expansive, dramatic luxury", "best_for": "luxury identity, editorial covers, monumental display headlines" }
+  ],
+  "aspect_ratios": [
+    { "ratio": "4:5", "use": "Apparel / product cards & editorial portraits" },
+    { "ratio": "3:4", "use": "Lookbook vertical plates, full-body garments" },
+    { "ratio": "1:1", "use": "Objects, hardware tiles, avatars, bento modules" },
+    { "ratio": "3:2", "use": "Macro textiles, editorial journalism spreads" },
+    { "ratio": "16:9", "use": "Video, campaign banners, desktop hero frames" },
+    { "ratio": "1200:630", "use": "Open Graph / Twitter social preview card" }
+  ],
+  "ux_laws": [
+    { "id": "fitts", "name": "Fitts's Law", "rule": "Give primary targets >=44px hit areas and place them near the action context. Space destructive and safe buttons apart." },
+    { "id": "hick-hyman", "name": "Hick-Hyman Law", "rule": "Reduce choice uncertainty: prioritize top actions, group by decision, progressively disclose secondary settings." },
+    { "id": "doherty", "name": "Doherty Threshold", "rule": "Acknowledge direct input visibly within ~400ms. Show honest indeterminate/determinate status for slower work; never fake progress." }
+  ],
+  "border_and_whitespace_budget": {
+    "max_nested_border_depth": 1,
+    "surface_first_rule": "Separate content using generous whitespace and subtle background lightness shifts BEFORE reaching for a 1px border. Use horizontal divider lines instead of boxing all 4 sides of every metric or spec cell.",
+    "mobile_first_fold_rule": "On 390x844 mobile, show max 2 primary vertical groups above the fold (headline/CTA + full unclipped focal object, or compact controls below object). Suppress background gridlines/wireframes below 768px.",
+    "responsive_stage_contract": "Every interactive 3D, shader, SVG, or exploded-assembly stage MUST lock inside an intrinsic aspect-ratio box (`max-width: min(100%, 310px)` on <640px for hero circles/objects, clean horizontal pan or vertical stack for exploded cutaways) so silhouettes NEVER clip or warp on 390x844.",
+    "state_toggle_morph_rule": "Binary visual toggles (Assembled ↔ Exploded, 2D ↔ 3D, List ↔ Grid) MUST animate smoothly through spring/rAF interpolation (400–600ms eased or `useSpring`) — NEVER snap raw state floats in 1 frame.",
+    "shader_taste_rule": "Keep WebGL2/ambient studio backdrops asymmetric and directional (softbox key-light falloff, fine grain <=2%, delicate caustic sweep). Avoid thick concentric donut rings centered behind circular objects.",
+    "diagram_hover_rule": "On interactive SVG/3D diagrams, communicate hover via soft fill shift or subtle sibling dimming — NEVER sharp box outlines on hover (reserve crisp outlines strictly for keyboard `:focus-visible`).",
+    "header_cleanliness": "Header brand block = mark + brand name ONLY. Never append cryptic location codes (e.g. 'ZH / PDX'), version badges, or floating dots next to the wordmark.",
+    "anchored_motion_law": "Nothing teleports or snaps out of thin air. Menus, search overlays, drawers, popovers, and detail views MUST originate from / morph out of their triggering button (`transform-origin` / shared `layoutId` shell / `clip-path` from button rect) using smooth `ease-in-out` (`cubic-bezier(0.77, 0, 0.175, 1)`, 320–500ms) travel.",
+    "seamless_media_matting_rule": "When studio/museum photographs carry neutral solid or gradient backgrounds, match the container backdrop seamlessly to edge tones so vessels float cleanly with zero harsh inset picture-in-picture seams (learned from R5 wabi-sabi).",
+    "hover_feel": "Use smooth eased transitions (220–320ms cubic-bezier(0.22, 1, 0.36, 1)) for hover, border, surface, and transform changes — never abrupt <150ms snaps.",
+    "windows_reduced_motion_rule": "Windows MinAnimate=0 triggers prefers-reduced-motion: reduce in Chromium. Simplify large parallax and infinite loops under reduced motion, NOT tactile hover lifts or 180–280ms opacity/color transitions (never blanket animation-duration: 0.01ms !important).",
+    "any_pointer_fine_rule": "Gate custom cursors and fine-pointer tilts with '@media (any-pointer: fine)' and ignore only e.pointerType === 'touch' — never '@media (pointer: fine)' alone, which breaks on touchscreen Windows laptops.",
+    "ssr_hydration_safety_rule": "Never branch SSR inline style/transform/opacity on typeof window, Math.random(), Date.now(), or client-divergent useReducedMotion(). Keep server and initial client markup identical.",
+    "visual_proof_1to1_crop_rule": "Verify desktop (1440x900), mobile (390x844), mid-morph (~180ms), and 1:1 zoomed PIL crops on seams, trims, typography edges, and contact shadows — never rely solely on downscaled thumbnails."
+  },
+  "anti_slop_gates": [
+    "Derive colors from real product imagery or warm/neutral physical materials first — never force dark wireframe sci-fi or RGB neon onto physical consumer products unless explicitly asked.",
+    "Zero wireframe overload: never outline every spec cell, button, swatch, AND canvas plate with nested 1px borders or full-bleed background gridlines (especially never on mobile <768px).",
+    "Zero decorative status dots (no colored dot beside 'SERIES 04', no grey/green dot inside Cart/Queue buttons, no floating pulse dots) and zero unexplained text/city codes beside the header logo.",
+    "Zero invented technical gibberish (fake hex addresses like 0x4F52, fake telemetry like BUS // LOCKED, fake ratings/testimonials/metrics).",
+    "When real photos are absent, illustrate physical objects with multi-stop material shading, specular edge highlights, and soft contact shadows — NOT sterile flat wireframe stick drawings.",
+    "Smooth hover & state choreography: 220–320ms cubic-bezier(0.22, 1, 0.36, 1) transitions; never snappy <150ms pops and never blanket `animation-duration: 0.01ms !important` that freezes UX on OS MinAnimate=0.",
+    "Never put blanket overflow-x: hidden as a patch — fix root width causes with min-width: 0 and fluid wrapping.",
+    "Always preserve :focus-visible outlines, keyboard traversal, semantic HTML, WCAG >=4.5:1 text contrast, and non-color state/error words.",
+    "Check every rendered screenshot at desktop AND mobile AND interactive states before claiming quality — explicitly ask: 'Does mobile look airy or squeezed in boxes?'"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "version": "4.0.0",
+  "purpose": "Battle-tested 3D, PBR, lighting, performance, Dev Studio, and verification patterns distilled from real production builds (including The Library of Babel). Indexed directly by the v4 BM25 RAG engine.",
+  "patterns": [
+    {
+      "id": "pbr-weighted-roughness",
+      "title": "Physically Weighted PBR Roughness Composition",
+      "category": "pbr-materials",
+      "tags": ["pbr", "roughness", "marble", "stone", "dust", "imperfections", "specular", "glare", "cornice", "screen-blend", "threejs"],
+      "symptoms": ["harsh glossy glare stripe on stone/marble", "uniformly flat plastic reflections", "naive Screen blend washes out specular depth"],
+      "rule": "Avoid naive Screen blending for roughness maps. Combine weighted grayscale masks: R_final = clamp(R_base + 0.20*D + 0.10*G - 0.10*O, 0, 1) where D = dust accumulation (higher on upward ledges/joints), G = micro-pitting/surface irregularities, O = occasional polished wear. Decouple color stains from roughness, and inject subtle normal perturbation from G to break up straight-line specular streaks.",
+      "code_hint": "Remember Three.js multiplies material.roughness * roughnessMap.g. Set scalar roughness low (e.g. 0.09–0.30) when driving honed stone via clearcoat + weighted map."
+    },
+    {
+      "id": "threejs-r188-clearcoat-hook",
+      "title": "Three.js r188+ Clearcoat Shader Chunk Trap",
+      "category": "shaders",
+      "tags": ["threejs", "r188", "clearcoat", "onBeforeCompile", "glsl", "shader-error", "lights_physical_fragment", "roughness"],
+      "symptoms": ["GLSL shader fails to compile after onBeforeCompile", "custom clearcoat roughness hook never fires"],
+      "rule": "In Three.js r188+, '#include <clearcoat_roughnessmap_fragment>' does NOT exist as a standalone chunk. Clearcoat and clearcoatRoughness are assigned inside '#include <lights_physical_fragment>'. Always inspect the installed Three.js shader chunk source before writing regex/string replacements inside onBeforeCompile, and verify zero WebGL console errors.",
+      "code_hint": "Replace inside '#include <lights_physical_fragment>' right after '#ifdef USE_CLEARCOAT' instead of targeting deprecated/non-existent chunk names."
+    },
+    {
+      "id": "hdri-reflection-calibration",
+      "title": "HDRI Contrast, Window Azimuth & Chrome Sphere Test",
+      "category": "lighting",
+      "tags": ["hdri", "environment", "reflection", "specular", "pmrem", "marble", "brass", "sphere-test", "rgbeloader", "hdrloader"],
+      "symptoms": ["HDRI lights scene evenly but marble/metal shows no visible reflections", "reflections face away from camera"],
+      "rule": "An HDRI needs directional contrast (bright windows against darker interiors), not uniform studio fill. Always rotate scene.environmentRotation.y (and backgroundRotation) to place bright HDRI windows in front of reflective hero planes. Debug reflections deterministically with a temporary Chrome Test Sphere (metalness: 1.0, roughness: 0.12): if the sphere reflects sharply, the issue is material roughness/contrast — not environment wiring.",
+      "code_hint": "Use HDRLoader/RGBELoader + EquirectangularReflectionMapping + PMREMGenerator; keep scene.environmentIntensity tunable separately from exposure."
+    },
+    {
+      "id": "area-light-emission-parity",
+      "title": "RectAreaLight Emission Parity (No Hotspot Glare)",
+      "category": "lighting",
+      "tags": ["lighting", "arealight", "rectarealight", "emission", "backlight", "glare", "hotspot", "gi", "shelf"],
+      "symptoms": ["harsh bright circular hotspot on ceiling/underside above backlit panel", "emissive wall doesn't cast soft even fill"],
+      "rule": "Match emissive background panels with Three.js RectAreaLight (after calling RectAreaLightUniformsLib.init()) sized to the exact panel width and height, rather than faking backlit emission with a single point or spot light that burns circular hotspots onto glossy ledges.",
+      "code_hint": "Pair RectAreaLight for broad even emission fill with a soft Directional key, subtle opposite cool fill, and crisp rim light for 3-point separation."
+    },
+    {
+      "id": "pointlight-shadow-stall",
+      "title": "Shadowless Practical PointLights & On-Demand Shadow Maps",
+      "category": "performance",
+      "tags": ["fps", "performance", "shadow", "pointlight", "cubemap", "stall", "lag", "candle", "optimization", "webgl"],
+      "symptoms": ["3D scene drops below 15 FPS when candle/lamp shadows enabled", "software WebGL or laptops stall during first frame"],
+      "rule": "Never set castShadow = true on multiple small practical PointLights — each renders 6 cubemap shadow faces per frame! Keep decorative/candle point lights shadowless (animated flickering intensity/position only), reserve shadow casting for 1 primary Directional/Spot key light, and set renderer.shadowMap.autoUpdate = false (trigger needsUpdate = true only when geometry/light moves).",
+      "code_hint": "Disabling cursorSpot.castShadow and moving shadowMap/depthRT to on-demand updates routinely cuts frame cost dramatically with indistinguishable visual fidelity."
+    },
+    {
+      "id": "realtime-3d-drawcall-budget",
+      "title": "3D Draw-Call & Triangle Budget (LOD + Shared Programs)",
+      "category": "performance",
+      "tags": ["fps", "drawcall", "triangles", "lod", "instancing", "optimization", "cache-key", "30fps", "60fps", "webgl"],
+      "symptoms": ["hundreds/thousands of draw calls", "long shader compile stutter", "high triangle count from distant background filler meshes"],
+      "rule": "Target >=30 FPS floor even on modest GPUs (60 FPS desktop). Replace non-interactive background filler meshes with cheap 12-triangle LOD boxes textured cleanly, share customProgramCacheKey across procedurally patched materials to prevent redundant shader recompiles, and render depth/AO targets on-demand when camera is stationary.",
+      "code_hint": "Measured result on The Library of Babel: 1,188 -> 409 draw calls (-66%) and 4.83M -> 2.06M triangles (-57%) with identical hero silhouette."
+    },
+    {
+      "id": "uv-texel-density-seamless",
+      "title": "Unified UV Texel Density & Non-Seamless Map Wrapping",
+      "category": "uv-textures",
+      "tags": ["uv", "texel-density", "seam", "stretched", "wood-grain", "fluted", "pillar", "repeat", "mirroredrepeatwrapping", "normal-map"],
+      "symptoms": ["stretched textures across tall shelves/pillars", "visible vertical hairline seam on stone cornice", "wood grain runs sideways against board length"],
+      "rule": "Lock architectural meshes to one physical texel density (e.g. 10.24 px/cm = 2.0m per repeat) so adjoining pilasters, shelves, and cornices share coherent scale. Project UVs by arc-length across fluted/curved profiles and align wood-grain UVs strictly along plank direction. When an imperfection texture is NOT edge-seamless (check left-vs-right pixel delta), use THREE.MirroredRepeatWrapping instead of RepeatWrapping.",
+      "code_hint": "Check edge seam objectively: if mean |col[0] - col[-1]| > 12/255, apply MirroredRepeatWrapping or mirror-blend in a pre-process pass."
+    },
+    {
+      "id": "bloom-anti-beading",
+      "title": "High-Threshold Bloom Anti-Beading on Metallic Trim",
+      "category": "post-processing",
+      "tags": ["bloom", "beading", "metallic", "brass", "trim", "anti-aliasing", "postprocessing", "unrealbloompass", "exposure"],
+      "symptoms": ["dotted glowing beads along thin brass/chrome edge strips", "blown-out white halos around lit walls"],
+      "rule": "Thin specular metallic strips alias into bright dots that bloom turns into 'beading' artifacts. Raise luminanceThreshold >= 1.4–1.8 and keep bloom strength restrained (0.08–0.18). Rely on HDRI reflections, ACESFilmic tone mapping, and proper exposure (0.5–1.0) rather than aggressive bloom to convey brightness.",
+      "code_hint": "Use EffectComposer with MSAA samples (WebGL2 render target) or SMAA/FXAA + high-threshold UnrealBloomPass so thin bevels stay crisp."
+    },
+    {
+      "id": "dev-studio-panel-pattern",
+      "title": "Collapsible Dev Studio Panel + 3D Viewport Mode",
+      "category": "dev-tooling",
+      "tags": ["dev-panel", "viewport", "gizmo", "slider", "calibration", "hdri", "json-export", "lighting", "tuning", "threejs"],
+      "symptoms": ["endless blind prompt round-trips tweaking lighting/roughness/exposure by guessing numbers", "cannot inspect backside seams or light positions"],
+      "rule": "For bespoke 3D/shader showcases, ship a collapsible Dev Studio Panel (zero clutter when collapsed) exposing live sliders for HDRI selector/upload, envRotation X/Y, exposure, material roughness weights/clearcoat, post-FX bloom/AO, 3D Viewport Mode (360° orbit/pan/zoom, camera presets, light position gizmos, Chrome Reflection Test Sphere toggle), and 1-click Copy Config JSON so exact tuned values lock cleanly into code.",
+      "code_hint": "Keep dev panel state strictly decoupled from default production boot visuals; allow committing exported JSON straight back into scene defaults."
+    },
+    {
+      "id": "ui-eyedropper-feedback-loop",
+      "title": "DOM UI Eyedropper Element Picker Pattern",
+      "category": "dev-tooling",
+      "tags": ["eyedropper", "picker", "inspector", "feedback", "prompt", "dev-panel", "dom", "css", "selector", "iteration"],
+      "symptoms": ["vague visual change requests like 'fix that card box' require guessing which component/CSS rule to edit"],
+      "rule": "Add a capture-phase UI Eyedropper mode inside the Dev Panel: hovering highlights DOM element bounds without triggering clicks; clicking pins the element (capturing route, component name, DOM path, visible text, bounds, and key computed styles), attaches a short Change Note input, and exports a clean Markdown prompt block for exact surgical edits.",
+      "code_hint": "Exclude the Dev Panel's own root node (data-dev-panel='true') from picking and always support Escape to exit pick mode."
+    },
+    {
+      "id": "windows-reduced-motion-and-pointer-traps",
+      "title": "Windows MinAnimate=0 & Touchscreen Laptop Pointer Traps",
+      "category": "compatibility",
+      "tags": ["windows", "reduced-motion", "prefers-reduced-motion", "minanimate", "pointer", "any-pointer", "touchscreen", "cursor", "hover", "motion"],
+      "symptoms": ["all hover lifts, tilts, and transitions look frozen on a Windows desktop despite no accessibility preference set", "custom cursor/tilt effect never activates on touchscreen Windows laptops"],
+      "rule": "Windows 'Show animations in Windows' off (MinAnimate=0) forces prefers-reduced-motion: reduce in Chromium! Never use blanket 'animation-duration: 0.01ms !important' or let useReducedMotion() freeze subtle hover lifts and tactile state feedback — calm decorative loops/parallax instead. Also avoid '@media (pointer: fine)' alone, which fails on some touchscreen laptops; gate fine-pointer cursor/tilt effects with '@media (any-pointer: fine)' and ignore only e.pointerType === 'touch'.",
+      "code_hint": "Replace '@media (pointer: fine)' with '@media (any-pointer: fine)' and preserve calm 180–280ms opacity/color/surface feedback under reduced motion."
+    },
+    {
+      "id": "ssr-motion-hydration-safety",
+      "title": "SSR + Motion Hydration Safety (Next.js App Router)",
+      "category": "compatibility",
+      "tags": ["ssr", "hydration", "nextjs", "react", "motion", "framer-motion", "useReducedMotion", "mismatch", "initial"],
+      "symptoms": ["React hydration mismatch warning showing opacity: 0.001 vs 1 or transform: none vs translateY(...)", "server HTML differs from client first render"],
+      "rule": "Never branch rendered inline styles/attributes during SSR on typeof window !== 'undefined', Math.random(), Date.now(), or client-divergent useReducedMotion(). On SSR Motion components using whileInView/animate, avoid mismatched initial={false} vs animated client state that alters style attributes before hydration; defer pointer/client-only visual states behind a mounted flag or pure CSS.",
+      "code_hint": "Watch especially for motion.div style={{ opacity, transform }} mismatches in Next.js App Router Server->Client boundaries."
+    },
+    {
+      "id": "visual-proof-1to1-crops",
+      "title": "1:1 Zoomed Visual Proof Crops (Heavy WebGL & Mid-Morph)",
+      "category": "verification",
+      "tags": ["verification", "playwright", "screenshot", "crop", "pil", "audit", "mid-transition", "webgl", "qa", "visual-check"],
+      "symptoms": ["Playwright screenshot(clip=...) times out on heavy 3D WebGL scenes", "downscaled full-page screenshots hide Z-fighting, UV seams, clipping, or beading"],
+      "rule": "Never trust downscaled thumbnails alone. Capture 1 full viewport PNG (desktop 1440×900, mobile 390×844, plus mid-morph frame ~180ms after clicking Menu/Search/Drawer/Toggle), then slice fast 1:1 zoomed crops via Pillow (0.05s) on seams, typography edges, metallic trims, shadow contacts, and hero silhouettes. Read every crop directly before claiming visual pass.",
+      "code_hint": "In headless Chromium for WebGL verification, pass --use-gl=angle --use-angle=swiftshader-webgl --enable-unsafe-swiftshader and verify console/page/shader errors == 0."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "design_archives": [
+    { "id": "fonts-in-use", "name": "Fonts In Use", "url": "https://fontsinuse.com/", "study_for": "real-world typeface pairing, optical size, hierarchy across print/packaging/web" },
+    { "id": "sva-archives", "name": "SVA Archives", "url": "https://archives.sva.edu/", "study_for": "institutional identity, posters, publications, historical shifts" },
+    { "id": "glaser-archives", "name": "Milton Glaser Design Study Center", "url": "https://glaserarchives.org/", "study_for": "concept development, sketch-to-final progression, illustration+type" },
+    { "id": "cooper-hewitt", "name": "Cooper Hewitt Online Collection", "url": "https://collection.cooperhewitt.org/", "study_for": "form & function, material craft, historical product interfaces, systems" },
+    { "id": "design-reviewed", "name": "Design Reviewed Archive", "url": "https://designreviewed.com/archive/", "study_for": "Swiss style, Japanese modernism, Polish posters, editorial magazine grids" }
+  ],
+  "motion_and_craft_refs": [
+    { "id": "emil-kowalski", "name": "Emil Kowalski — Design Engineering", "url": "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md", "focus": "easing, timing, springs, interruptibility, restraint" },
+    { "id": "rauno-devouring", "name": "Rauno Freiberg — Devouring Details", "url": "https://devouringdetails.com/", "focus": "rebound physics, interaction branding, tactile prototypes" },
+    { "id": "apple-hig-motion", "name": "Apple HIG — Motion", "url": "https://developer.apple.com/design/human-interface-guidelines/motion", "focus": "brief purposeful motion, optional motion, user control" },
+    { "id": "nng-motion", "name": "NN/g — Animation Purpose in UX", "url": "https://www.nngroup.com/articles/animation-purpose-ux/", "focus": "state feedback vs distraction" },
+    { "id": "motion-ui", "name": "Motion UI & Galleries", "url": "https://motion.dev/ui", "focus": "coverflow, stacks, curtains, layoutId transitions" },
+    { "id": "knowns-ui", "name": "Knowns UI Motion", "url": "https://knowns-ui.com/motion?fw=react", "focus": "micro-interaction references and keyframes (inspect before adapting!)" },
+    { "id": "kites-motion", "name": "Kites Motion", "url": "https://kitesmotion.com/animations/microinteraction/react", "focus": "action feedback micro-interactions" },
+    { "id": "codrops", "name": "Codrops Case Studies", "url": "https://tympanus.net/codrops/", "focus": "editorial sequencing, WebGL/GSAP transitions, typography choreography" },
+    { "id": "chrome-vt", "name": "Chrome View Transitions Demos", "url": "https://view-transitions.chrome.dev/", "focus": "shared-element card-to-detail transitions" }
+  ],
+  "rights_note": "Free to browse does not mean free to reuse. Extract principles (grid, contrast, rhythm, motion timing) — never copy copyrighted artwork, scans, or brand identities verbatim."
+}
