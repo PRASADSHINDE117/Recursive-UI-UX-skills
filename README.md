@@ -1,17 +1,26 @@
-# Recursive UI/UX Skills — UI Craft v4.0.1
+# Recursive UI/UX Skills — UI Craft v4.0.2
 
 Agent-native UI/UX and 3D design engineering system built around **Okapi BM25 RAG**, **21 zero-image style blueprints** distilled from **169 curated reference images**, **58 UX & animation principles**, and automated static + headless browser verification.
 
-## Side-by-Side Live Benchmark (Same Model, Same Prompt)
+## Side-by-Side Live Benchmarks (Same Model, Same Locked Prompt)
 
-Two isolated subagents ran on the exact same model and SHA-256 locked prompt (`32567A35…BDA3883`) to build **M-04 // Studio Monitor Controller** in Braun Industrial styling. One had zero access to the repo; the other followed `SKILL.md` (`rag` + `scale` + `check-slop`). An independent judge scored both blindly from desktop (`1440×900`), mobile (`390×844`), and 1:1 hero crop screenshots.
+Two isolated subagents ran on the exact same model per test with zero shared context. One had no access to this repo; the other followed `SKILL.md` (`rag` + `scale` + `check-slop`). Independent judges scored randomized `build_1` / `build_2` desktop, full-page, mobile (`390×844`), and 1:1 hero crop captures.
+
+### 1. `AETHER` — Dark-Mode Compute & Telemetry (`5.6` → `8.5 / 10`, `+2.9`)
+
+| Without Skill (`5.6 / 10`) | With UI Craft v4 (`8.5 / 10`) |
+|---|---|
+| ![AETHER built without UI Craft](benchmarks/ab_dark_without_skill.jpg) | ![AETHER built with UI Craft v4](benchmarks/ab_dark_with_skill.jpg) |
+| `check-slop`: 1 error, 4 warnings, 5 info · ~34 colored status dots · glowing cyan waveform · nested rounded cards · truncated mobile labels (`HEL...`, `KES...`) | `check-slop`: **0 errors, 0 warnings, 1 info** · monochrome OLED hairlines · bracketed inverted white controls · 24-blade rack equalizer · clean `390×844` mobile layout |
+
+### 2. `M-04` — Braun Industrial Monitor Controller (`7.5` → `9.0 / 10`, `+1.5`)
 
 | Without Skill (`7.5 / 10`) | With UI Craft v4 (`9.0 / 10`) |
 |---|---|
 | ![M-04 built without UI Craft](benchmarks/ab_without_skill.jpg) | ![M-04 built with UI Craft v4](benchmarks/ab_with_skill.jpg) |
-| `check-slop`: 1 error, 3 warnings, 2 info · mobile header collision (`M-04` overlaps chassis screw) · skipped `SEC 02` | `check-slop`: **0 errors, 0 warnings, 0 info** · perforated `AC-01` grille · calibrated `-18.0 dB` dial ticks · clean `390×844` mobile layout |
+| `check-slop`: 1 error, 3 warnings, 2 info · mobile header collision (`M-04` over chassis screw) · skipped `SEC 02` | `check-slop`: **0 errors, 0 warnings, 0 info** · perforated `AC-01` grille · calibrated `-18.0 dB` dial ticks · clean `390×844` mobile framing |
 
-Full breakdown and Round 2 blueprint scores live in [`benchmarks/BLIND_AB_REPORT.md`](benchmarks/BLIND_AB_REPORT.md). *(Note: the thin orange border on the top-left logo in the `With UI Craft v4` capture is the active `:focus-visible` ring from `audit-live`'s automated Tab keypress check.)*
+Full per-axis breakdowns, SHA-256 prompt hashes, and judge notes live in [`benchmarks/BLIND_AB_REPORT.md`](benchmarks/BLIND_AB_REPORT.md).
 
 ## Quick Start
 
@@ -19,7 +28,7 @@ Skip loading raw catalogs or `UX FEEL.txt` into your context window. Query only 
 
 ```bash
 # Retrieve exact style, UX principles, interactions, 3D/dev patterns, and libraries
-python tools/ui_catalog.py rag "braun industrial audio controller" --stack html --budget-tokens 1200
+python tools/ui_catalog.py rag "dark mode ui real-time telemetry workspace" --stack html --budget-tokens 1200
 
 # Build a structured design brief
 python tools/ui_catalog.py recommend --domain "audio hardware" --mood "tactile matte" --stack react --mode showcase
@@ -42,10 +51,10 @@ RAG, catalog queries, `check-slop`, and offline benchmarks use Python stdlib onl
 
 ## What's Inside
 
-- **Zero-Image Reference Library (`references/style_blueprints.json`, `references/STYLE_GUIDE.md`):** 21 style blueprints (including `kinetic-webgl-avant-garde`) plus 1 anti-pattern reference (`caution-generic-ai-slop`). Every entry captures feel, composition, structural features, look landmarks, palette architecture, typography, surface/lighting, motion, sub-variants, and anti-patterns. Only the 2 comparison captures in `benchmarks/` ship as images; `references/`, `catalog/`, and `tools/` stay strictly text-only.
+- **Zero-Image Reference Library (`references/style_blueprints.json`, `references/STYLE_GUIDE.md`):** 21 style blueprints (including `kinetic-webgl-avant-garde`) plus 1 anti-pattern reference (`caution-generic-ai-slop`). Every entry captures feel, composition, structural features, look landmarks, palette architecture, typography, surface/lighting, motion, sub-variants, and anti-patterns. Only the 4 benchmark proof captures in `benchmarks/` ship as images; `references/`, `catalog/`, and `tools/` stay strictly text-only.
 - **Okapi BM25 RAG (`tools/rag_engine.py`):** Field-weighted (`3×` ID/aliases/title, `2×` metadata/tags, `1×` body), stemming, domain synonym expansion, sentence/word-boundary clipping, and strict `--budget-tokens` packing across 185 indexed chunks (including all 58 principles in `UX FEEL.txt`).
 - **3D, PBR, Dev Studio & Compatibility Rules (`catalog/3d_and_dev_craft.json`):** 13 engineering patterns from real WebGL and Next.js builds: weighted PBR roughness (`clamp(R_base + 0.20D + 0.10G - 0.10O, 0, 1)`), Three.js r188 `#include <lights_physical_fragment>` clearcoat hooks, HDRI window azimuth + chrome sphere tests, `RectAreaLight` emission parity, shadowless practical point lights, on-demand shadow maps and LOD filler boxes, `10.24 px/cm` UV density and `MirroredRepeatWrapping`, high-threshold bloom anti-beading, collapsible Dev Studio Panel + UI Eyedropper picking, Windows `MinAnimate=0` / `@media (any-pointer: fine)` rules, SSR Motion hydration safety, and 1:1 PIL crop verification.
-- **Dual Verification (`check-slop` + `audit-live`):** Static checks catch focus traps, decorative status dots, border soup, dead Three.js clearcoat chunks, `PointLight.castShadow` stalls, `prefers-reduced-motion` hover kills, and SSR hydration mismatches. `audit-live` drives headless Chromium + Pillow to measure desktop/mobile/reduced-motion overflow, console and WebGL errors, broken images, keyboard `:focus-visible` state, and `requestAnimationFrame` pacing.
+- **Dual Verification (`check-slop` + `audit-live`):** Static checks catch focus traps, decorative status dots, border soup, dead Three.js clearcoat chunks, `PointLight.castShadow` stalls, `prefers-reduced-motion` hover kills, and SSR hydration mismatches. `audit-live` captures clean pre-Tab desktop/mobile screenshots, reduced-motion overflow, console/WebGL errors, broken images, keyboard `:focus-visible` state, `requestAnimationFrame` pacing, and 1:1 PIL crops.
 - **Lean Docs:** `SKILL.md` (49 lines) and `TOOLS.md` (64 lines).
 
 ## Benchmark Numbers ([`benchmarks/BENCHMARK_v4.md`](benchmarks/BENCHMARK_v4.md))
@@ -58,9 +67,10 @@ RAG, catalog queries, `check-slop`, and offline benchmarks use Python stdlib onl
 | Blueprint Round 1 (blind A/B) | Baseline vs 169-image encoding (64 sample images) | **`20 / 20`** wins (`4.70 → 9.15 / 10`, `+4.45`) |
 | Blueprint Round 2 (verified) | 11 refined entries re-checked against imagery | **`11 / 11`** resolved (`9.25 / 10` mean) |
 | Visual-clue retrieval (16 queries) | Baseline vs 169-image encoding (zero style names) | Hit@1 `0.562 → 1.000`, max pairwise cosine `0.289 → 0.198` |
-| Live A/B build (blind judge) | Control vs UI Craft v4 on `M-04` prompt | **`7.5 → 9.0 / 10`** (`check-slop`: `6` findings → `0`) |
+| Live A/B — `AETHER` (dark telemetry) | Control vs UI Craft v4 (blind judge) | **`5.6 → 8.5 / 10`** (`check-slop`: `10` → `1` info) |
+| Live A/B — `M-04` (Braun industrial) | Control vs UI Craft v4 (blind judge) | **`7.5 → 9.0 / 10`** (`check-slop`: `6` → `0`) |
 
-Reproduce anytime:
+Reproduce offline suites anytime:
 
 ```bash
 python tools/benchmark_v4.py
@@ -69,7 +79,7 @@ python tools/benchmark_v4.py
 ## Layout
 
 ```text
-SKILL.md                        # v4.0.1 entry workflow (49 lines)
+SKILL.md                        # v4.0.2 entry workflow (49 lines)
 TOOLS.md                        # CLI flags & cross-stack defaults (64 lines)
 UX FEEL.txt                     # 58 UX & animation principles (indexed by RAG)
 catalog/                        # styles, interactions, 3d_and_dev_craft, libraries, scales_and_rules, archives
@@ -81,7 +91,7 @@ tools/visual_audit.py           # Playwright + Pillow runtime & 1:1 crop auditor
 tools/ref_encoder.py            # Zero-image inbox blueprint encoder
 tools/asset_fetcher.py          # License-safe open-archive fetcher (NASA/CMA/robots-checked URLs)
 tools/benchmark_v4.py           # Reproducible 4-suite benchmark runner
-benchmarks/                     # BENCHMARK_v4.md, BLIND_AB_REPORT.md, JSON results, 2 live A/B proof captures
+benchmarks/                     # BENCHMARK_v4.md, BLIND_AB_REPORT.md, JSON results, 4 live A/B proof captures
 ```
 
 ## License

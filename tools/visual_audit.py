@@ -45,6 +45,13 @@ except ImportError as exc:
 
 
 class _QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def do_GET(self) -> None:
+        if self.path == "/favicon.ico":
+            self.send_response(204)
+            self.end_headers()
+            return
+        super().do_GET()
+
     def log_message(self, format: str, *args: Any) -> None:
         pass
 
@@ -161,7 +168,17 @@ def run_audit(target: str, out_dir: Path, scroll_y: int = 0, wait_ms: int = 900)
                 })"""
             )
 
-            # Quick keyboard Tab focus check
+            d_png = page_d.screenshot(type="png", full_page=False, timeout=20000)
+            d_full_png = page_d.screenshot(type="png", full_page=True, timeout=20000)
+            d_im = _save_jpeg(d_png, out_dir / "desktop_1440.jpg", max_w=1280)
+            _save_jpeg(d_full_png, out_dir / "desktop_full.jpg", max_w=1280)
+
+            # Fast 1:1 zoomed PIL crops
+            d_im.crop((0, 0, min(1440, d_im.width), min(180, d_im.height))).save(out_dir / "crop_header.jpg", format="JPEG", quality=90)
+            cx = max(0, (d_im.width - 760) // 2)
+            d_im.crop((cx, 80, min(d_im.width, cx + 760), min(d_im.height, 680))).save(out_dir / "crop_hero.jpg", format="JPEG", quality=90)
+
+            # Quick keyboard Tab focus check AFTER clean captures so no stray focus ring appears in screenshots
             focus_detected = False
             try:
                 page_d.keyboard.press("Tab")
@@ -179,16 +196,6 @@ def run_audit(target: str, out_dir: Path, scroll_y: int = 0, wait_ms: int = 900)
                 )
             except Exception:
                 focus_detected = False
-
-            d_png = page_d.screenshot(type="png", full_page=False, timeout=20000)
-            d_full_png = page_d.screenshot(type="png", full_page=True, timeout=20000)
-            d_im = _save_jpeg(d_png, out_dir / "desktop_1440.jpg", max_w=1280)
-            _save_jpeg(d_full_png, out_dir / "desktop_full.jpg", max_w=1280)
-
-            # Fast 1:1 zoomed PIL crops
-            d_im.crop((0, 0, min(1440, d_im.width), min(180, d_im.height))).save(out_dir / "crop_header.jpg", format="JPEG", quality=90)
-            cx = max(0, (d_im.width - 760) // 2)
-            d_im.crop((cx, 80, min(d_im.width, cx + 760), min(d_im.height, 680))).save(out_dir / "crop_hero.jpg", format="JPEG", quality=90)
             ctx_d.close()
 
             # Mobile 390x844
