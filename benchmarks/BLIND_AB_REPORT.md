@@ -1,8 +1,20 @@
 # UI Craft v4.0.3 — Blind A/B Evaluation Report
 
+## Model & Run Metadata
+
+Verified from subagent execution logs across every run in this report:
+
+- **Live A/B Control Builders (M-04, AETHER, KAIROS-09):** Gemini Helium (High) (`gemini-helium-high`)
+- **Live A/B Skill Builders (M-04, AETHER, KAIROS-09):** Gemini Helium (High) (`gemini-helium-high`)
+- **Blind Visual Build Judges (M-04, AETHER, KAIROS-09):** Gemini Helium (High) (`gemini-helium-high`)
+- **169-Image Blueprint Encoders (5 parallel passes):** Gemini Helium (High) (`gemini-helium-high`)
+- **Blueprint Critics (Round 1 blind A/B & Round 2 verifier):** Gemini Helium (High) (`gemini-helium-high`)
+
+Every control/skill pair ran on the identical model with zero shared conversation history and a SHA-256 locked prompt.
+
 ## 1. Live Build Benchmark A — `AETHER` (Dark Telemetry Workspace)
 
-Two isolated subagents ran on the same model with zero shared conversation history and a SHA-256 locked prompt (`70009B3396286103C1E3BFB4F69AD4EB4EBD194899216DB504B3D518AD1C51E0`).
+Two isolated subagents (`gemini-helium-high`) ran with zero shared conversation history and a SHA-256 locked prompt (`70009B3396286103C1E3BFB4F69AD4EB4EBD194899216DB504B3D518AD1C51E0`).
 
 - **Control:** Forbidden from reading `ui-craft/` or any workspace file.
 - **UI Craft v4:** Read `SKILL.md`, ran `ui_catalog.py rag` (`~1,562/1,600` tokens), generated typography with `scale --ratio 1.25`, and audited with `check-slop`.
@@ -32,7 +44,7 @@ Key contrast:
 
 ## 2. Live Build Benchmark B — `M-04` (Braun Industrial Hardware)
 
-Same isolated setup, SHA-256 locked prompt (`32567A358F1633E6DA10CE34E38B8E37E77928A4F2927FF0C8FCAB422BDA3883`).
+Same isolated setup on `gemini-helium-high` (both builders and blind judge), SHA-256 locked prompt (`32567A358F1633E6DA10CE34E38B8E37E77928A4F2927FF0C8FCAB422BDA3883`).
 
 | Metric | Without Skill (`control`) | With UI Craft v4 (`skill`) | Delta |
 |---|---:|---:|---:|
@@ -57,7 +69,7 @@ Key contrast:
 
 ## 3. Live Build Benchmark C — `KAIROS-09` (Cyberpunk HUD)
 
-Same isolated setup, SHA-256 locked prompt (`7E7C51793EDDEAB4D7501547D5AC7D725602566BE4FBB6E7D2D1A0B86548D5BD`).
+Same isolated setup on `gemini-helium-high` (both builders and blind judge), SHA-256 locked prompt (`7E7C51793EDDEAB4D7501547D5AC7D725602566BE4FBB6E7D2D1A0B86548D5BD`).
 
 | Metric | Without Skill (`control`) | With UI Craft v4 (`skill`) | Delta |
 |---|---:|---:|---:|
@@ -81,6 +93,8 @@ What happened:
 ---
 
 ## 4. Style Blueprint Encoding: Round 1 Blind A/B + Round 2 Verification
+
+All 5 visual encoding passes and both critique/verification rounds ran on **Gemini Helium (High)** (`gemini-helium-high`).
 
 ### Round 1 (Randomized `Draft A` / `Draft B`, Metadata Stripped)
 Two critics visually inspected **64 real reference images** (3 per style + 1 anti-pattern reference) against shuffled baseline (`BEFORE`) and 169-image encoded (`AFTER`) drafts with the answer key withheld.

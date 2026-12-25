@@ -51,3 +51,4 @@ Live host scan (`src/`, 36 files): errors=`0`, warnings=`0`, info=`0`.
 - Token counts use `bpe-regex-subword` (deterministic BPE-aligned subword splitting; automatically switches to `tiktoken` `cl100k_base` when installed).
 - Static checks (`check-slop`) cover syntax and code patterns; runtime checks (`audit-live`) cover overflow, console/WebGL errors, broken images, keyboard focus visibility, frame pacing, and 1:1 crops.
 - Live head-to-head build results and visual snapshots are recorded in `benchmarks/BLIND_AB_REPORT.md`.
+- LLM-executed blueprint encoding, Round 1/Round 2 critique, live A/B builds, and blind visual judge passes ran on **Gemini Helium (High)** (`gemini-helium-high`). Suites 1–3 and the blueprint vector/cue metrics in Suite 4 are deterministic Python stdlib runs.

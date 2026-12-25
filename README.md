@@ -4,7 +4,7 @@ Agent-native UI/UX and 3D design engineering system built around **Okapi BM25 RA
 
 ## Side-by-Side Live Benchmarks (Same Model, Same Locked Prompt)
 
-Two isolated subagents ran on the exact same model per test with zero shared context. One had no access to this repo; the other followed `SKILL.md` (`rag` + `scale` + `check-slop`). Independent judges scored randomized `build_1` / `build_2` desktop, full-page, mobile (`390×844`), and 1:1 hero crop captures.
+All builds, blind visual judge passes, and blueprint encoding/critique runs used **Gemini Helium (High)** (`gemini-helium-high`). Two isolated subagents ran per test with zero shared context: one had no access to this repo; the other followed `SKILL.md` (`rag` + `scale` + `check-slop`). Independent blind judges (also `gemini-helium-high`) scored randomized `build_1` / `build_2` desktop, full-page, mobile (`390×844`), and 1:1 hero crop captures.
 
 ### 1. `AETHER` — Dark-Mode Compute & Telemetry (`5.6` → `8.5 / 10`, `+2.9`)
 
@@ -67,6 +67,8 @@ RAG, catalog queries, `check-slop`, and offline benchmarks use Python stdlib onl
 - **Lean Docs:** `SKILL.md` (49 lines) and `TOOLS.md` (64 lines).
 
 ## Benchmark Numbers ([`benchmarks/BENCHMARK_v4.md`](benchmarks/BENCHMARK_v4.md))
+
+All LLM-executed steps below (169-image blueprint encoding, Round 1 & Round 2 blueprint critique, all 3 live A/B build pairs, and blind visual judging) ran on **Gemini Helium (High)** (`gemini-helium-high`). Offline retrieval, token, and `check-slop` benchmarks are deterministic Python stdlib runs.
 
 | Benchmark | Metric | Result |
 |---|---|---|
