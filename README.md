@@ -4,7 +4,7 @@ Agent-native UI/UX and 3D design engineering system built around **Okapi BM25 RA
 
 ## Side-by-Side Live Benchmarks (Same Model, Same Locked Prompt)
 
-All builds, blind visual judge passes, and blueprint encoding/critique runs used **Gemini Helium (High)** (`gemini-helium-high`). Two isolated subagents ran per test with zero shared context: one had no access to this repo; the other followed `SKILL.md` (`rag` + `scale` + `check-slop`). Independent blind judges (also `gemini-helium-high`) scored randomized `build_1` / `build_2` desktop, full-page, mobile (`390×844`), and 1:1 hero crop captures.
+All builds, blind visual judge passes, and blueprint encoding/critique runs used **Gemini Helium (High)** (`gemini-helium-high`). Two isolated subagents ran per test with zero shared context: one had no access to this repo; the other followed `SKILL.md` (`rag` + `scale` + `check-slop`). Independent blind judges (also `gemini-helium-high`) scored randomized `build_1` / `build_2` desktop, full-page, mobile (`390×844`), and 1:1 hero crop captures, No assets where provided, One shot prompt.
 
 ### 1. `AETHER` — Dark-Mode Compute & Telemetry (`5.6` → `8.5 / 10`, `+2.9`)
 
