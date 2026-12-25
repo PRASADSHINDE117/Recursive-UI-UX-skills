@@ -1,5 +1,5 @@
 {
-  "version": "4.0.0",
+  "version": "4.0.1",
   "rules": {
     "max_styles": 2,
     "palette_rule": "Pick 1 primary style + at most 1 secondary influence. Default light/warm tactile palettes for physical products, consumer hardware, and everyday apps unless the prompt explicitly asks for dark/nocturnal/cyber. Derive final hex colors from real product imagery or brand tokens first."
@@ -8,276 +8,1320 @@
     {
       "id": "braun-industrial",
       "name": "Warm Machined Industrial",
-      "aliases": ["braun", "dieter-rams", "tactile-hardware", "architectural-audio", "industrial-warm", "neomorphism", "soft-ui", "extruded"],
-      "mood": ["tactile", "restrained", "machined", "calm", "timeless", "warm", "industrial", "refined"],
-      "best_for": ["audio", "hardware", "speakers", "headphones", "desk objects", "industrial design", "appliances", "cameras", "architectural", "dials"],
-      "starter_palette": { "bg": "#f2efe9", "surface": "#fbfaf7", "ink": "#181715", "muted": "#5c5750", "accent": "#c84628", "elevation_tint": "rgba(24,23,21,0.06)" },
-      "type_pairing": { "display": "Clean tight neo-grotesk (medium/bold, tight tracking)", "ui": "Readable neutral sans", "meta": "Slashed-zero tabular monospace for specs & prices ONLY — no decorative eyebrow clutter" },
-      "surface": { "radius": "6–10px consistent subtle machined corners", "border": "whitespace & surface value shift FIRST; light border ONLY on primary cards/controls (max 1 nested border depth!)", "shadow": "whisper ambient contact shadow (0 12px 32px rgba(24,23,21,0.07)); optional soft paired extrusion ONLY for 1–2 tactile audio dials (neomorphism folded here)" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "smooth 240–320ms decelerated crossfade, gentle hover lift (2px max), damped detent slider/tab glide — never snappy <150ms pops" },
-      "avoid": ["full-screen wireframe/CAD background grids", "nested 1px bordered boxes around every stat", "decorative colored status dots in headers/kickers/buttons", "cryptic city/code tags beside the brand logo", "flat stick-line drawings without material shading"],
-      "stack_notes": "Web/SVG: multi-stop brushed-metal gradients, soft contact shadow ellipse, recessed grille/screw micro-detail. Keep neomorphic soft extrusion strictly to 1–2 tactile dials with accessible focus/boundary rings."
+      "aliases": [
+        "braun",
+        "dieter-rams",
+        "tactile-hardware",
+        "architectural-audio",
+        "industrial-warm",
+        "neomorphism",
+        "soft-ui",
+        "extruded"
+      ],
+      "mood": [
+        "tactile",
+        "restrained",
+        "machined",
+        "calm",
+        "timeless",
+        "warm",
+        "industrial",
+        "refined"
+      ],
+      "best_for": [
+        "audio",
+        "hardware",
+        "speakers",
+        "headphones",
+        "desk objects",
+        "industrial design",
+        "appliances",
+        "cameras",
+        "architectural",
+        "dials"
+      ],
+      "starter_palette": {
+        "bg": "#efece9",
+        "surface": "#dcdad5",
+        "ink": "#1e2022",
+        "muted": "#5c5a56",
+        "accent": "#ff5500",
+        "dark_bg": "#1e2020",
+        "sage_panel": "#c7ddd0"
+      },
+      "type_pairing": {
+        "display": "Clean tight neo-grotesk (medium/bold, tight tracking)",
+        "ui": "Readable neutral sans",
+        "meta": "Slashed-zero tabular monospace for specs & prices ONLY — no decorative eyebrow clutter"
+      },
+      "surface": {
+        "radius": "6–10px consistent subtle machined corners",
+        "border": "whitespace & surface value shift FIRST; light border ONLY on primary cards/controls (max 1 nested border depth!)",
+        "shadow": "whisper ambient contact shadow (0 12px 32px rgba(24,23,21,0.07)); optional soft paired extrusion ONLY for 1–2 tactile audio dials (neomorphism folded here)"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "smooth 240–320ms decelerated crossfade, gentle hover lift (2px max), damped detent slider/tab glide — never snappy <150ms pops"
+      },
+      "avoid": [
+        "full-screen wireframe/CAD background grids",
+        "nested 1px bordered boxes around every stat",
+        "decorative colored status dots in headers/kickers/buttons",
+        "cryptic city/code tags beside the brand logo",
+        "flat stick-line drawings without material shading"
+      ],
+      "stack_notes": "Covers matte putty-gray modular hardware grids, brushed aluminum/translucent orange acrylic editions, and dark telemetry decks with corrugated sage panels and diagonal-hatched signal-orange phase blocks.",
+      "blueprint_synced": true,
+      "ref_count": 5
     },
     {
       "id": "graphic-realism",
       "name": "Graphic Realism",
-      "aliases": ["marathon", "industrial-editorial", "acid-swiss", "dark-editorial"],
-      "mood": ["engineered", "stark", "dark", "obsidian", "blueprint", "nocturnal", "high-contrast", "manufactured"],
-      "best_for": ["gaming", "flagship launches", "technical apparel", "sci-fi", "developer tools", "dark mode showcase", "3d"],
-      "starter_palette": { "bg": "#0a0a09", "surface": "#141412", "ink": "#eee8dc", "muted": "#9a9387", "accent": "#c9a96e", "inverted_bg": "#eee8dc", "inverted_ink": "#0e0e0c" },
-      "type_pairing": { "display": "Tight grotesk or editorial serif italic contrast", "ui": "Clean neutral sans", "meta": "Slashed-zero tabular monospace" },
-      "surface": { "radius": "0px or subtle 45° chamfer", "border": "MAX 1 hairline axis (horizontal row rules ONLY — avoid boxing all 4 sides of every stat cell or nesting outlines!)", "shadow": "none — rely on tonal surface shifts and inverted cream plates, NOT busy wireframe grids" },
-      "motion": { "curve": [0.19, 1, 0.22, 1], "signature": "smooth 260–340ms shutter wipes, restrained pathLength highlight, damped detent switches" },
-      "avoid": ["overused wireframe boxes around every cell", "visible background grid on mobile <768px", "soft rainbow glows", "scattered decorative dots or sparkles", "glassmorphism blobs", "RGB gamer theme switching", "fake hex gibberish copy"],
-      "stack_notes": "ONLY choose when the prompt explicitly calls for dark/nocturnal/stark aesthetic. Suppress full-bleed background drafting grids on mobile and keep at least 60% clean uninterrupted matte surface."
+      "aliases": [
+        "marathon",
+        "industrial-editorial",
+        "acid-swiss",
+        "dark-editorial"
+      ],
+      "mood": [
+        "engineered",
+        "stark",
+        "dark",
+        "obsidian",
+        "blueprint",
+        "nocturnal",
+        "high-contrast",
+        "manufactured"
+      ],
+      "best_for": [
+        "gaming",
+        "flagship launches",
+        "technical apparel",
+        "sci-fi",
+        "developer tools",
+        "dark mode showcase",
+        "3d"
+      ],
+      "starter_palette": {
+        "bg": "#050505",
+        "surface": "#121212",
+        "ink": "#f5f5f5",
+        "muted": "#8a8a8a",
+        "accent": "#c8ff00",
+        "alt_cobalt": "#0022ee",
+        "alt_red": "#ee2222"
+      },
+      "type_pairing": {
+        "display": "Tight grotesk or editorial serif italic contrast",
+        "ui": "Clean neutral sans",
+        "meta": "Slashed-zero tabular monospace"
+      },
+      "surface": {
+        "radius": "0px or subtle 45° chamfer",
+        "border": "MAX 1 hairline axis (horizontal row rules ONLY — avoid boxing all 4 sides of every stat cell or nesting outlines!)",
+        "shadow": "none — rely on tonal surface shifts and inverted cream plates, NOT busy wireframe grids"
+      },
+      "motion": {
+        "curve": [
+          0.19,
+          1,
+          0.22,
+          1
+        ],
+        "signature": "smooth 260–340ms shutter wipes, restrained pathLength highlight, damped detent switches"
+      },
+      "avoid": [
+        "pastel rounded SaaS cards",
+        "boxed 3D renders isolated from display type",
+        "uniform bloom washing out matte-vs-3D contrast",
+        "polite airy corporate typography"
+      ],
+      "stack_notes": "High-voltage collision between refractive/metallic/dithered 3D subjects and flat matte acid-chartreuse, cobalt, or jet-black vector planes with barcodes, corner crosshairs, and pixel-glitch slices.",
+      "blueprint_synced": true,
+      "ref_count": 8
     },
     {
       "id": "minimalism",
       "name": "Minimalism",
-      "aliases": ["minimal", "clean", "restrained", "ethereal", "airy", "serene"],
-      "mood": ["calm", "spacious", "exact", "uncluttered", "airy", "serene", "quiet"],
-      "best_for": ["portfolio", "luxury ecommerce", "note apps", "reader apps", "hardware", "wellness", "productivity"],
-      "starter_palette": { "bg": "#fafaf8", "surface": "#f2f1ed", "ink": "#181816", "muted": "#5f5d57", "accent": "#181816" },
-      "type_pairing": { "display": "Neutral grotesk or fine serif", "ui": "Inter / system sans", "meta": "Tabular sans" },
-      "surface": { "radius": "0–6px", "border": "whitespace first, rare 1px rules", "shadow": "none or whisper ambient" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "subtle opacity and 8px vertical settle; slow atmospheric dissolve for ethereal variants" },
-      "avoid": ["gratuitous card borders", "random pills", "decorative gradients", "crowded toolbars", "low-contrast faded buttons"],
-      "stack_notes": "Rely on generous padding and alignment before adding containers. For ethereal minimalism, keep primary CTAs crisp and high contrast."
+      "aliases": [
+        "minimal",
+        "clean",
+        "restrained",
+        "ethereal",
+        "airy",
+        "serene"
+      ],
+      "mood": [
+        "calm",
+        "spacious",
+        "exact",
+        "uncluttered",
+        "airy",
+        "serene",
+        "quiet"
+      ],
+      "best_for": [
+        "portfolio",
+        "luxury ecommerce",
+        "note apps",
+        "reader apps",
+        "hardware",
+        "wellness",
+        "productivity"
+      ],
+      "starter_palette": {
+        "bg": "#fafaf8",
+        "surface": "#f2f1ed",
+        "ink": "#181816",
+        "muted": "#5f5d57",
+        "accent": "#181816"
+      },
+      "type_pairing": {
+        "display": "Neutral grotesk or fine serif",
+        "ui": "Inter / system sans",
+        "meta": "Tabular sans"
+      },
+      "surface": {
+        "radius": "0–6px",
+        "border": "whitespace first, rare 1px rules",
+        "shadow": "none or whisper ambient"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "subtle opacity and 8px vertical settle; slow atmospheric dissolve for ethereal variants"
+      },
+      "avoid": [
+        "gratuitous card borders",
+        "random pills",
+        "decorative gradients",
+        "crowded toolbars",
+        "low-contrast faded buttons"
+      ],
+      "stack_notes": "Rely on generous padding and alignment before adding containers. For ethereal minimalism, keep primary CTAs crisp and high contrast.",
+      "blueprint_synced": true,
+      "ref_count": 7
     },
     {
       "id": "swiss-design",
       "name": "Swiss Design",
-      "aliases": ["swiss", "international-typographic", "grid", "muller-brockmann"],
-      "mood": ["disciplined", "objective", "crisp", "asymmetric-balanced", "mathematical"],
-      "best_for": ["saas", "documentation", "architecture", "audio gear", "design studios", "dashboards", "posters", "archives"],
-      "starter_palette": { "bg": "#f4f3ef", "surface": "#e8e6e0", "ink": "#111110", "muted": "#575550", "accent": "#d93b2b" },
-      "type_pairing": { "display": "Tight neo-grotesk (Inter/Helvetica/Geist)", "ui": "Same family, weight hierarchy", "meta": "Monospace tabular indices" },
-      "surface": { "radius": "0–2px", "border": "deliberate grid hairlines", "shadow": "flat" },
-      "motion": { "curve": [0.2, 0.9, 0.2, 1], "signature": "snap grid reveals, sliding tab underlines" },
-      "avoid": ["centered-everything templates", "soft drop shadows", "ornamental gradients", "arbitrary spacing offsets", "clipped specimen letters"],
-      "stack_notes": "Anchor every element to a strict 4/8px spacing unit and 12-column asymmetric desktop grid."
+      "aliases": [
+        "swiss",
+        "international-typographic",
+        "grid",
+        "muller-brockmann"
+      ],
+      "mood": [
+        "disciplined",
+        "objective",
+        "crisp",
+        "asymmetric-balanced",
+        "mathematical"
+      ],
+      "best_for": [
+        "saas",
+        "documentation",
+        "architecture",
+        "audio gear",
+        "design studios",
+        "dashboards",
+        "posters",
+        "archives"
+      ],
+      "starter_palette": {
+        "bg": "#f4f3ef",
+        "surface": "#e8e6e0",
+        "ink": "#111110",
+        "muted": "#575550",
+        "accent": "#d93b2b"
+      },
+      "type_pairing": {
+        "display": "Tight neo-grotesk (Inter/Helvetica/Geist)",
+        "ui": "Same family, weight hierarchy",
+        "meta": "Monospace tabular indices"
+      },
+      "surface": {
+        "radius": "0–2px",
+        "border": "deliberate grid hairlines",
+        "shadow": "flat"
+      },
+      "motion": {
+        "curve": [
+          0.2,
+          0.9,
+          0.2,
+          1
+        ],
+        "signature": "snap grid reveals, sliding tab underlines"
+      },
+      "avoid": [
+        "centered-everything templates",
+        "soft drop shadows",
+        "ornamental gradients",
+        "arbitrary spacing offsets",
+        "clipped specimen letters"
+      ],
+      "stack_notes": "Anchor every element to a strict 4/8px spacing unit and 12-column asymmetric desktop grid.",
+      "blueprint_synced": true,
+      "ref_count": 9
     },
     {
       "id": "luxury-typography",
       "name": "Luxury Typography",
-      "aliases": ["luxury", "atelier", "maison", "fashion", "heritage"],
-      "mood": ["refined", "editorial", "measured", "tactile", "prestige"],
-      "best_for": ["fashion", "jewelry", "fragrance", "hospitality", "fine objects", "galleries"],
-      "starter_palette": { "bg": "#f8f5ef", "surface": "#f1ece2", "ink": "#1c1a17", "muted": "#5d574f", "accent": "#722723" },
-      "type_pairing": { "display": "High-contrast serif (EB Garamond / Instrument Serif / Playfair)", "ui": "Clean grotesk at modest size", "meta": "Tracked uppercase sans/mono" },
-      "surface": { "radius": "0px", "border": "sparingly placed stone rules", "shadow": "soft warm-tinted only on elevated plates" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "slow masked text curtain, image scale settle, smooth drawer glide" },
-      "avoid": ["cheap neon glows", "loud rounded buttons", "tiny thin body text", "fake reviews or countdown timers"],
-      "stack_notes": "Protect italic overhangs when clipping headings (e.g. 0.16em padding); always use tabular numerals for prices."
+      "aliases": [
+        "luxury",
+        "atelier",
+        "maison",
+        "fashion",
+        "heritage"
+      ],
+      "mood": [
+        "refined",
+        "editorial",
+        "measured",
+        "tactile",
+        "prestige"
+      ],
+      "best_for": [
+        "fashion",
+        "jewelry",
+        "fragrance",
+        "hospitality",
+        "fine objects",
+        "galleries"
+      ],
+      "starter_palette": {
+        "bg": "#f8f5ef",
+        "surface": "#f1ece2",
+        "ink": "#1c1a17",
+        "muted": "#5d574f",
+        "accent": "#722723"
+      },
+      "type_pairing": {
+        "display": "High-contrast serif (EB Garamond / Instrument Serif / Playfair)",
+        "ui": "Clean grotesk at modest size",
+        "meta": "Tracked uppercase sans/mono"
+      },
+      "surface": {
+        "radius": "0px",
+        "border": "sparingly placed stone rules",
+        "shadow": "soft warm-tinted only on elevated plates"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "slow masked text curtain, image scale settle, smooth drawer glide"
+      },
+      "avoid": [
+        "cheap neon glows",
+        "loud rounded buttons",
+        "tiny thin body text",
+        "fake reviews or countdown timers"
+      ],
+      "stack_notes": "Protect italic overhangs when clipping headings (e.g. 0.16em padding); always use tabular numerals for prices.",
+      "blueprint_synced": true,
+      "ref_count": 8
     },
     {
       "id": "editorial-design",
       "name": "Editorial Design",
-      "aliases": ["magazine", "editorial", "longform", "publication", "journal"],
-      "mood": ["narrative", "structured", "cultured", "readable"],
-      "best_for": ["blogs", "journals", "case studies", "cultural institutions", "brand storytelling", "docs", "type-archive"],
-      "starter_palette": { "bg": "#f7f4ee", "surface": "#ece7dc", "ink": "#1a1917", "muted": "#59544c", "accent": "#7e2d24" },
-      "type_pairing": { "display": "Serif display + italic deck", "ui": "Readable sans captions", "meta": "Tracked figure labels" },
-      "surface": { "radius": "0–2px", "border": "figure baseline rules", "shadow": "none" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "scroll-linked reading bar, sticky TOC marker, gentle parallax" },
-      "avoid": ["unreadable wide line lengths (>75ch)", "competing popups", "boxed paragraph cards"],
-      "stack_notes": "Hang blockquote punctuation optically; keep reading measure 60–72ch."
+      "aliases": [
+        "magazine",
+        "editorial",
+        "longform",
+        "publication",
+        "journal"
+      ],
+      "mood": [
+        "narrative",
+        "structured",
+        "cultured",
+        "readable"
+      ],
+      "best_for": [
+        "blogs",
+        "journals",
+        "case studies",
+        "cultural institutions",
+        "brand storytelling",
+        "docs",
+        "type-archive"
+      ],
+      "starter_palette": {
+        "bg": "#f7f4ee",
+        "surface": "#ece7dc",
+        "ink": "#1a1917",
+        "muted": "#59544c",
+        "accent": "#7e2d24"
+      },
+      "type_pairing": {
+        "display": "Serif display + italic deck",
+        "ui": "Readable sans captions",
+        "meta": "Tracked figure labels"
+      },
+      "surface": {
+        "radius": "0–2px",
+        "border": "figure baseline rules",
+        "shadow": "none"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "scroll-linked reading bar, sticky TOC marker, gentle parallax"
+      },
+      "avoid": [
+        "unreadable wide line lengths (>75ch)",
+        "competing popups",
+        "boxed paragraph cards"
+      ],
+      "stack_notes": "Hang blockquote punctuation optically; keep reading measure 60–72ch.",
+      "blueprint_synced": true,
+      "ref_count": 10
     },
     {
       "id": "cyberpunk",
       "name": "Cyberpunk",
-      "aliases": ["cyber", "futuristic", "nocturnal-tech", "corpo", "synthwave", "retrowave", "outrun", "hud", "sci-fi"],
-      "mood": ["nocturnal", "sharp", "atmospheric", "technical", "retro-futurist", "electric"],
-      "best_for": ["gaming", "audio hardware", "sci-fi media", "cyber-fashion", "creative coding", "visualizers"],
-      "starter_palette": { "bg": "#08090c", "surface": "#111318", "ink": "#f0ece2", "muted": "#938f86", "accent": "#e0a94f" },
-      "type_pairing": { "display": "Architectural grotesk or wide geometric sans", "ui": "Crisp sans", "meta": "Slashed-zero mono" },
-      "surface": { "radius": "0px or 45° chamfered corners", "border": "1px hairline edges", "shadow": "deep dark contact shadow; surgical glow only on 1 focal state" },
-      "motion": { "curve": [0.19, 1, 0.22, 1], "signature": "signal trace draw, crisp shutter lock, schematic drafting sweep, optional horizon perspective scroll (synthwave)" },
-      "avoid": ["yellow+cyan+magenta RGB rainbow soup", "scattered glowing dots/diamonds", "fake hex gibberish strings", "low-contrast body text on busy canvases", "glow on every single element"],
-      "stack_notes": "Keep neon to ONE restrained accent derived from the product (max 1 secondary horizon tint for synthwave). Let calm typography carry 80% of the page."
+      "aliases": [
+        "cyber",
+        "futuristic",
+        "nocturnal-tech",
+        "corpo",
+        "synthwave",
+        "retrowave",
+        "outrun",
+        "hud",
+        "sci-fi"
+      ],
+      "mood": [
+        "nocturnal",
+        "sharp",
+        "atmospheric",
+        "technical",
+        "retro-futurist",
+        "electric"
+      ],
+      "best_for": [
+        "gaming",
+        "audio hardware",
+        "sci-fi media",
+        "cyber-fashion",
+        "creative coding",
+        "visualizers"
+      ],
+      "starter_palette": {
+        "bg": "#08090b",
+        "surface": "#141414",
+        "ink": "#f2f4f6",
+        "muted": "#8c9199",
+        "accent": "#c8ff00",
+        "alt_crimson": "#e01a22",
+        "alt_cyan": "#66b8ff"
+      },
+      "type_pairing": {
+        "display": "Architectural grotesk or wide geometric sans",
+        "ui": "Crisp sans",
+        "meta": "Slashed-zero mono"
+      },
+      "surface": {
+        "radius": "0px or 45° chamfered corners",
+        "border": "1px hairline edges",
+        "shadow": "deep dark contact shadow; surgical glow only on 1 focal state"
+      },
+      "motion": {
+        "curve": [
+          0.19,
+          1,
+          0.22,
+          1
+        ],
+        "signature": "signal trace draw, crisp shutter lock, schematic drafting sweep, optional horizon perspective scroll (synthwave)"
+      },
+      "avoid": [
+        "yellow+cyan+magenta RGB rainbow soup",
+        "scattered glowing dots/diamonds",
+        "fake hex gibberish strings",
+        "low-contrast body text on busy canvases",
+        "glow on every single element"
+      ],
+      "stack_notes": "45-degree chamfered panels, notched die-cut plates, biometric/radar HUDs, scanlines/Bayer dithering, and disciplined single-accent palettes (acid chartreuse, phosphor lime/cyan, crimson, or clinical light lab).",
+      "blueprint_synced": true,
+      "ref_count": 15
     },
     {
       "id": "dark-mode-ui",
       "name": "Dark Mode UI",
-      "aliases": ["dark", "obsidian", "developer", "devtool", "workbench"],
-      "mood": ["focused", "layered", "calm", "precise"],
-      "best_for": ["devtools", "audio DAW", "analytics", "dashboards", "pro creative tools", "saas", "launcher"],
-      "starter_palette": { "bg": "#0c0d0f", "surface": "#14161a", "ink": "#ecebe7", "muted": "#93969e", "accent": "#d8b46c" },
-      "type_pairing": { "display": "Clean geometric sans", "ui": "Inter / Geist", "meta": "Slashed-zero mono" },
-      "surface": { "radius": "6–10px", "border": "1px rgba(255,255,255,0.09)", "shadow": "deep layered low-spread" },
-      "motion": { "curve": [0.23, 1, 0.32, 1], "signature": "instant tactile press scale, crisp layoutId tab glides" },
-      "avoid": ["pure #000 everywhere with zero surface hierarchy", "harsh #fff pure text", "inverted light-theme palettes"],
-      "stack_notes": "Create elevation through surface lightness steps (#0c -> #14 -> #1c) instead of drop shadows."
+      "aliases": [
+        "dark",
+        "obsidian",
+        "developer",
+        "devtool",
+        "workbench"
+      ],
+      "mood": [
+        "focused",
+        "layered",
+        "calm",
+        "precise"
+      ],
+      "best_for": [
+        "devtools",
+        "audio DAW",
+        "analytics",
+        "dashboards",
+        "pro creative tools",
+        "saas",
+        "launcher"
+      ],
+      "starter_palette": {
+        "bg": "#000000",
+        "surface": "#121212",
+        "ink": "#ffffff",
+        "muted": "#8a8a8a",
+        "accent": "#ffffff",
+        "rule": "#2b2b2b"
+      },
+      "type_pairing": {
+        "display": "Clean geometric sans",
+        "ui": "Inter / Geist",
+        "meta": "Slashed-zero mono"
+      },
+      "surface": {
+        "radius": "0px sharp structural frames",
+        "border": "1px solid hairline borders in #262626–#ffffff",
+        "shadow": "none — pure luminance & inverted black/white state shifts"
+      },
+      "motion": {
+        "curve": [
+          0.23,
+          1,
+          0.32,
+          1
+        ],
+        "signature": "instant tactile press scale, crisp layoutId tab glides"
+      },
+      "avoid": [
+        "purple/blue/cyan SaaS glow buttons",
+        "soft 16–24px rounded glass cards",
+        "airy marketing paragraphs replacing tabular data",
+        "drop shadow elevation blur"
+      ],
+      "stack_notes": "Strictly achromatic 99–100% dark-to-light scale: bracketed controls ([ START ]), inverted active bars, monospace key-value tables, Bayer dither/point-cloud graphics, and tick-mark rulers.",
+      "blueprint_synced": true,
+      "ref_count": 7
     },
     {
       "id": "bento-grid",
       "name": "Bento Grid",
-      "aliases": ["bento", "widget-grid", "modular"],
-      "mood": ["organized", "instrument-like", "scannable", "tactile"],
-      "best_for": ["product overviews", "personal command centers", "hardware specs", "telemetry", "features"],
-      "starter_palette": { "bg": "#f4f4f2", "surface": "#ffffff", "ink": "#121212", "muted": "#5c5c58", "accent": "#ff4d1a" },
-      "type_pairing": { "display": "Clean grotesk", "ui": "Compact sans", "meta": "Tabular numerals" },
-      "surface": { "radius": "16–24px consistent", "border": "subtle 1px or alternating light/dark tiles", "shadow": "soft layered" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "linked tile state updates, brief staggered entrance" },
-      "avoid": ["equal-width 3-card rows mislabeled as bento", "unrelated filler tiles", "fake live metrics", "forcing square aspect ratios on mobile"],
-      "stack_notes": "Bento is a layout pattern, NOT a complete visual identity — pair with 1 aesthetic style and use true asymmetric multi-span tiles."
+      "aliases": [
+        "bento",
+        "widget-grid",
+        "modular"
+      ],
+      "mood": [
+        "organized",
+        "instrument-like",
+        "scannable",
+        "tactile"
+      ],
+      "best_for": [
+        "product overviews",
+        "personal command centers",
+        "hardware specs",
+        "telemetry",
+        "features"
+      ],
+      "starter_palette": {
+        "bg": "#e6e6e4",
+        "surface": "#ffffff",
+        "ink": "#141414",
+        "muted": "#636366",
+        "accent": "#ff6a1a",
+        "dark_bg": "#0a0a0a",
+        "indigo_bg": "#170e2e"
+      },
+      "type_pairing": {
+        "display": "Clean grotesk",
+        "ui": "Compact sans",
+        "meta": "Tabular numerals"
+      },
+      "surface": {
+        "radius": "16–24px consistent",
+        "border": "subtle 1px or alternating light/dark tiles",
+        "shadow": "soft layered"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "linked tile state updates, brief staggered entrance"
+      },
+      "avoid": [
+        "equal-width 3-card rows mislabeled as bento",
+        "unrelated filler tiles",
+        "fake live metrics",
+        "forcing square aspect ratios on mobile"
+      ],
+      "stack_notes": "Strict uniform 8–16px gutters, varied 1x1/2x1/1x2/2x2 spans, one focal job per tile, circular corner arrow affordances, and cohesive asset color threads across light, dark-indigo, or matte-retro industrial themes.",
+      "blueprint_synced": true,
+      "ref_count": 6
     },
     {
       "id": "brutalism",
       "name": "Brutalism",
-      "aliases": ["raw", "anti-polish", "brutalist"],
-      "mood": ["direct", "structural", "unvarnished", "stark"],
-      "best_for": ["experimental portfolios", "independent zines", "music labels", "art galleries", "architecture"],
-      "starter_palette": { "bg": "#ecebe4", "surface": "#e1dfd6", "ink": "#0f0f0f", "muted": "#4f4d47", "accent": "#0038ff" },
-      "type_pairing": { "display": "System grotesk or mono", "ui": "Mono / raw sans", "meta": "Mono" },
-      "surface": { "radius": "0px", "border": "exposed 1–2px rules", "shadow": "none" },
-      "motion": { "curve": [0.2, 0.9, 0.2, 1], "signature": "crisp direct state snaps" },
-      "avoid": ["breaking navigation clarity", "unreadable contrast", "fake brokenness or collapsed lazy-loaded layouts"],
-      "stack_notes": "Keep reading order and interactive controls unmistakable."
+      "aliases": [
+        "raw",
+        "anti-polish",
+        "brutalist"
+      ],
+      "mood": [
+        "direct",
+        "structural",
+        "unvarnished",
+        "stark"
+      ],
+      "best_for": [
+        "experimental portfolios",
+        "independent zines",
+        "music labels",
+        "art galleries",
+        "architecture"
+      ],
+      "starter_palette": {
+        "bg": "#ecebe4",
+        "surface": "#e1dfd6",
+        "ink": "#0f0f0f",
+        "muted": "#4f4d47",
+        "accent": "#0038ff"
+      },
+      "type_pairing": {
+        "display": "System grotesk or mono",
+        "ui": "Mono / raw sans",
+        "meta": "Mono"
+      },
+      "surface": {
+        "radius": "0px",
+        "border": "exposed 1–2px rules",
+        "shadow": "none"
+      },
+      "motion": {
+        "curve": [
+          0.2,
+          0.9,
+          0.2,
+          1
+        ],
+        "signature": "crisp direct state snaps"
+      },
+      "avoid": [
+        "breaking navigation clarity",
+        "unreadable contrast",
+        "fake brokenness or collapsed lazy-loaded layouts"
+      ],
+      "stack_notes": "Keep reading order and interactive controls unmistakable.",
+      "blueprint_synced": true,
+      "ref_count": 8
     },
     {
       "id": "neobrutalism",
       "name": "Neobrutalism",
-      "aliases": ["neo-brutal", "gumroad-style", "inked"],
-      "mood": ["punchy", "playful", "tactile", "graphic"],
-      "best_for": ["indie tools", "creator shops", "education", "playful SaaS"],
-      "starter_palette": { "bg": "#f7f2e7", "surface": "#ffffff", "ink": "#111111", "muted": "#4a4a4a", "accent": "#ffcf33" },
-      "type_pairing": { "display": "Heavy grotesk", "ui": "Medium sans", "meta": "Bold mono" },
-      "surface": { "radius": "6–10px consistent", "border": "2px solid #111", "shadow": "4px 4px 0 #111" },
-      "motion": { "curve": [0.23, 1, 0.32, 1], "signature": "button presses into its own offset shadow" },
-      "avoid": ["random sticker overload", "inconsistent border weights", "mismatching shadow directions"],
-      "stack_notes": "Use one exact border thickness and offset vector everywhere."
+      "aliases": [
+        "neo-brutal",
+        "gumroad-style",
+        "inked"
+      ],
+      "mood": [
+        "punchy",
+        "playful",
+        "tactile",
+        "graphic"
+      ],
+      "best_for": [
+        "indie tools",
+        "creator shops",
+        "education",
+        "playful SaaS"
+      ],
+      "starter_palette": {
+        "bg": "#f7f2e7",
+        "surface": "#ffffff",
+        "ink": "#111111",
+        "muted": "#4a4a4a",
+        "accent": "#ffcf33"
+      },
+      "type_pairing": {
+        "display": "Heavy grotesk",
+        "ui": "Medium sans",
+        "meta": "Bold mono"
+      },
+      "surface": {
+        "radius": "6–10px consistent",
+        "border": "2px solid #111",
+        "shadow": "4px 4px 0 #111"
+      },
+      "motion": {
+        "curve": [
+          0.23,
+          1,
+          0.32,
+          1
+        ],
+        "signature": "button presses into its own offset shadow"
+      },
+      "avoid": [
+        "random sticker overload",
+        "inconsistent border weights",
+        "mismatching shadow directions"
+      ],
+      "stack_notes": "Use one exact border thickness and offset vector everywhere.",
+      "blueprint_synced": true,
+      "ref_count": 6
     },
     {
       "id": "glassmorphism",
       "name": "Glassmorphism",
-      "aliases": ["frosted", "liquid-glass", "translucent", "spatial-glass", "visionos"],
-      "mood": ["light", "layered", "optical", "airy", "spatial"],
-      "best_for": ["overlays", "media players", "floating toolbars", "spatial apps", "modals", "drawers"],
-      "starter_palette": { "bg": "#111319", "surface": "rgba(255,255,255,0.08)", "ink": "#f4f5f7", "muted": "#adb2be", "accent": "#d4e0ff" },
-      "type_pairing": { "display": "Crisp sans", "ui": "Clean sans", "meta": "Tabular sans" },
-      "surface": { "radius": "12–18px", "border": "1px rgba(255,255,255,0.18)", "shadow": "soft optical depth" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "spring drawer settle, subtle refraction shift" },
-      "avoid": ["blurring busy photography under dense body text", "applying glass to every card", "no opaque fallback"],
-      "stack_notes": "Reserve translucent surfaces for floating chrome (nav, drawers, HUD), not dense reading blocks."
+      "aliases": [
+        "frosted",
+        "liquid-glass",
+        "translucent",
+        "spatial-glass",
+        "visionos"
+      ],
+      "mood": [
+        "light",
+        "layered",
+        "optical",
+        "airy",
+        "spatial"
+      ],
+      "best_for": [
+        "overlays",
+        "media players",
+        "floating toolbars",
+        "spatial apps",
+        "modals",
+        "drawers"
+      ],
+      "starter_palette": {
+        "bg": "#1b3b24",
+        "surface": "rgba(255,255,255,0.12)",
+        "ink": "#f8fafc",
+        "muted": "#cbd5e1",
+        "accent": "#e8f08a",
+        "light_bg": "#f7f7f5"
+      },
+      "type_pairing": {
+        "display": "Crisp sans",
+        "ui": "Clean sans",
+        "meta": "Tabular sans"
+      },
+      "surface": {
+        "radius": "12–18px",
+        "border": "1px rgba(255,255,255,0.18)",
+        "shadow": "soft optical depth"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "spring drawer settle, subtle refraction shift"
+      },
+      "avoid": [
+        "blurring busy photography under dense body text",
+        "applying glass to every card",
+        "no opaque fallback"
+      ],
+      "stack_notes": "Three modes: frosted OS widgets/bento dashboards (16–32px blur, 1px lit rim), optical prism/fluted ribbed crystal refraction with RGB dispersion on white, and editorial arch/pill blur overlays.",
+      "blueprint_synced": true,
+      "ref_count": 12
     },
     {
       "id": "neoclassical",
       "name": "Neoclassical",
-      "aliases": ["classical", "architectural-serif", "marble", "roman", "greek", "monumental"],
-      "mood": ["symmetrical", "timeless", "measured", "monumental", "architectural"],
-      "best_for": ["museums", "law/finance", "heritage brands", "hotels", "knowledge archives", "library"],
-      "starter_palette": { "bg": "#f5f1e8", "surface": "#ebe5d8", "ink": "#1f1d19", "muted": "#5c574d", "accent": "#8c6d46" },
-      "type_pairing": { "display": "Classical Roman serif", "ui": "Clean sans", "meta": "Small caps / tracked serif / mono coordinates" },
-      "surface": { "radius": "0px", "border": "fine double rules or classical curved corner filigree", "shadow": "minimal" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "calm dignified fade and hairline draw" },
-      "avoid": ["heavy clipart ornament", "tiny gilded text with low contrast"],
-      "stack_notes": "Symmetry and vertical rhythm do the heavy lifting. When combining with dark PBR 3D marble, use weighted roughness and calibrated HDRI rotation."
+      "aliases": [
+        "classical",
+        "architectural-serif",
+        "marble",
+        "roman",
+        "greek",
+        "monumental"
+      ],
+      "mood": [
+        "symmetrical",
+        "timeless",
+        "measured",
+        "monumental",
+        "architectural"
+      ],
+      "best_for": [
+        "museums",
+        "law/finance",
+        "heritage brands",
+        "hotels",
+        "knowledge archives",
+        "library"
+      ],
+      "starter_palette": {
+        "bg": "#2f3c32",
+        "surface": "#eae5dc",
+        "ink": "#141414",
+        "muted": "#6e6b62",
+        "accent": "#a8382b",
+        "obsidian_bg": "#161c20",
+        "gold_rule": "#d5c675"
+      },
+      "type_pairing": {
+        "display": "Classical Roman serif",
+        "ui": "Clean sans",
+        "meta": "Small caps / tracked serif / mono coordinates"
+      },
+      "surface": {
+        "radius": "0px",
+        "border": "fine double rules or classical curved corner filigree",
+        "shadow": "minimal"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "calm dignified fade and hairline draw"
+      },
+      "avoid": [
+        "heavy clipart ornament",
+        "tiny gilded text with low contrast"
+      ],
+      "stack_notes": "Neo-classical editorial collage: arch/oval-masked paintings or marble busts layered across ultra-condensed Didone serifs, drafting crosshairs, orbital arcs, calibration swatch strips, and perimeter micro-copy.",
+      "blueprint_synced": true,
+      "ref_count": 7
     },
     {
       "id": "wabi-sabi",
       "name": "Wabi-sabi",
-      "aliases": ["organic", "quiet-craft", "japanese-minimal", "bohemian", "artisanal", "earthy"],
-      "mood": ["calm", "earthy", "honest", "tactile", "handcrafted", "warm"],
-      "best_for": ["ceramics", "tea/coffee", "architecture", "wellness", "craft goods", "boutiques", "travel"],
-      "starter_palette": { "bg": "#f3efe6", "surface": "#e8e2d5", "ink": "#2a2621", "muted": "#665f55", "accent": "#7a5c44" },
-      "type_pairing": { "display": "Organic serif", "ui": "Warm neutral sans", "meta": "Quiet mono" },
-      "surface": { "radius": "0–4px", "border": "rare soft hairline", "shadow": "none or soft warm" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "unhurried dissolve and gentle drift" },
-      "avoid": ["sloppy alignment disguised as imperfection", "artificial clutter", "harsh white inset photo borders"],
-      "stack_notes": "Pair natural texture photography with generous breathing room and seamless edge-tone photo matting."
+      "aliases": [
+        "organic",
+        "quiet-craft",
+        "japanese-minimal",
+        "bohemian",
+        "artisanal",
+        "earthy"
+      ],
+      "mood": [
+        "calm",
+        "earthy",
+        "honest",
+        "tactile",
+        "handcrafted",
+        "warm"
+      ],
+      "best_for": [
+        "ceramics",
+        "tea/coffee",
+        "architecture",
+        "wellness",
+        "craft goods",
+        "boutiques",
+        "travel"
+      ],
+      "starter_palette": {
+        "bg": "#eae4d7",
+        "surface": "#d2d4d3",
+        "ink": "#161615",
+        "muted": "#6e6960",
+        "accent": "#8e1f1b",
+        "kintsugi_gold": "#b99a48"
+      },
+      "type_pairing": {
+        "display": "Organic serif",
+        "ui": "Warm neutral sans",
+        "meta": "Quiet mono"
+      },
+      "surface": {
+        "radius": "0–4px",
+        "border": "rare soft hairline",
+        "shadow": "none or soft warm"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "unhurried dissolve and gentle drift"
+      },
+      "avoid": [
+        "sloppy alignment disguised as imperfection",
+        "artificial clutter",
+        "harsh white inset photo borders"
+      ],
+      "stack_notes": "Generous ma whitespace, fibrous washi/ash-plaster texture, kintsugi seams or torn edges, vertical CJK pairing, vermilion hanko stamp accents, and raw unframed material cutouts.",
+      "blueprint_synced": true,
+      "ref_count": 7
     },
     {
       "id": "conceptual-sketch",
       "name": "Conceptual Sketch",
-      "aliases": ["blueprint", "technical-draft", "wireframe", "hand-drawn", "sketchbook"],
-      "mood": ["exploratory", "annotated", "intelligent", "crafted"],
-      "best_for": ["industrial design", "architecture", "engineering tools", "prototypes", "whiteboards", "diagrams"],
-      "starter_palette": { "bg": "#f6f3eb", "surface": "#ede9de", "ink": "#1b1c1f", "muted": "#585b63", "accent": "#2d4c8c" },
-      "type_pairing": { "display": "Technical grotesk or serif", "ui": "Clean sans", "meta": "Drafting mono" },
-      "surface": { "radius": "0px", "border": "dashed construction guides or double-stroked ink", "shadow": "none" },
-      "motion": { "curve": [0.19, 1, 0.22, 1], "signature": "SVG stroke drawing annotations" },
-      "avoid": ["confusing decorative sketches with real buttons", "overlapping messy popovers"],
-      "stack_notes": "Separate illustration layers clearly from real interactive hit targets."
+      "aliases": [
+        "blueprint",
+        "technical-draft",
+        "wireframe",
+        "hand-drawn",
+        "sketchbook"
+      ],
+      "mood": [
+        "exploratory",
+        "annotated",
+        "intelligent",
+        "crafted"
+      ],
+      "best_for": [
+        "industrial design",
+        "architecture",
+        "engineering tools",
+        "prototypes",
+        "whiteboards",
+        "diagrams"
+      ],
+      "starter_palette": {
+        "bg": "#f6f3eb",
+        "surface": "#ede9de",
+        "ink": "#1b1c1f",
+        "muted": "#585b63",
+        "accent": "#2d4c8c"
+      },
+      "type_pairing": {
+        "display": "Technical grotesk or serif",
+        "ui": "Clean sans",
+        "meta": "Drafting mono"
+      },
+      "surface": {
+        "radius": "0px",
+        "border": "dashed construction guides or double-stroked ink",
+        "shadow": "none"
+      },
+      "motion": {
+        "curve": [
+          0.19,
+          1,
+          0.22,
+          1
+        ],
+        "signature": "SVG stroke drawing annotations"
+      },
+      "avoid": [
+        "confusing decorative sketches with real buttons",
+        "overlapping messy popovers"
+      ],
+      "stack_notes": "Separate illustration layers clearly from real interactive hit targets.",
+      "blueprint_synced": true,
+      "ref_count": 7
     },
     {
       "id": "claymorphism",
       "name": "Claymorphism",
-      "aliases": ["clay", "puffy-3d", "soft-3d", "tactile-3d"],
-      "mood": ["friendly", "tactile", "playful", "dimensional", "matte"],
-      "best_for": ["kids/learning", "consumer apps", "onboarding", "feature icons"],
-      "starter_palette": { "bg": "#f3eff7", "surface": "#ffffff", "ink": "#23202a", "muted": "#5e5968", "accent": "#5b6cf9" },
-      "type_pairing": { "display": "Soft geometric sans", "ui": "Medium sans", "meta": "Tabular sans" },
-      "surface": { "radius": "20–28px", "border": "subtle inner highlight", "shadow": "soft dual inner+outer" },
-      "motion": { "curve": [0.23, 1, 0.32, 1], "signature": "gentle squash and spring settle" },
-      "avoid": ["making every panel equally puffy", "cheesy 2021 generator gradients"],
-      "stack_notes": "Reserve clay volume for hero icons or primary cards/CTAs."
+      "aliases": [
+        "clay",
+        "puffy-3d",
+        "soft-3d",
+        "tactile-3d"
+      ],
+      "mood": [
+        "friendly",
+        "tactile",
+        "playful",
+        "dimensional",
+        "matte"
+      ],
+      "best_for": [
+        "kids/learning",
+        "consumer apps",
+        "onboarding",
+        "feature icons"
+      ],
+      "starter_palette": {
+        "bg": "#efeae2",
+        "surface": "#e6e6e6",
+        "ink": "#23202a",
+        "muted": "#65606e",
+        "accent": "#9aa2ff",
+        "sage": "#7a9c8e",
+        "terracotta": "#dba278"
+      },
+      "type_pairing": {
+        "display": "Soft geometric sans",
+        "ui": "Medium sans",
+        "meta": "Tabular sans"
+      },
+      "surface": {
+        "radius": "20–28px",
+        "border": "subtle inner highlight",
+        "shadow": "soft dual inner+outer"
+      },
+      "motion": {
+        "curve": [
+          0.23,
+          1,
+          0.32,
+          1
+        ],
+        "signature": "gentle squash and spring settle"
+      },
+      "avoid": [
+        "making every panel equally puffy",
+        "cheesy 2021 generator gradients"
+      ],
+      "stack_notes": "Paired raised/recessed soft matte controls with lavender active halos, handmade polymer-clay icons with subtle grain/thumbprints, or saturated puffy editorial posters against flat grids.",
+      "blueprint_synced": true,
+      "ref_count": 10
     },
     {
       "id": "retro-terminal",
       "name": "Retro Terminal",
-      "aliases": ["terminal", "crt", "ascii", "cli", "tui", "pixel-art", "retro-8bit", "pixel", "cybercore", "terminal-art", "glitch"],
-      "mood": ["crisp", "nostalgic", "discrete", "synthetic", "sharp", "hacker"],
-      "best_for": ["indie games", "retro tools", "cli", "tui", "creative toys", "synth audio", "hacker zines"],
-      "starter_palette": { "bg": "#0e1013", "surface": "#15181c", "ink": "#e8eae6", "muted": "#8e9390", "accent": "#7cff6b" },
-      "type_pairing": { "display": "Crisp bitmap/pixel or condensed grotesk", "ui": "Mono", "meta": "Slashed-zero mono" },
-      "surface": { "radius": "0px", "border": "1px high contrast or integer pixel steps", "shadow": "hard pixel offset or subtle phosphor vignette" },
-      "motion": { "curve": [0, 0, 1, 1], "signature": "stepped discrete frame animations or brief <240ms non-blocking glitch settles" },
-      "avoid": ["blurry anti-aliasing", "fractional pixel scaling", "distorting prices, forms, or reading text"],
-      "stack_notes": "Enforce image-rendering: pixelated for sprites; keep glitches strictly decorative and short."
+      "aliases": [
+        "terminal",
+        "crt",
+        "ascii",
+        "cli",
+        "tui",
+        "pixel-art",
+        "retro-8bit",
+        "pixel",
+        "cybercore",
+        "terminal-art",
+        "glitch"
+      ],
+      "mood": [
+        "crisp",
+        "nostalgic",
+        "discrete",
+        "synthetic",
+        "sharp",
+        "hacker"
+      ],
+      "best_for": [
+        "indie games",
+        "retro tools",
+        "cli",
+        "tui",
+        "creative toys",
+        "synth audio",
+        "hacker zines"
+      ],
+      "starter_palette": {
+        "bg": "#000000",
+        "surface": "#151716",
+        "ink": "#eaeaea",
+        "muted": "#7a807e",
+        "accent": "#ffb31a",
+        "cobalt_osd": "#0a08a8",
+        "win_gray": "#c0c0c0"
+      },
+      "type_pairing": {
+        "display": "Crisp bitmap/pixel or condensed grotesk",
+        "ui": "Mono",
+        "meta": "Slashed-zero mono"
+      },
+      "surface": {
+        "radius": "0px",
+        "border": "1px high contrast or integer pixel steps",
+        "shadow": "hard pixel offset or subtle phosphor vignette"
+      },
+      "motion": {
+        "curve": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signature": "stepped discrete frame animations or brief <240ms non-blocking glitch settles"
+      },
+      "avoid": [
+        "blurry anti-aliasing",
+        "fractional pixel scaling",
+        "distorting prices, forms, or reading text"
+      ],
+      "stack_notes": "Closed era-authentic palettes: pure monochrome CLI, warm amber phosphor browser, cobalt VCR OSD, matte charcoal spacecraft telemetry with dusty-salmon meters, ANSI BBS, or classic 1px bevelled gray dialogs.",
+      "blueprint_synced": true,
+      "ref_count": 9
     },
     {
       "id": "y2k-aesthetic",
       "name": "Y2K Aesthetic",
-      "aliases": ["y2k", "chrome-90s", "retro-os", "system7", "iridescent"],
-      "mood": ["glossy", "metallic", "futurist-nostalgic", "playful"],
-      "best_for": ["streetwear", "music", "youth culture", "creative portfolios"],
-      "starter_palette": { "bg": "#dfe3e8", "surface": "#eef0f4", "ink": "#14161c", "muted": "#525866", "accent": "#2d5bff" },
-      "type_pairing": { "display": "Extended/chrome grotesk", "ui": "Crisp sans", "meta": "Mono" },
-      "surface": { "radius": "10–18px or classic 1px beveled OS window", "border": "1px metallic specular or bevel", "shadow": "crisp cool sheen" },
-      "motion": { "curve": [0.19, 1, 0.22, 1], "signature": "brisk kinetic glide and ticker loops" },
-      "avoid": ["unreadable chrome text on chrome ground", "empty logo-only splash voids"],
-      "stack_notes": "Pair glossy highlights with generous flat breathing room and full usable navigation."
+      "aliases": [
+        "y2k",
+        "chrome-90s",
+        "retro-os",
+        "system7",
+        "iridescent"
+      ],
+      "mood": [
+        "glossy",
+        "metallic",
+        "futurist-nostalgic",
+        "playful"
+      ],
+      "best_for": [
+        "streetwear",
+        "music",
+        "youth culture",
+        "creative portfolios"
+      ],
+      "starter_palette": {
+        "bg": "#1e3a7a",
+        "surface": "#e3f2ff",
+        "ink": "#090a0d",
+        "muted": "#4c566a",
+        "accent": "#a58bff",
+        "kraft_bg": "#d4c7b3",
+        "denim_bg": "#5d82b5"
+      },
+      "type_pairing": {
+        "display": "Extended/chrome grotesk",
+        "ui": "Crisp sans",
+        "meta": "Mono"
+      },
+      "surface": {
+        "radius": "10–18px or classic 1px beveled OS window",
+        "border": "1px metallic specular or bevel",
+        "shadow": "crisp cool sheen"
+      },
+      "motion": {
+        "curve": [
+          0.19,
+          1,
+          0.22,
+          1
+        ],
+        "signature": "brisk kinetic glide and ticker loops"
+      },
+      "avoid": [
+        "unreadable chrome text on chrome ground",
+        "empty logo-only splash voids"
+      ],
+      "stack_notes": "Liquid mercury 3D chrome typography, rainbow CD diffraction, mini translucent OS windows with elbow callouts, and turn-of-millennium print-zine cutouts with barcodes and starbursts.",
+      "blueprint_synced": true,
+      "ref_count": 7
     },
     {
       "id": "gothic",
       "name": "Gothic",
-      "aliases": ["dark-luxury", "monastic", "victorian", "engraved", "heritage-print", "manuscript", "dark-academia"],
-      "mood": ["dramatic", "moody", "sculptural", "ornate", "literary", "aged"],
-      "best_for": ["avant-garde fashion", "perfume", "vinyl labels", "apothecary", "bookshops", "spirits", "archives"],
-      "starter_palette": { "bg": "#0b0a0c", "surface": "#141216", "ink": "#ece6de", "muted": "#9c938a", "accent": "#9e2f3a" },
-      "type_pairing": { "display": "Sharp editorial or old-style serif", "ui": "Restrained sans or legible serif", "meta": "Tracked mono / small caps" },
-      "surface": { "radius": "0px", "border": "sharp vertical rules or engraved double borders", "shadow": "dramatic dark warm" },
-      "motion": { "curve": [0.22, 1, 0.36, 1], "signature": "slow vertical veil reveal and book-page calm fades" },
-      "avoid": ["black-on-black unreadable body text", "ornate fonts at <14px"],
-      "stack_notes": "Keep text contrast >= 7:1 on primary copy and confine ornament to major frame corners/dividers."
+      "aliases": [
+        "dark-luxury",
+        "monastic",
+        "victorian",
+        "engraved",
+        "heritage-print",
+        "manuscript",
+        "dark-academia"
+      ],
+      "mood": [
+        "dramatic",
+        "moody",
+        "sculptural",
+        "ornate",
+        "literary",
+        "aged"
+      ],
+      "best_for": [
+        "avant-garde fashion",
+        "perfume",
+        "vinyl labels",
+        "apothecary",
+        "bookshops",
+        "spirits",
+        "archives"
+      ],
+      "starter_palette": {
+        "bg": "#000000",
+        "surface": "#141118",
+        "ink": "#e8e6e1",
+        "muted": "#9a959c",
+        "accent": "#b41d25",
+        "bone_bg": "#dcdad4",
+        "alt_violet": "#9c73f2"
+      },
+      "type_pairing": {
+        "display": "Sharp editorial or old-style serif",
+        "ui": "Restrained sans or legible serif",
+        "meta": "Tracked mono / small caps"
+      },
+      "surface": {
+        "radius": "0px",
+        "border": "sharp vertical rules or engraved double borders",
+        "shadow": "dramatic dark warm"
+      },
+      "motion": {
+        "curve": [
+          0.22,
+          1,
+          0.36,
+          1
+        ],
+        "signature": "slow vertical veil reveal and book-page calm fades"
+      },
+      "avoid": [
+        "black-on-black unreadable body text",
+        "ornate fonts at <14px"
+      ],
+      "stack_notes": "Covers cyber-gothic 1px wireframe terminals with bracketed timestamps, crimson/bone editorial posters with dagger crosses and barcodes, and duotone stippled blackletter zines.",
+      "blueprint_synced": true,
+      "ref_count": 7
     },
     {
       "id": "mixed-media",
       "name": "Mixed Media",
-      "aliases": ["collage-editorial", "maximalism", "expressive", "bold-editorial", "scrapbook", "collage", "zine"],
-      "mood": ["art-directed", "dynamic", "tactile", "energetic", "layered", "curated", "analog"],
-      "best_for": ["creative agencies", "brand campaigns", "music festivals", "streetwear", "art collectives", "photographers", "journals"],
-      "starter_palette": { "bg": "#f5f1e8", "surface": "#eae4d7", "ink": "#181715", "muted": "#59544c", "accent": "#c8462c" },
-      "type_pairing": { "display": "Paired expressive serif + bold grotesk", "ui": "Clean sans", "meta": "Typewriter mono" },
-      "surface": { "radius": "0px", "border": "clear layer/paper rules", "shadow": "subtle elevation" },
-      "motion": { "curve": [0.19, 1, 0.22, 1], "signature": "coordinated layer parallax, subtle plate tilt, choreographed poster wipes" },
-      "avoid": ["no dominant medium", "uncontrolled clutter blocking text", "tiny unreadable labels"],
-      "stack_notes": "Declare 1 dominant medium, max 2 supporting textures, and limit rotated plates to 1–2 accents."
+      "aliases": [
+        "collage-editorial",
+        "maximalism",
+        "expressive",
+        "bold-editorial",
+        "scrapbook",
+        "collage",
+        "zine"
+      ],
+      "mood": [
+        "art-directed",
+        "dynamic",
+        "tactile",
+        "energetic",
+        "layered",
+        "curated",
+        "analog"
+      ],
+      "best_for": [
+        "creative agencies",
+        "brand campaigns",
+        "music festivals",
+        "streetwear",
+        "art collectives",
+        "photographers",
+        "journals"
+      ],
+      "starter_palette": {
+        "bg": "#f5f1e8",
+        "surface": "#eae4d7",
+        "ink": "#181715",
+        "muted": "#59544c",
+        "accent": "#c8462c"
+      },
+      "type_pairing": {
+        "display": "Paired expressive serif + bold grotesk",
+        "ui": "Clean sans",
+        "meta": "Typewriter mono"
+      },
+      "surface": {
+        "radius": "0px",
+        "border": "clear layer/paper rules",
+        "shadow": "subtle elevation"
+      },
+      "motion": {
+        "curve": [
+          0.19,
+          1,
+          0.22,
+          1
+        ],
+        "signature": "coordinated layer parallax, subtle plate tilt, choreographed poster wipes"
+      },
+      "avoid": [
+        "no dominant medium",
+        "uncontrolled clutter blocking text",
+        "tiny unreadable labels"
+      ],
+      "stack_notes": "Declare 1 dominant medium, max 2 supporting textures, and limit rotated plates to 1–2 accents.",
+      "blueprint_synced": true,
+      "ref_count": 6
     },
     {
       "id": "kinetic-webgl-avant-garde",
       "name": "Kinetic WebGL Avant-Garde",
-      "aliases": ["uzu", "avant-garde", "kinetic-webgl", "liquid-chrome-scroll", "experimental-studio", "webgl-editorial"],
-      "mood": ["sculptural", "kinetic", "spatial", "gallery", "experimental", "avant-garde"],
-      "best_for": ["creative studios", "flagship launches", "portfolios", "webgl showcases", "interactive art", "exhibitions"],
-      "starter_palette": { "bg": "#ffffff", "surface": "#f5f5f5", "ink": "#0a0a0a", "muted": "#6e6e6e", "accent": "#e8007f", "void_bg": "#02060a" },
-      "type_pairing": { "display": "Whisper-thin editorial serif + monumental tight sans watermarks", "ui": "Compact technical sans", "meta": "Corner badge uppercase + staggered index dates" },
-      "surface": { "radius": "0px sharp structural chrome", "border": "1px hairline column curtains & whisper wireframe placeholders", "shadow": "none on flat gallery planes; PBR softbox reflections inside 3D chrome" },
-      "motion": { "curve": [0.19, 1, 0.22, 1], "signature": "continuous scroll-linked WebGL ribbon vortex, tilted 3D thumbnail ring orbit, expanding refractive sphere portal wipe" },
-      "avoid": ["traditional SaaS boxed cards", "crowded horizontal top navbars", "generic purple/cyan neon halos", "uniform muddy background instead of abrupt polarity chapters"],
-      "stack_notes": "Keep persistent chrome strictly to 2 compact corner badges. Transition between pure white gallery void, monochrome terrain, acid-accent climax, and deep abyssal void."
+      "aliases": [
+        "uzu",
+        "avant-garde",
+        "kinetic-webgl",
+        "liquid-chrome-scroll",
+        "experimental-studio",
+        "webgl-editorial"
+      ],
+      "mood": [
+        "sculptural",
+        "kinetic",
+        "spatial",
+        "gallery",
+        "experimental",
+        "avant-garde"
+      ],
+      "best_for": [
+        "creative studios",
+        "flagship launches",
+        "portfolios",
+        "webgl showcases",
+        "interactive art",
+        "exhibitions"
+      ],
+      "starter_palette": {
+        "bg": "#ffffff",
+        "surface": "#f5f5f5",
+        "ink": "#0a0a0a",
+        "muted": "#6e6e6e",
+        "accent": "#e8007f",
+        "void_bg": "#02060a"
+      },
+      "type_pairing": {
+        "display": "Whisper-thin editorial serif + monumental tight sans watermarks",
+        "ui": "Compact technical sans",
+        "meta": "Corner badge uppercase + staggered index dates"
+      },
+      "surface": {
+        "radius": "0px sharp structural chrome",
+        "border": "1px hairline column curtains & whisper wireframe placeholders",
+        "shadow": "none on flat gallery planes; PBR softbox reflections inside 3D chrome"
+      },
+      "motion": {
+        "curve": [
+          0.19,
+          1,
+          0.22,
+          1
+        ],
+        "signature": "continuous scroll-linked WebGL ribbon vortex, tilted 3D thumbnail ring orbit, expanding refractive sphere portal wipe"
+      },
+      "avoid": [
+        "traditional SaaS boxed cards",
+        "crowded horizontal top navbars",
+        "generic purple/cyan neon halos",
+        "uniform muddy background instead of abrupt polarity chapters"
+      ],
+      "stack_notes": "Keep persistent chrome strictly to 2 compact corner badges. Transition between pure white gallery void, monochrome terrain, acid-accent climax, and deep abyssal void.",
+      "blueprint_synced": true,
+      "ref_count": 7
     }
   ],
-  "retired_v3_notes": "Consolidated 31 -> 20 core styles then added kinetic-webgl-avant-garde from curated WebGL references (21 core styles total in v4.0.0). Legacy IDs (neomorphism, ethereal, synthwave, pixel-art, cybercore, victorian, bohemian, maximalism, scrapbook) resolve automatically via aliases."
+  "retired_v3_notes": "Consolidated 31 -> 20 core styles then added kinetic-webgl-avant-garde from curated WebGL references (21 core styles total in v4.0.0). Legacy IDs (neomorphism, ethereal, synthwave, pixel-art, cybercore, victorian, bohemian, maximalism, scrapbook) resolve automatically via aliases.",
+  "synced_with_blueprints": true
 }

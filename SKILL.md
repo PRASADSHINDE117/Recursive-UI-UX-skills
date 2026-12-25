@@ -29,14 +29,15 @@ description: Token-efficient, zero-image UI/UX & 3D design engineering system. U
    - **Windows `MinAnimate=0`:** Never blanket-kill UX with `animation-duration: 0.01ms !important` or freeze hover lifts under `prefers-reduced-motion: reduce`; calm loops/parallax instead.
    - **Touchscreen Laptops:** Gate custom cursors/tilts with `@media (any-pointer: fine)` and ignore only `e.pointerType === "touch"`.
    - **SSR + Motion Hydration:** Never branch initial SSR inline `style` on `typeof window`, `Math.random()`, or client-divergent `useReducedMotion()`.
-   - **3D / PBR / Lighting:** Weighted roughness `clamp(R_base + 0.20*D + 0.10*G - 0.10*O, 0, 1)`; Three.js r188+ clearcoat lives inside `#include <lights_physical_fragment>` (not `clearcoat_roughnessmap_fragment`); rotate HDRI window azimuth + verify with a Chrome Test Sphere; use `RectAreaLight` for emissive walls; keep practical `PointLight` shadowless; high bloom threshold (`≥1.4–1.8`); `MirroredRepeatWrapping` on non-seamless textures.
+   - **3D / PBR / Lighting:** Weighted roughness `clamp(R_base + 0.20*D + 0.10*G - 0.10*O, 0, 1)`; Three.js r188+ clearcoat lives inside `#include <lights_physical_fragment>` (not `clearcoat_roughnessmap_fragment`); rotate HDRI window azimuth + verify with a Chrome Test Sphere; use `RectAreaLight` for emissive walls; keep practical `PointLight` shadowless; high bloom threshold (`≥1.4–1.8`); `MirroredRepeatWrapping` on non-repeating textures.
    - **Iterative Tuning:** For complex 3D/visual apps, offer a collapsible **Dev Studio Panel** (live lights/HDRI/roughness + Viewport Mode + JSON export) and **UI Eyedropper** picker exporting exact DOM/style change prompts.
 6. **Hard Anti-Slop Gates:** Zero decorative status dots (`•` in kickers/Cart/brand), zero gratuitous `01/02/03` labels on unordered cards, zero nested wireframe border soup (max depth 1), zero RGB neon soup, zero `:hover` box outlines (keep `:focus-visible`), zero blanket `overflow-x: hidden`, zero offscreen drawer shadow leaks, zero `<150ms` hover snaps.
-7. **Static Audit + Honest Visual Proof:**
+7. **Static Audit + Live Visual Verification:**
    ```bash
    python ui-craft/tools/ui_catalog.py check-slop <src_dir>
+   python ui-craft/tools/ui_catalog.py audit-live <url_or_html> --out-dir audit_shots
    ```
-   Verify desktop (`1440×900`), mobile (`390×844`), mid-morph (~180ms after click), and **1:1 zoomed PIL crops** of seams, trims, type edges, and shadow contacts. Report real issues honestly — never skip defects.
+   `audit-live` captures desktop (`1440×900`), mobile (`390×844`), 1:1 PIL crops (`crop_header`, `crop_hero`, `crop_mobile_fold`), console/WebGL errors, overflow, focus ring visibility, and frame timing (`rAF`). Check mid-morph frames (~180ms after click) for menus/drawers.
 
 ## 2. File Map
 

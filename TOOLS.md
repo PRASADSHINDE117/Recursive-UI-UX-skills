@@ -10,7 +10,7 @@ python ui-craft/tools/ui_catalog.py rag "<query>" --budget-tokens 1200 --top-k 8
 
 - Runs **Okapi BM25** with field boosting (`id`/`aliases`/`title` 3×, `meta`/`tags`/`mood` 2×, body 1×), lightweight stemming, and domain synonym expansion.
 - Indexes all **21 styles/blueprints** (+ 1 caution anti-pattern archetype, encoded from 169 reference images), **58 UX principles**, **40 interactions + 14 recipes**, **13 3D/PBR/dev-tooling patterns**, **23 libraries**, and **layout/motion rules**.
-- Hard-caps output within `--budget-tokens` (`ceil(chars/4)` estimate printed at bottom).
+- Hard-caps output within `--budget-tokens` (uses `tiktoken` `cl100k_base` when installed, else deterministic BPE-aligned regex subword counting; prints exact method & count).
 
 ## 2. Design Brief, Lookup, Tokens & Palette
 
@@ -36,17 +36,16 @@ Images live strictly **outside** the repo (e.g. `ui-craft-ref-inbox/<style_id>/`
 python ui-craft/tools/ref_encoder.py --inbox "ui-craft-ref-inbox" --out "ui-craft/references/style_blueprints.json"
 ```
 
-## 4. Static Audit (`check-slop`)
+## 4. Static & Live Visual Audits (`check-slop` + `audit-live`)
 
 ```bash
 python ui-craft/tools/ui_catalog.py check-slop <src_dir>
+python ui-craft/tools/ui_catalog.py audit-live <url_or_html> --out-dir audit_shots
 ```
 
-Covers classic anti-slop/accessibility checks (`outline-none-without-visible`, `decorative-status-dot`, `gratuitous-numbered-features`, `excessive-border-density`, `global-reduced-motion-kill`, `offscreen-drawer-shadow-leak`) plus v4 traps (`threejs-dead-clearcoat-chunk`, `threejs-pointlight-shadow-stall`, `reduced-motion-hover-kill`, `pointer-fine-laptop-trap`, `ssr-window-hydration-risk`, `use-reduced-motion-hydration-trap`, `unanchored-instant-modal`).
+`check-slop` catches known static pattern defects (accessibility focus traps, decorative status dots, border soup, dead Three.js r188 clearcoat chunks, `PointLight.castShadow` stalls, `prefers-reduced-motion` hover kills, `(pointer: fine)` laptop traps, SSR `typeof window` inline styles, instant modal swaps). `audit-live` covers runtime & visual checks in headless Chromium + Pillow: desktop (`1440×900`) and mobile (`390×844`) overflow, reduced-motion overflow, console/page/WebGL errors, broken images, keyboard `:focus-visible` detection, `requestAnimationFrame` timing, and 1:1 zoomed crops.
 
-*Honest limit:* Static regex catches known syntax/pattern bugs — it cannot judge visual hierarchy, lighting mood, UV seam perception, or animation feel. Always pair with live 1:1 visual crop inspection.
-
-## 5. Honest Benchmarks
+## 5. Benchmarks
 
 ```bash
 python ui-craft/tools/benchmark_v4.py

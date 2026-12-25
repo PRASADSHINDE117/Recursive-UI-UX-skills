@@ -495,6 +495,12 @@ def cmd_check_slop(args: argparse.Namespace) -> int:
     return 0 if report["summary"]["error"] == 0 else 2
 
 
+def cmd_audit_live(args: argparse.Namespace) -> int:
+    script = TOOLS_DIR / "visual_audit.py"
+    cmd = [sys.executable, str(script), args.target, "--out-dir", args.out_dir, "--scroll", str(args.scroll), "--wait-ms", str(args.wait_ms)]
+    return subprocess.run(cmd).returncode
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="ui-craft v4.0.0 BM25 RAG & anti-slop CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -543,6 +549,13 @@ def main() -> int:
     p_slop = sub.add_parser("check-slop", help="Audit source files for AI-slop, accessibility & v4 3D/motion/SSR traps")
     p_slop.add_argument("path")
     p_slop.set_defaults(func=cmd_check_slop)
+
+    p_live = sub.add_parser("audit-live", help="Run live Playwright + PIL 1:1 crop visual & runtime audit")
+    p_live.add_argument("target", help="URL or local .html path")
+    p_live.add_argument("--out-dir", default="audit_shots")
+    p_live.add_argument("--scroll", type=int, default=0)
+    p_live.add_argument("--wait-ms", type=int, default=900)
+    p_live.set_defaults(func=cmd_audit_live)
 
     args = parser.parse_args()
     return args.func(args)

@@ -1,55 +1,47 @@
-# UI Craft v4.0.0 — Blind Before-vs-After A/B Audit Report
+# UI Craft v4.0.1 — Blind A/B Evaluation Report
 
-Protocol: Randomized `Draft A` / `Draft B` shuffling (`seed=20261225`), all version/source metadata stripped, secret answer key withheld from both independent critic subagents. Critics visually inspected **64 real sample images** (3 per style + 1 anti-pattern reference) before scoring on 5 axes (Visual Fidelity, Distinctiveness, Actionability, Sub-Variant Honesty, Signal-per-Token; `/10`).
+## 1. Live Head-to-Head Web Build (`M-04 // Studio Monitor Controller`)
 
-## Unblinded Round 1 Totals
+Two isolated builder subagents ran in parallel on the same model with zero shared conversation history and a SHA-256 locked prompt (`32567A358F1633E6DA10CE34E38B8E37E77928A4F2927FF0C8FCAB422BDA3883`).
 
-- **Win / Loss / Tie:** **`AFTER` 20 / 20** (`BEFORE` 0, `TIE` 0)
-- **Mean BEFORE (baseline):** `4.7 / 10`
-- **Mean AFTER (169-image encoded):** **`9.15 / 10`** (`+4.45`)
-- **New Style (`kinetic-webgl-avant-garde`):** **`9.0 / 10`**
-- **Caution Blueprint (`caution-generic-ai-slop`):** **`9.0 / 10`**
+- **Control:** Forbidden from reading `ui-craft/` or any workspace file.
+- **UI Craft v4:** Read `SKILL.md`, ran `ui_catalog.py rag` (`~1,370/1,400` tokens), generated typography with `scale --ratio 1.333`, and audited output with `check-slop`.
 
-## Per-Style Unblinded Scores
+An independent visual judge reviewed desktop (`1440×900`), full-page, mobile (`390×844`), and 1:1 hero crop captures under randomized labels (`build_1` / `build_2`) with the source mapping withheld.
 
-| Style ID | BEFORE | AFTER | Delta | Winner |
-|---|---:|---:|---:|---|
-| `bento-grid` | `5.0` | **`9.5`** | `+4.5` | `AFTER` |
-| `braun-industrial` | `5.5` | **`9.5`** | `+4.0` | `AFTER` |
-| `brutalism` | `5.0` | **`9.5`** | `+4.5` | `AFTER` |
-| `claymorphism` | `5.0` | **`9.5`** | `+4.5` | `AFTER` |
-| `conceptual-sketch` | `5.5` | **`9.0`** | `+3.5` | `AFTER` |
-| `cyberpunk` | `5.5` | **`9.0`** | `+3.5` | `AFTER` |
-| `dark-mode-ui` | `3.0` | **`9.5`** | `+6.5` | `AFTER` |
-| `editorial-design` | `5.0` | **`8.5`** | `+3.5` | `AFTER` |
-| `glassmorphism` | `3.5` | **`9.5`** | `+6.0` | `AFTER` |
-| `gothic` | `3.5` | **`9.5`** | `+6.0` | `AFTER` |
-| `graphic-realism` | `2.5` | **`9.0`** | `+6.5` | `AFTER` |
-| `luxury-typography` | `4.5` | **`9.0`** | `+4.5` | `AFTER` |
-| `minimalism` | `4.0` | **`9.0`** | `+5.0` | `AFTER` |
-| `mixed-media` | `4.5` | **`9.0`** | `+4.5` | `AFTER` |
-| `neobrutalism` | `6.5` | **`9.0`** | `+2.5` | `AFTER` |
-| `neoclassical` | `3.5` | **`9.0`** | `+5.5` | `AFTER` |
-| `retro-terminal` | `5.5` | **`9.0`** | `+3.5` | `AFTER` |
-| `swiss-design` | `6.5` | **`9.0`** | `+2.5` | `AFTER` |
-| `wabi-sabi` | `5.0` | **`9.0`** | `+4.0` | `AFTER` |
-| `y2k-aesthetic` | `5.0` | **`9.0`** | `+4.0` | `AFTER` |
+| Metric | Without Skill (`control`) | With UI Craft v4 (`skill`) | Delta |
+|---|---:|---:|---:|
+| Blind visual judge total | `7.5 / 10` | **`9.0 / 10`** | **`+1.5`** |
+| Craft fidelity | `1.6 / 2` | **`1.9 / 2`** | `+0.3` |
+| Typography & hierarchy | `1.6 / 2` | **`1.9 / 2`** | `+0.3` |
+| Hardware tactility | `1.6 / 2` | **`1.7 / 2`** | `+0.1` |
+| Anti-slop cleanliness | `1.5 / 2` | **`1.7 / 2`** | `+0.2` |
+| Mobile parity (`390×844`) | `1.2 / 2` | **`1.8 / 2`** | **`+0.6`** |
+| `check-slop` findings | `1 error, 3 warnings, 2 info` | **`0 errors, 0 warnings, 0 info`** | Clean |
+| Desktop / mobile overflow | `0 px / 0 px` | `0 px / 0 px` | Parity |
 
-## Refinements Applied After Blind Audit (Honest Fixes)
+Notes from the judge:
+- `skill` nailed the warm putty ground, perforated `AC-01` talkback grille, calibrated dial ticks matching `-18.0 dB`, borderless `4×2` specification matrix, chunky calibration faders, and collision-free `390×844` mobile header. (The orange box on its desktop top-left logo is the active `:focus-visible` ring triggered by `audit-live`'s keyboard Tab check.)
+- `control` fit the full chassis inside `1440×900` and drew live RTA spectrum bars, but collided the wrapped `M-04` wordmark onto the top-left chassis screw on mobile, left `outline: none` without a replacement ring, used blanket `overflow-x: hidden`, skipped `SEC 02`, and showed slight dial-ring aliasing.
 
-11 surgical fixes were applied directly to `references/style_blueprints.json` addressing real contradictions, color slips, and leaked sample literals caught by the blind critics:
-- `gothic`: noted optional softly rounded inset portrait frame in bone-paper editorial sub-variants.
-- `kinetic-webgl-avant-garde`: separated calm centered-wordmark opening hero from scrolled corner-HUD chapters.
-- `mixed-media`: corrected olive/green-tinted lower-face lab band color & clarified intentional text-over-scribble poster tension.
-- `retro-terminal`: corrected ANSI connection status bar fill to solid royal blue (cyan for bullets/accents).
-- `swiss-design`: clarified black ink is optional (vermilion-on-blush posters omit black).
-- `neobrutalism`: softened universal shadow rule on nested mobile pills & abstracted literal sample numbers.
-- `minimalism`: abstracted literal sample titles/years into reusable pattern rules.
-- `luxury-typography`: clarified top-nav pill CTA & asymmetric footer are editorial sub-variant options.
-- `braun-industrial`: noted flared/stencil serif poster lettering option alongside neo-grotesque/mono.
-- `y2k-aesthetic`: corrected kraft-paper poster photo description (full-color grainy frame-break, not halftone cutout).
-- `caution-generic-ai-slop`: sharpened bokeh/axisless sparkline wording & added triple-AI-entry-point clutter and mismatched mobile-status-bar-on-desktop flaws.
+| Without Skill (`7.5 / 10`) | With UI Craft v4 (`9.0 / 10`) |
+|---|---|
+| ![M-04 without skill](ab_without_skill.jpg) | ![M-04 with UI Craft v4](ab_with_skill.jpg) |
 
-## Honest Limitations
-- Critics sampled 3 images per style (64 of 169 total) due to context bounds; several traits flagged as 'not seen in sample 3' came from the remaining images read during full-folder encoding.
-- Round 2 re-grading was not run after the 11 surgical text edits; numbers above are verbatim Round 1 unblinded scores.
+---
+
+## 2. Style Blueprint Encoding: Round 1 Blind A/B + Round 2 Verification
+
+### Round 1 (Randomized `Draft A` / `Draft B`, Metadata Stripped)
+Two critics visually checked **64 real reference images** (3 per style + 1 anti-pattern reference) against shuffled baseline (`BEFORE`) and 169-image encoded (`AFTER`) drafts with the answer key withheld.
+
+- **Result:** `AFTER` won **20 / 20** pairs (`BEFORE 0`, `TIE 0`).
+- **Mean score:** `4.70 / 10` (`BEFORE`) → **`9.15 / 10`** (`AFTER`, `+4.45`).
+- **Standalone additions:** `kinetic-webgl-avant-garde` (`9.0 / 10`), `caution-generic-ai-slop` (`9.0 / 10`).
+
+### Round 2 (Post-Refinement Verification)
+All 11 entries flagged for targeted fixes in Round 1 were re-checked against inbox imagery by a separate verifier subagent.
+
+- **Resolved:** `11 / 11` Round 1 issues confirmed fixed.
+- **Mean Round 2 score:** **`9.25 / 10`** (`minimalism`, `braun-industrial`, `caution-generic-ai-slop` at `9.5`; `kinetic-webgl-avant-garde`, `luxury-typography` at `9.4`; `gothic` at `9.3`).
+- Four minor wording slips spotted during Round 2 (`mixed-media` honeycomb forehead and metal fan, `retro-terminal` ANSI label and single-line viewfinder corners, `swiss-design` monospace body option, `y2k-aesthetic` extended width vs tracking) were patched directly in `references/style_blueprints.json`.

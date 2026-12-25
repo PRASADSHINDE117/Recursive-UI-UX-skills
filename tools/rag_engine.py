@@ -118,9 +118,49 @@ def tokenize(text: str, expand_synonyms: bool = False) -> list[str]:
     return out
 
 
+_BPE_RE = re.compile(
+    r"'s|'t|'re|'ve|'m|'ll|'d|#[0-9a-fA-F]{3,8}|[0-9]+(?:\.[0-9]+)?|[a-zA-Z]+|[^\s\w]"
+)
+
+try:
+    import tiktoken  # type: ignore
+    _TIKTOKEN_ENC = tiktoken.get_encoding("cl100k_base")
+    TOKEN_METHOD = "tiktoken:cl100k_base"
+except Exception:
+    _TIKTOKEN_ENC = None
+    TOKEN_METHOD = "bpe-regex-subword"
+
+
 def estimate_tokens(text: str) -> int:
-    # Conservative ceiling heuristic (~4 chars/token for mixed English/code).
-    return max(1, math.ceil(len(text) / 4.0))
+    """Count tokens using tiktoken cl100k_base if installed, else deterministic BPE-aligned regex splitting."""
+    if not text:
+        return 0
+    if _TIKTOKEN_ENC is not None:
+        return max(1, len(_TIKTOKEN_ENC.encode(text)))
+    total = 0
+    for tok in _BPE_RE.findall(text):
+        if len(tok) <= 6 or not tok.isalpha():
+            # Hex codes, multi-digit numbers, and long non-alpha sequences cost ~1 token per 3-4 chars
+            total += max(1, math.ceil(len(tok) / 3.5)) if len(tok) > 4 else 1
+        else:
+            # Long alpha words split into ~1.4-2.2 subword tokens in BPE
+            total += max(1, math.ceil(len(tok) / 5.2))
+    return max(1, total)
+
+
+def _clip(text: str, max_chars: int) -> str:
+    """Truncate strictly on sentence or word boundaries — never slice mid-word."""
+    clean = " ".join(str(text).split())
+    if len(clean) <= max_chars:
+        return clean
+    window = clean[:max_chars]
+    # Prefer ending cleanly on a sentence/clause delimiter if past 55% of budget
+    for sep in (". ", "; ", ") ", ", "):
+        idx = window.rfind(sep)
+        if idx >= int(max_chars * 0.55):
+            return window[: idx + (1 if sep == ") " else 0)].rstrip(",; ") + "…"
+    sp = window.rfind(" ")
+    return (window[:sp] if sp > 0 else window).rstrip(",;:-—") + "…"
 
 
 def parse_ux_principles(path: Path = UX_FEEL_PATH) -> list[dict[str, Any]]:
@@ -180,12 +220,12 @@ def build_corpus() -> list[dict[str, Any]]:
         md = (
             f"### [style] {bp.get('name', s['name'])} (`{sid}`)\n"
             f"- Feel: {feel}\n"
-            f"- Composition: {comp[:240]}\n"
+            f"- Composition: {_clip(comp, 240)}\n"
             f"- Must-have: {must or s.get('surface', {}).get('border', '')}\n"
             f"- Landmarks: {marks or s.get('stack_notes', '')}\n"
-            f"- Palette: {bp.get('palette_architecture', pal_str)[:220]}\n"
-            f"- Type: {bp.get('typography_rules', s.get('type_pairing', {}).get('display', ''))[:190]}\n"
-            f"- Motion: {bp.get('motion_signature', s.get('motion', {}).get('signature', ''))[:170]}\n"
+            f"- Palette: {_clip(bp.get('palette_architecture', pal_str), 220)}\n"
+            f"- Type: {_clip(bp.get('typography_rules', s.get('type_pairing', {}).get('display', '')), 190)}\n"
+            f"- Motion: {_clip(bp.get('motion_signature', s.get('motion', {}).get('signature', '')), 170)}\n"
             f"- Sub-variants: {subv}\n"
             f"- Avoid: {avoid}"
         )
@@ -206,11 +246,11 @@ def build_corpus() -> list[dict[str, Any]]:
     # 1b. Anti-pattern caution blueprints
     for cb in bp_root.get("caution_blueprints", []):
         cid = cb["id"]
-        tells = "; ".join(t[:105] for t in cb.get("recognizable_tells", [])[:5])
-        fixes = "; ".join(f[:100] for f in cb.get("do_instead", [])[:4])
+        tells = "; ".join(_clip(t, 115) for t in cb.get("recognizable_tells", [])[:5])
+        fixes = "; ".join(_clip(f, 110) for f in cb.get("do_instead", [])[:4])
         md = (
             f"### [rule] ANTI-PATTERN: {cb.get('name', cid)} (`{cid}`)\n"
-            f"- Fails: {cb.get('why_it_fails', '')[:190]}\n"
+            f"- Fails: {_clip(cb.get('why_it_fails', ''), 200)}\n"
             f"- Tells: {tells}\n"
             f"- Do instead: {fixes}"
         )
@@ -230,7 +270,7 @@ def build_corpus() -> list[dict[str, Any]]:
 
     # 2. All 58 UX Principles
     for ux in parse_ux_principles():
-        summary = ux["body"][:420] + ("..." if len(ux["body"]) > 420 else "")
+        summary = _clip(ux["body"], 420)
         md = f"### [ux_principle] #{ux['number']} {ux['title']} ({ux['section']})\n{summary}"
         docs.append(
             {
@@ -486,6 +526,7 @@ class BM25Index:
             "chars": len(rendered),
             "words": len(rendered.split()),
             "tokens_est": estimate_tokens(rendered),
+            "token_method": TOKEN_METHOD,
             "markdown": rendered,
             "chunks": picked,
         }

@@ -1036,9 +1036,9 @@
         "Exposed edge-to-edge collage framing featuring perforated 35mm film sprockets, vertical repeating social/credit borders, blueprint coordinate rulers, or green grid-mat markings"
       ],
       "look_landmarks": [
-        "Visible frayed embroidery/canvas fabric weave wrapping literal UI chrome (progress bars, error windows, 404 browsers, hardware fan cutouts)",
+        "Visible frayed embroidery/canvas fabric weave wrapping literal UI chrome (progress bars, error windows, 404 browsers, distressed metal/plastic hardware fan cutouts)",
         "Wide jagged white die-cut silhouette halos isolating subjects against distressed cobalt/crimson paint-splattered posters",
-        "Raw halftone screenprint portraits sliced horizontally across wildly mismatched bands (magenta halftone eye strip, graph paper forehead, olive/green-tinted lower-face lab photo band, textured wool collar)",
+        "Raw halftone screenprint portraits sliced horizontally across wildly mismatched bands (magenta halftone eye strip, honeycomb/hex-patterned forehead, olive/green-tinted lower-face lab photo band, textured wool collar)",
         "Aggressive dry-brush paint strokes (violet, crimson, neon orange) slashes across B&W subjects—including eye-bar redaction stripes",
         "Tactile flatlay cutting-mat grids (#3C6E3B with white coordinate ticks) anchored by realistic soft-shadowed physical props (mouse, Polaroid, earbuds, keyboard, star cutouts)"
       ],
@@ -1128,7 +1128,7 @@
       ],
       "sub_variants": [
         "Playful Pop Component / Mobile App UI: Warm cream canvases packed with rounded chunky pills, folder-tab cards, bright flat pastel-vivid tiles, chunky toggles, and floating diamond/sparkle confetti.",
-        "Retro-Comic Illustrated Poster UI: Warm newsprint tan backgrounds, heavy condensed black uppercase mastheads, rubber-hose/skeleton comic panels with thick black ink lines, speech bubbles, and stamp badges.",
+        "Retro-Comic Illustrated Poster UI: Warm newsprint tan backgrounds, heavy condensed black uppercase mastheads, rubber-hose/skeleton comic panels with thick black ink lines (flat borders without offset shadows), speech bubbles, and stamp badges.",
         "Sharp-Corner Editorial Neo-Brutalist Fintech: Crisp `0px`-radius modular bento tiles with thick black borders, crisp hard offset shadows, clean flat charts/gauges, high-contrast serif balance figures paired with monospace/sans rows, and stark solid black action bars."
       ],
       "encoding_source": "user_inbox_visually_encoded_v4",
@@ -1253,7 +1253,7 @@
         "Period-accurate optical subtlety (scanlines, mild barrel vignette, gentle phosphor bloom, restrained chromatic edge fringe, or microfiche paper grain) applied lightly without obscuring legibility"
       ],
       "look_landmarks": [
-        "Double-bracket corner viewfinder frames carrying timestamp, recording indicator, target/type metadata, and a segmented horizontal battery meter",
+        "Single-line rectangular corner viewfinder frames carrying timestamp, recording indicator, target/type metadata, and a segmented horizontal battery meter",
         "Hand-crafted ASCII architecture diagrams connected by vertical/horizontal line-drawing arrows inside clean dark terminal windows topped with blocky bitmap display headlines",
         "Cassette-futurist spacecraft console featuring a 3D perspective wireframe horizon grid, celestial radar plot, triangular ramp meters, and segmented dusty-salmon thruster bars",
         "Pure black-and-white multi-character ASCII art login splash screens ending with bare text-entry prompts",
@@ -1263,7 +1263,7 @@
         "Warm amber-gold phosphor file browser with top date/time bars, aligned two-column directory list, inverted amber selection bar, boxed active-field inspector panel, and bottom amber key-hint strip",
         "Multi-color ANSI block-letter logo inside double-pipe ASCII border paired with bright green welcome greeting and solid royal-blue pipe-separated connection status bar (cyan reserved for bullets and accents)"
       ],
-      "palette_architecture": "Choose one era-authentic closed palette per interface and never blend them arbitrarily: (1) Pure Monochrome Terminal—#000000 void + #FFFFFF/#E8E8E8 phosphor ink; (2) Warm Amber Phosphor—#080500 deep black + #FFB31A–#FFD952 amber-gold illumination with inverted black-on-amber highlights; (3) Cobalt OSD—#0A08A8 deep royal blue ground + crisp #FFFFFF bitmap ink and #D8DAE0 active bar; (4) Cassette-Futurist Telemetry—#151716 matte green-tinted charcoal + #EAEAEA crisp hairlines, #F4A6A6 muted dusty-salmon active bars, and #4A4F5A dormant slate meters; (5) Classic ANSI 4-Color—#000000 ground + saturated red, green, cyan, blue, and yellow primaries strictly assigned to borders/header/status zones; (6) Early Desktop Dialog—deep #0A0FC0 grid ground hosting #C0C0C0 flat neutral gray chrome with #FFFFFF/#404040 1px bevels and crisp black text.",
+      "palette_architecture": "Choose one era-authentic closed palette per interface and never blend them arbitrarily: (1) Pure Monochrome Terminal—#000000 void + #FFFFFF/#E8E8E8 phosphor ink; (2) Warm Amber Phosphor—#080500 deep black + #FFB31A–#FFD952 amber-gold illumination with inverted black-on-amber highlights; (3) Cobalt OSD—#0A08A8 deep royal blue ground + crisp #FFFFFF bitmap ink and #D8DAE0 active bar; (4) Cassette-Futurist Telemetry—#151716 matte green-tinted charcoal + #EAEAEA crisp hairlines, #F4A6A6 muted dusty-salmon active bars, and #4A4F5A dormant slate meters; (5) Classic ANSI Multi-Primary—#000000 ground + saturated red, green, cyan, blue, and yellow primaries strictly assigned to borders/header/status zones; (6) Early Desktop Dialog—deep #0A0FC0 grid ground hosting #C0C0C0 flat neutral gray chrome with #FFFFFF/#404040 1px bevels and crisp black text.",
       "typography_rules": "Monospace bitmap, console fixed-width, or blocky pixel-display fonts everywhere—never airy editorial serifs or rounded geometric SaaS sans (except inside small cassette-futurist telemetry placard headers that pair clean grotesk sans directly above crisp technical coordinates). Use ALL-CAPS for menu bars, OSD options, table headers, and key legends; preserve strict whitespace column alignment with padded gaps; mark system states with inverted solid blocks, dashed rules, leading asterisks, angle brackets, or backslash path separators.",
       "surface_and_lighting": "Simulate authentic CRT and early-raster physics subtly: faint horizontal scanline banding, mild edge barrel curvature on telemetry frames, slight vignette falloff into darkness, soft local phosphor halo on active bright text, occasional tiny RGB chromatic aberration split strictly at high-contrast bright edges, or weathered analog/microfiche noise texture. Matte charcoal CLI cards can remain razor-flat with subtle grain behind them. Zero frosted glass blur, zero glossy modern plastic shading.",
       "motion_signature": "Discrete, stepped hardware cadence: instantaneous row highlight jumps (no sliding pill eases), hard block-cursor blinks (~530ms square wave), character-by-character teletype streaming or fast staggered row paint-ins, subtle horizontal jitter/sync flash on view transitions, and crisp frame-stepped readout ticks on progress segments and live plots. Never smooth floating parallax or bouncy spring physics.",
@@ -1280,7 +1280,7 @@
         "Cobalt VCR / BIOS OSD: Full-bleed saturated royal-blue menu with crisp white bitmap type, dashed header, single inverted white selection row, and directional glyph key legend",
         "Cassette-Futurist Spacecraft Telemetry: Barrel-curved matte charcoal CRT partitioned by hairline wireframe boxes, 3D perspective horizon grid, dusty-salmon ramp/bar gauges, dot-matrix glyphs, and coordinate info card",
         "ANSI BBS Splash & Early-OS Dialog Cascade: Pipe-bordered multi-primary ANSI terminal with royal-blue connection status bar—or stacked flat 3D-bevelled gray desktop dialogs with OK buttons over a perspective blue scrolling grid",
-        "CRT Viewfinder & Microfiche Logic Plotter: Double-bracketed recording HUD with chromatic aberration fringes and battery meter—or grainy monochrome numbered floorplan paired with monospace constraint matrix"
+        "CRT Viewfinder & Microfiche Logic Plotter: Corner-framed recording HUD with chromatic aberration fringes and battery meter—or grainy monochrome numbered floorplan paired with monospace constraint matrix"
       ],
       "encoding_source": "user_inbox_visually_encoded_v4",
       "encoded_at": "2026-12-25T18:17:38+00:00",
@@ -1336,7 +1336,7 @@
         "Occasional oblique architectural sunlight/window shadow sweeping across an ultra-minimal monochrome system grid for subtle spatial warmth"
       ],
       "palette_architecture": "Dominantly dual-tone or strict tri-tone spot palettes: ~65–80% warm off-white, bone, newsprint, or faint blush-lilac ground (#F4F3EF, #EDEBE3, #F5E6F5) paired with ~15–25% solid ink black (#111111, optional—pure two-tone vermilion-on-blush posters omit black ink completely) and one commanding flat primary accent—typically vermilion/signal red-orange (#E94E28, #F04A24, #C82F2A, #F5331E) or cobalt blue (#0043C6). Inverse full-bleed variant flips to ~75% vivid vermilion field carrying black and off-white interlocking glyphs.",
-      "typography_rules": "Neo-grotesque sans-serif dominates (medium to extra-bold weights, tight negative tracking -0.04em to -0.06em on giant display type, crisp tight leading 0.85–0.95). One modern web-system variant pairs a dramatic high-contrast stencil serif display headline with neo-grotesque body copy. Supporting micro-copy is consistently flush-left ragged-right with short stacked lines (3–5 words per line), small sizes, and tabular figures for dates and step counters (16, 01–12).",
+      "typography_rules": "Neo-grotesque sans-serif dominates (medium to extra-bold weights, tight negative tracking -0.04em to -0.06em on giant display type, crisp tight leading 0.85–0.95). One modern web-system variant pairs a dramatic high-contrast stencil serif display headline with neo-grotesque or monospace card body copy. Supporting micro-copy is consistently flush-left ragged-right with short stacked lines (3–5 words per line), small sizes, and tabular figures for dates and step counters (16, 01–12).",
       "surface_and_lighting": "Primarily flat zero-elevation ink-on-paper surfaces with no UI drop shadows or beveled buttons. Subtle analog print materiality appears via fine uncoated paper grain, speckled screenprint texture inside red ink blocks, and rare cast natural window shadow + single matte shaded sphere specimen in digital system showcases.",
       "motion_signature": "Crisp linear-feeling architectural precision—tight expo-out cubic-bezier(0.16, 1, 0.3, 1) over 220–320ms, clean mask-clip text/shape reveals sliding strictly along grid axes, and synchronized stagger increments along mathematical ratios.",
       "anti_patterns": [
@@ -1477,7 +1477,7 @@
         "1px sharp hairline frames, double-line dividers, and solid-bar technical badges framing perimeter edges"
       ],
       "palette_architecture": "Anchored by electric cyber blues and cool silver-lavender iridescence across 55–70% of digital compositions: deep cobalt/indigo (#1e3a7a, #2e2f91), bright royal radial glow (#0e5be6), periwinkle-lavender haze (#a58bff, #b3c8ff), and crisp holographic pastel sheen (#e3f2ff, #ffd6f6) contrasting against stark obsidian black (#090a0d) and liquid silver-chrome highlights (#f8fbff, #4c566a). Print-zine counterpoints shift to dusty denim steel-blue (#5d82b5), weathered kraft beige (#d4c7b3), or warm cream strips (#e9e6dd) punctuated sharply by xerox black (#141414) and occasional signal crimson (#c9322c) or metallic slate blue (#4f6fa8).",
-      "typography_rules": "High contrast between ultra-wide/extended bold geometric sans or custom spiky chrome display wordmarks (tight vertical rhythm, full-width horizontal stretch) and tiny crisp uppercase monospace/grotesk micro-copy (slashed numbering like `01 //`, terminal prompts, playback counters, legal micro-blocks). Heavy condensed block sans appears in distressed print-zine variants; generous horizontal letter-spacing defines futuristic subheads (`EXPLAINED`, `LOADING...`).",
+      "typography_rules": "High contrast between ultra-wide/extended bold geometric sans or custom spiky chrome display wordmarks (tight vertical rhythm, full-width horizontal stretch) and tiny crisp uppercase monospace/grotesk micro-copy (slashed numbering like `01 //`, terminal prompts, playback counters, legal micro-blocks). Heavy condensed block sans appears in distressed print-zine variants; ultra-extended glyph widths (with tight tracking) or wide-spaced terminal subheads define futuristic labels.",
       "surface_and_lighting": "Combines high-specular liquid metallic reflections (crisp chrome horizon gradients jumping straight from near-white to deep cobalt/black), iridescent CD diffraction rainbows, soft bloomed radial backlights, and star-shaped specular lens flares against gritty low-fi film grain, subtle CRT/xerox noise, halftone dot masks, and worn paper crease overlays.",
       "motion_signature": "Snappy, crisp, slightly mechanical millennium-tech cadence: fast cubic-bezier(0.16, 1, 0.3, 1) snaps (160–240ms) for OS window pops, stepped LED/block loader fills, subtle linear shimmering rotations on CDs/wireframe globes, and taut micro-glints sweeping across chrome stars. No sluggish organic easing.",
       "anti_patterns": [
@@ -1556,5 +1556,7 @@
       "encoded_at": "2026-12-25T18:17:38+00:00"
     }
   ],
-  "blind_audit_refinement": "Refined 11 blueprints based on Round 1 randomized blind A/B critic feedback (20/20 unblinded wins, mean BEFORE 4.70/10 -> AFTER 9.15/10)."
+  "blind_audit_refinement": "Refined 11 blueprints based on Round 1 randomized blind A/B critic feedback (20/20 unblinded wins, mean BEFORE 4.70/10 -> AFTER 9.15/10).",
+  "round_2_verified_mean_score": 9.25,
+  "round_2_verified_count": 11
 }

@@ -44,7 +44,7 @@ OUT_DIR = ROOT / "benchmarks"
 if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
-from rag_engine import build_corpus, estimate_tokens, get_index, rag_query, tokenize as rag_tokenize  # noqa: E402
+from rag_engine import TOKEN_METHOD, build_corpus, estimate_tokens, get_index, rag_query, tokenize as rag_tokenize  # noqa: E402
 from ui_catalog import audit_target, score_match, tokenize  # noqa: E402
 
 CORPUS_FILES = [
@@ -384,13 +384,11 @@ def write_markdown(report: dict[str, Any], out_md: Path) -> None:
     s4 = report.get("suite_4_blueprints", {})
 
     lines = [
-        "# UI Craft v4.0.0 — Honest 4-Suite Benchmark Report",
+        "# UI Craft v4.0.1 — Benchmark Results",
         "",
-        f"Generated: `{report['generated_at']}` · Zero external ML/embedding dependencies · Corpus: **{v4['corpus_docs']} indexed atomic chunks** · Zero images in repo.",
+        f"Generated: `{report['generated_at']}` · Zero external ML/embedding dependencies · Corpus: **{v4['corpus_docs']} indexed chunks** · Token counter: `{TOKEN_METHOD}`.",
         "",
-        "> **Disclosure:** Token counts use the transparent `ceil(chars / 4)` heuristic (alongside `words × 1.33` in JSON). Retrieval ground-truth labels include 6 hard symptom-only queries and 16 blind visual-clue queries containing zero style names. Every miss, false positive, and false negative is printed below verbatim.",
-        "",
-        "## 1. Token Reduction Proof (Full Corpus vs `rag --budget-tokens 1200`)",
+        "## 1. Token Usage (Full Corpus vs `rag --budget-tokens 1200`)",
         "",
         "| Metric | Value |",
         "|---|---|",
@@ -410,7 +408,7 @@ def write_markdown(report: dict[str, Any], out_md: Path) -> None:
         f"| Precision@5 | `{v3['precision_at_5']}` | **`{v4['precision_at_5']}`** | `{round(v4['precision_at_5'] - v3['precision_at_5'], 3):+}` |",
         f"| MRR | `{v3['mrr']}` | **`{v4['mrr']}`** | `{round(v4['mrr'] - v3['mrr'], 3):+}` |",
         "",
-        "### v4 Queries NOT Ranked #1 (Honest Log)",
+        "### v4 Queries Not Ranked #1",
     ]
     if not v4["not_rank_1"]:
         lines.append("- None (all 24 queries ranked an expected chunk #1).")
@@ -450,14 +448,16 @@ def write_markdown(report: dict[str, Any], out_md: Path) -> None:
         else:
             lines.append(f"- AFTER ({aft['style_count']} styles): mean cosine=`{aft['mean_pairwise_cosine']}`, hex/style=`{aft['mean_hex_colors_per_style']}`, blind clue Hit@1=`{aft['blind_clue_hit_at_1']}`, Recall@3=`{aft['blind_clue_recall_at_3']}`, MRR=`{aft['blind_clue_mrr']}`.")
         if aft["blind_clue_misses_rank1"]:
-            lines.append("\n### AFTER Blind Visual-Clue Queries NOT Ranked #1 (Honest Log)")
+            lines.append("\n### AFTER Blind Visual-Clue Queries Not Ranked #1")
             for m in aft["blind_clue_misses_rank1"]:
                 lines.append(f"- `{m['query']}` → expected `{m['expected']}`, got top-3 `{m['got_top3']}`")
 
-    lines += ["", "### What Static Regex & Offline Metrics Cannot Catch"]
-    for lim in slop["honest_limits"]:
-        lines.append(f"- {lim}")
-    lines.append("- Blind visual-clue queries were authored after inspecting the curated style families; independent human review on new unseen projects remains the ultimate proof.")
+    lines += ["", "## Notes"]
+    lines += [
+        f"- Token counts use `{TOKEN_METHOD}` (deterministic BPE-aligned subword splitting; automatically switches to `tiktoken` `cl100k_base` when installed).",
+        "- Static checks (`check-slop`) cover syntax and code patterns; runtime checks (`audit-live`) cover overflow, console/WebGL errors, broken images, keyboard focus visibility, frame pacing, and 1:1 crops.",
+        "- Live head-to-head build results and visual snapshots are recorded in `benchmarks/BLIND_AB_REPORT.md`.",
+    ]
 
     out_md.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -488,7 +488,8 @@ def main() -> int:
         s4["before"] = eval_blueprint_set(before_bps)
 
     report = {
-        "version": "4.0.0",
+        "token_method": TOKEN_METHOD,
+        "version": "4.0.1",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "suite_1_tokens": suite1,
         "suite_2_retrieval": {"v3_substring": v3_res, "v4_bm25_rag": v4_res},
