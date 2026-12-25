@@ -1,4 +1,4 @@
-# Recursive UI/UX Skills — UI Craft v4.0.2
+# Recursive UI/UX Skills — UI Craft v4.0.3
 
 Agent-native UI/UX and 3D design engineering system built around **Okapi BM25 RAG**, **21 zero-image style blueprints** distilled from **169 curated reference images**, **58 UX & animation principles**, and automated static + headless browser verification.
 
@@ -19,6 +19,15 @@ Two isolated subagents ran on the exact same model per test with zero shared con
 |---|---|
 | ![M-04 built without UI Craft](benchmarks/ab_without_skill.jpg) | ![M-04 built with UI Craft v4](benchmarks/ab_with_skill.jpg) |
 | `check-slop`: 1 error, 3 warnings, 2 info · mobile header collision (`M-04` over chassis screw) · skipped `SEC 02` | `check-slop`: **0 errors, 0 warnings, 0 info** · perforated `AC-01` grille · calibrated `-18.0 dB` dial ticks · clean `390×844` mobile framing |
+
+### 3. `KAIROS-09` — Cyberpunk Biometric HUD (desktop `5.6 / 6` vs `4.8 / 6`; overall `7.7` vs `8.5 / 10`)
+
+| Without Skill (`8.5 / 10` overall) | With UI Craft v4 (`7.7 / 10` overall · **`5.6 / 6`** craft/type/anti-slop) |
+|---|---|
+| ![KAIROS-09 built without UI Craft](benchmarks/ab_cyber_without_skill.jpg) | ![KAIROS-09 built with UI Craft v4](benchmarks/ab_cyber_with_skill.jpg) |
+| `check-slop`: 2 errors, 6 warnings, 2 info (`#00f0ff` neon ×4, `outline: none` ×2) · cyan-navy HUD · `0 px` mobile overflow | `check-slop`: **0 errors, 0 warnings, 0 info** · olive-noir phosphor CRT · 45° chamfers · custom SVG dossier schematics · `64 px` unverified mobile overflow (builder skipped `audit-live`) |
+
+The `KAIROS-09` test caught a real workflow gap: static `check-slop` passed `0 / 0 / 0` while a fluid `h1` overflowed `64 px` on `390×844`. v4.0.3 makes `audit-live` (`mobile_overflow_px === 0`) mandatory in `SKILL.md`.
 
 Full per-axis breakdowns, SHA-256 prompt hashes, and judge notes live in [`benchmarks/BLIND_AB_REPORT.md`](benchmarks/BLIND_AB_REPORT.md).
 
@@ -69,6 +78,7 @@ RAG, catalog queries, `check-slop`, and offline benchmarks use Python stdlib onl
 | Visual-clue retrieval (16 queries) | Baseline vs 169-image encoding (zero style names) | Hit@1 `0.562 → 1.000`, max pairwise cosine `0.289 → 0.198` |
 | Live A/B — `AETHER` (dark telemetry) | Control vs UI Craft v4 (blind judge) | **`5.6 → 8.5 / 10`** (`check-slop`: `10` → `1` info) |
 | Live A/B — `M-04` (Braun industrial) | Control vs UI Craft v4 (blind judge) | **`7.5 → 9.0 / 10`** (`check-slop`: `6` → `0`) |
+| Live A/B — `KAIROS-09` (Cyberpunk HUD) | Control vs UI Craft v4 (blind judge) | Desktop craft/type/cleanliness **`4.8 → 5.6 / 6`**; overall `8.5 → 7.7 / 10` (`64 px` mobile overflow, fixed as gate in v4.0.3) |
 
 Reproduce offline suites anytime:
 
@@ -79,7 +89,7 @@ python tools/benchmark_v4.py
 ## Layout
 
 ```text
-SKILL.md                        # v4.0.2 entry workflow (49 lines)
+SKILL.md                        # v4.0.3 entry workflow (49 lines)
 TOOLS.md                        # CLI flags & cross-stack defaults (64 lines)
 UX FEEL.txt                     # 58 UX & animation principles (indexed by RAG)
 catalog/                        # styles, interactions, 3d_and_dev_craft, libraries, scales_and_rules, archives
@@ -91,7 +101,7 @@ tools/visual_audit.py           # Playwright + Pillow runtime & 1:1 crop auditor
 tools/ref_encoder.py            # Zero-image inbox blueprint encoder
 tools/asset_fetcher.py          # License-safe open-archive fetcher (NASA/CMA/robots-checked URLs)
 tools/benchmark_v4.py           # Reproducible 4-suite benchmark runner
-benchmarks/                     # BENCHMARK_v4.md, BLIND_AB_REPORT.md, JSON results, 4 live A/B proof captures
+benchmarks/                     # BENCHMARK_v4.md, BLIND_AB_REPORT.md, JSON results, 6 live A/B proof captures
 ```
 
 ## License

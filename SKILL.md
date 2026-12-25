@@ -37,7 +37,7 @@ description: Token-efficient, zero-image UI/UX & 3D design engineering system. U
    python ui-craft/tools/ui_catalog.py check-slop <src_dir>
    python ui-craft/tools/ui_catalog.py audit-live <url_or_html> --out-dir audit_shots
    ```
-   `audit-live` captures desktop (`1440×900`), mobile (`390×844`), 1:1 PIL crops (`crop_header`, `crop_hero`, `crop_mobile_fold`), console/WebGL errors, overflow, focus ring visibility, and frame timing (`rAF`). Check mid-morph frames (~180ms after click) for menus/drawers.
+   `audit-live` captures desktop (`1440×900`), mobile (`390×844`), 1:1 PIL crops (`crop_header`, `crop_hero`, `crop_mobile_fold`), console/WebGL errors, overflow, focus ring visibility, and frame timing (`rAF`). **Hard gate:** run `audit-live` and require `mobile_overflow_px === 0` (plus `desktop_overflow_px === 0`) before finishing — static `check-slop` alone does not catch fluid-heading overflow. Check mid-morph frames (~180ms after click) for menus/drawers.
 
 ## 2. File Map
 

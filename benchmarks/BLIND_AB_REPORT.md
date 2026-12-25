@@ -1,4 +1,4 @@
-# UI Craft v4.0.2 — Blind A/B Evaluation Report
+# UI Craft v4.0.3 — Blind A/B Evaluation Report
 
 ## 1. Live Build Benchmark A — `AETHER` (Dark Telemetry Workspace)
 
@@ -55,7 +55,32 @@ Key contrast:
 
 ---
 
-## 3. Style Blueprint Encoding: Round 1 Blind A/B + Round 2 Verification
+## 3. Live Build Benchmark C — `KAIROS-09` (Cyberpunk HUD)
+
+Same isolated setup, SHA-256 locked prompt (`7E7C51793EDDEAB4D7501547D5AC7D725602566BE4FBB6E7D2D1A0B86548D5BD`).
+
+| Metric | Without Skill (`control`) | With UI Craft v4 (`skill`) | Delta |
+|---|---:|---:|---:|
+| Blind visual judge total | **`8.5 / 10`** | `7.7 / 10` | `-0.8` |
+| Craft fidelity | `1.6 / 2` | **`1.9 / 2`** | **`+0.3`** |
+| Typography & hierarchy | `1.7 / 2` | **`1.8 / 2`** | `+0.1` |
+| HUD & controls | **`1.9 / 2`** | `1.7 / 2` | `-0.2` |
+| Anti-slop cleanliness | `1.5 / 2` | **`1.9 / 2`** | **`+0.4`** |
+| Mobile parity (`390×844`) | **`1.8 / 2`** | `0.4 / 2` | **`-1.4`** |
+| `check-slop` findings | `2 errors, 6 warnings, 2 info` | **`0 errors, 0 warnings, 0 info`** | Clean |
+| Desktop / mobile overflow | `0 px / 0 px` | `0 px / 64 px` | Mobile bug |
+
+What happened:
+- On desktop, `skill` outperformed `control` across craft fidelity (`1.9` vs `1.6`), typography (`1.8` vs `1.7`), and anti-slop cleanliness (`1.9` vs `1.5`) — olive-noir phosphor CRT palette, 45° chamfered geometry, orbital radar (`// SCAN MODE: ACTIVE SWEEP`), hatched meters, and custom inline SVG dossier schematics — with zero static errors.
+- `control` passed `390×844` cleanly and won overall (`8.5` vs `7.7`) because the `skill` builder ran `check-slop` without running `audit-live`, shipping a `64 px` right-edge `h1` overflow (`TELEMETR`). This finding drove v4.0.3 making `audit-live` (`mobile_overflow_px === 0`) a mandatory pre-ship gate in `SKILL.md`.
+
+| Without Skill (`8.5 / 10` overall · `4.8 / 6` desktop craft/type/cleanliness) | With UI Craft v4 (`7.7 / 10` overall · **`5.6 / 6`** desktop craft/type/cleanliness) |
+|---|---|
+| ![KAIROS-09 without skill](ab_cyber_without_skill.jpg) | ![KAIROS-09 with UI Craft v4](ab_cyber_with_skill.jpg) |
+
+---
+
+## 4. Style Blueprint Encoding: Round 1 Blind A/B + Round 2 Verification
 
 ### Round 1 (Randomized `Draft A` / `Draft B`, Metadata Stripped)
 Two critics visually inspected **64 real reference images** (3 per style + 1 anti-pattern reference) against shuffled baseline (`BEFORE`) and 169-image encoded (`AFTER`) drafts with the answer key withheld.
